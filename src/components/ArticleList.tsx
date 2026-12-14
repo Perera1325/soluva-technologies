@@ -1,0 +1,36 @@
+"use client";
+import Link from "next/link";
+import { useState } from "react";
+import { articles } from "@/lib/content";
+import { Spotlight } from "./Spotlight";
+
+export function ArticleList() {
+  const [filter, setFilter] = useState("All");
+  const shown = articles.filter((a) => filter === "All" || a.category === filter);
+  return (
+    <>
+      <div role="group" aria-label="Filter by topic" className="mb-8 flex flex-wrap gap-2">
+        {["All", ...articles.map((a) => a.category)].map((c) => (
+          <button key={c} type="button" aria-pressed={filter === c} onClick={() => setFilter(c)} className={`min-h-11 rounded-md border px-4 text-sm font-medium ${filter === c ? "border-navy bg-navy text-white" : "border-slate-300 hover:bg-mist"}`}>{c}</button>
+        ))}
+      </div>
+      <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-6">
+        {shown.map((a, i) => (
+          <li key={a.slug} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
+            <Spotlight className="card h-full">
+              <Link href={`/insights/${a.slug}`} className="flex h-full flex-col">
+                <span aria-hidden className={`block ${i < 2 ? "h-40" : "h-28"} bg-deep`} />
+                <span className="flex grow flex-col p-6">
+                  <span className="text-sm font-semibold text-blue-strong">{a.category}</span>
+                  <span className="mt-2 font-display text-xl font-semibold leading-snug">{a.title}</span>
+                  <span className="mt-3 text-slate-600">{a.summary}</span>
+                  <span className="mt-auto pt-5 text-sm text-slate-500">Sample article</span>
+                </span>
+              </Link>
+            </Spotlight>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
