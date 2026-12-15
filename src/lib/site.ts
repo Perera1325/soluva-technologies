@@ -14,18 +14,41 @@ export const contact: { email: string | null; phone: string | null; linkedin: st
   facebook: null,
 };
 
-export const founder = {
+export type Person = {
+  name: string;
+  role: string;
+  slogan: string;
+  photo: string | null;
+  linkedin: string;
+  github?: string;
+  message: string;
+  interests: string[];
+};
+
+export const founder: Person = {
   name: "Vinod Ravindu Perera",
   role: "Founder – Soluva Technologies",
   slogan: "Creating a Better World Through Intelligent Innovation",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
-  photo: "/founder.jpg" as string | null,
+  photo: "/founder.jpg",
   linkedin: "https://www.linkedin.com/in/vinod-perera-a2136131a",
   github: "https://github.com/Perera1325",
   // Draft wording: review before publishing.
   message:
     "I started Soluva because good software should remove friction from people's work, not add to it. My aim is to listen closely, explain things plainly and build technology that earns its place in your business.",
   interests: ["Artificial intelligence", "Software engineering", "Automation", "Cloud engineering", "Data and analytics"],
+};
+
+export const coFounder: Person = {
+  name: "Siyath Sathnidu",
+  role: "Co-Founder – Soluva Technologies",
+  slogan: "Securing the Digital Foundations of Our Nation",
+  photo: "/cofounder.jpg",
+  linkedin: "https://www.linkedin.com/in/siyath-sathnidu-aa508b367/",
+  // Draft wording: review before publishing.
+  message:
+    "Siyath's focus is cyber security: protecting government websites and supporting the development of the country's digital infrastructure, so that public services can be trusted and stay online.",
+  interests: ["Cyber security", "Government website security", "National digital infrastructure", "Secure development"],
 };
 
 export const nav = [

@@ -11,7 +11,7 @@ import { Process } from "@/components/Process";
 import { industries } from "@/lib/content";
 import { services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { coFounder, site } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta("Home", site.description, "/", "home"),
@@ -147,7 +147,10 @@ export default function Home() {
       </section>
 
       <section className="bg-navy py-20 text-white sm:py-24">
-        <div className="wrap"><Reveal><FounderProfile /></Reveal></div>
+        <div className="wrap grid gap-16">
+          <Reveal><FounderProfile /></Reveal>
+          <Reveal><FounderProfile person={coFounder} /></Reveal>
+        </div>
       </section>
 
       <CTA />
