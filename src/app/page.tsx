@@ -92,7 +92,7 @@ export default function Home() {
       <section className="border-t border-slate-200 py-20">
         <div className="wrap">
           <SectionHead title="Our work" intro="Recent websites and platforms we have delivered." />
-          <ul className="grid gap-6 md:grid-cols-2">
+          <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((p) => (
               <li key={p.id}>
                 <Link href={`/work#${p.id}`} className="card group flex h-full flex-col p-7">
