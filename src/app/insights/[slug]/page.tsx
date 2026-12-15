@@ -23,9 +23,9 @@ export default async function Article({ params }: Props) {
   return (
     <>
       <article className="mx-auto max-w-2xl px-5 py-16">
-        <p className="font-semibold text-blue-strong">{a.category}</p>
+        <p className="font-semibold text-leaf-strong">{a.category}</p>
         <h1 className="mt-3 text-4xl sm:text-5xl">{a.title}</h1>
-        <p className="mt-5 rounded-xl bg-lav/20 p-4 text-sm">This is a sample article with general guidance. It does not report news, statistics or client work.</p>
+        <p className="mt-5 rounded-xl bg-mint/20 p-4 text-sm">This is a sample article with general guidance. It does not report news, statistics or client work.</p>
         <p className="mt-8 text-xl">{a.summary}</p>
         {a.body.map((p) => <p key={p} className="mt-5 text-lg text-slate-700">{p}</p>)}
         <Link href="/insights" className="link mt-10 inline-block">Back to all insights</Link>

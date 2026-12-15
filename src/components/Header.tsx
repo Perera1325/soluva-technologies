@@ -25,14 +25,14 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white text-navy">
+    <header className="sticky top-0 z-50 border-b-2 border-leaf bg-white text-navy">
       <div className="wrap flex h-18 items-center justify-between gap-4">
         <Link href="/" aria-label="Soluva Technologies home"><Logo /></Link>
         <nav aria-label="Main" className="hidden xl:block">
           <ul className="flex items-center gap-1 text-sm">
             {nav.slice(1, -1).map((n) => (
               <li key={n.href}>
-                <Link href={n.href} aria-current={active(n.href) ? "page" : undefined} className={`rounded-md px-3 py-2 transition-colors hover:bg-mist ${active(n.href) ? "bg-mist font-semibold text-blue-strong" : ""}`}>
+                <Link href={n.href} aria-current={active(n.href) ? "page" : undefined} className={`rounded-md px-3 py-2 transition-colors hover:bg-mist ${active(n.href) ? "bg-mist font-semibold text-leaf-strong" : ""}`}>
                   {n.label}
                 </Link>
               </li>
@@ -52,7 +52,7 @@ export function Header() {
             <ul className="wrap py-4">
               {nav.map((n) => (
                 <li key={n.href} className="border-b border-slate-200">
-                  <Link href={n.href} onClick={() => setOpen(false)} aria-current={active(n.href) ? "page" : undefined} className={`block py-3 font-display text-lg ${active(n.href) ? "text-blue-strong" : ""}`}>{n.label}</Link>
+                  <Link href={n.href} onClick={() => setOpen(false)} aria-current={active(n.href) ? "page" : undefined} className={`block py-3 font-display text-lg ${active(n.href) ? "text-leaf-strong" : ""}`}>{n.label}</Link>
                 </li>
               ))}
             </ul>

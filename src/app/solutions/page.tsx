@@ -23,7 +23,7 @@ export default function Solutions() {
                 <h2 className="text-2xl sm:text-3xl">{s.title}</h2>
                 <div className="mt-6 grid gap-6 md:grid-cols-2">
                   <div><h3 className="text-base text-slate-500">The business problem</h3><p className="mt-2">{s.problem}</p></div>
-                  <div><h3 className="text-base text-blue-strong">Our proposed solution</h3><p className="mt-2">{s.solution}</p></div>
+                  <div><h3 className="text-base text-leaf-strong">Our proposed solution</h3><p className="mt-2">{s.solution}</p></div>
                 </div>
                 <div className="mt-6 rounded-lg bg-mist p-5">
                   <h3 className="text-base">Outcomes we would measure</h3>

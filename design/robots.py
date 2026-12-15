@@ -75,12 +75,12 @@ def visor(m):
 def build(role):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     white=mat('white','#EEF1F8',0.24,coat=0.6)
-    dark=mat('visor','#070D1F',0.08,coat=1.0)
-    joint=mat('joint','#2A3552',0.35,0.4)
-    blue=mat('blue','#3B82F6',0.25,coat=0.5)
-    lav=mat('lav','#A78BFA',0.28,coat=0.5)
-    glow=mat('glow','#2F8CFF',0.3,emit=2.4)
-    glowl=mat('glowl','#9B7BFA',0.3,emit=1.8)
+    dark=mat('visor','#0B0F14',0.08,coat=1.0)
+    joint=mat('joint','#313B48',0.35,0.4)
+    blue=mat('blue','#5CAB2A',0.25,coat=0.5)
+    lav=mat('lav','#9FD06C',0.28,coat=0.5)
+    glow=mat('glow','#55D028',0.3,emit=2.4)
+    glowl=mat('glowl','#8EE053',0.3,emit=1.8)
     accent={'solu':blue,'data':lav,'logi':blue,'hr':lav,'support':blue}[role]
 
     sphere((0,0,HZ),(HA,HB,HC),white)
@@ -133,7 +133,7 @@ def build(role):
             tube([(x,0,3.3),(x,0,h)],0.03,joint,False); sphere((x,0,h),(0.09,0.09,0.09),glowl)
     elif role=='logi':
         arm(-1,(-0.64,-0.92,0.82)); arm(1,(0.64,-0.92,0.82))
-        card=mat('card','#C99A6B',0.75); tape=mat('tape','#3B82F6',0.4)
+        card=mat('card','#C99A6B',0.75); tape=mat('tape','#5CAB2A',0.4)
         box((0,-1.05,0.86),(1.05,0.62,0.68),card,0.05)
         box((0,-1.05,0.86),(0.18,0.635,0.695),tape,0.01)
         cap=sphere((0,0,3.02),(1.02,0.88,0.55),blue)
@@ -171,11 +171,11 @@ def build(role):
         o=bpy.data.objects.new('a',l); sc.collection.objects.link(o); o.location=loc
         o.rotation_euler=(Vector((0,0,1.7))-o.location).to_track_quat('-Z','Y').to_euler()
     area((-4,-5,6),330,4,'#FFFFFF')
-    area((6,-3,2),90,4,'#DCE8FF')
-    area((3.5,4,4),500,2,'#7FB0FF')
-    area((-4.5,3,2.5),350,2,'#B9A2FF')
+    area((6,-3,2),90,4,'#F0F6EC')
+    area((3.5,4,4),500,2,'#D8F5C8')
+    area((-4.5,3,2.5),350,2,'#EAF7E0')
     w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True
-    bg=w.node_tree.nodes['Background']; bg.inputs['Color'].default_value=lin('#C9D4EE'); bg.inputs['Strength'].default_value=0.4
+    bg=w.node_tree.nodes['Background']; bg.inputs['Color'].default_value=lin('#D5DCD3'); bg.inputs['Strength'].default_value=0.4
     sc.render.engine='CYCLES'; sc.cycles.samples=56; sc.cycles.use_denoising=True
     sc.render.film_transparent=True
     sc.render.resolution_x=900; sc.render.resolution_y=960

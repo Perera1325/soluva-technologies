@@ -50,7 +50,7 @@ export function ReviewForm() {
       </label>
       <label className="field sm:col-span-2">Your feedback<textarea name="review" required rows={5} maxLength={2000} /></label>
       <label className="flex items-start gap-3 text-sm sm:col-span-2">
-        <input type="checkbox" name="publish" value="yes" className="mt-1 size-5 shrink-0 accent-blue-strong" />
+        <input type="checkbox" name="publish" value="yes" className="mt-1 size-5 shrink-0 accent-leaf-strong" />
         <span>Soluva may publish my name, company, country, rating and feedback on this website (optional).</span>
       </label>
       <p className="text-sm text-slate-600 sm:col-span-2">See the <Link className="link" href="/privacy">privacy notice</Link>.</p>

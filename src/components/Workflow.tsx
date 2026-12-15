@@ -15,7 +15,7 @@ export function Workflow() {
     <div className="wrap overflow-x-clip py-20">
       <ol ref={ref} className="relative space-y-10">
         <div aria-hidden className="absolute bottom-0 left-4 top-0 w-1 rounded bg-slate-200 md:left-8" />
-        <motion.div aria-hidden style={{ scaleY }} className="absolute bottom-0 left-4 top-0 w-1 origin-top rounded bg-gradient-to-b from-blue to-lav md:left-8" />
+        <motion.div aria-hidden style={{ scaleY }} className="absolute bottom-0 left-4 top-0 w-1 origin-top rounded bg-gradient-to-b from-leaf to-mint md:left-8" />
         {approachSteps.map((s, i) => (
           <motion.li data-reveal key={s.name} initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} className="relative pl-12 md:pl-24">
             <div className="grid items-center gap-6 rounded-lg bg-mist p-7 sm:p-10 md:grid-cols-[1fr_auto]">

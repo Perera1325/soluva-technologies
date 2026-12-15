@@ -10,7 +10,7 @@ export function PageHero({ title, intro }: { title: string; intro: string }) {
     <section className="relative overflow-hidden border-b border-slate-200">
       <DotField />
       <div className="wrap relative pt-24 pb-14 md:pt-36">
-        <h1 className="max-w-4xl text-4xl leading-[1.02] sm:text-6xl lg:text-7xl">{title}</h1>
+        <h1 className="accent-line max-w-4xl text-4xl leading-[1.02] sm:text-6xl lg:text-7xl">{title}</h1>
         <p className="mt-6 max-w-2xl text-lg text-slate-600">{intro}</p>
       </div>
     </section>
@@ -20,7 +20,7 @@ export function PageHero({ title, intro }: { title: string; intro: string }) {
 export function SectionHead({ title, intro }: { title: string; intro?: string }) {
   return (
     <Reveal className="mb-10 max-w-2xl">
-      <h2 className="text-3xl sm:text-4xl">{title}</h2>
+      <h2 className="accent-line text-3xl sm:text-4xl">{title}</h2>
       {intro && <p className="mt-4 text-lg opacity-80">{intro}</p>}
     </Reveal>
   );

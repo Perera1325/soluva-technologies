@@ -2,9 +2,9 @@
 export type RobotName = "solu" | "data" | "logi" | "hr" | "support";
 
 const alt: Record<RobotName, string> = {
-  solu: "SOLU, the white Soluva robot mascot with glowing blue eyes",
+  solu: "SOLU, the white Soluva robot mascot with glowing green eyes",
   data: "Data Bot holding a small bar chart",
-  logi: "Logi Bot in a blue cap carrying a parcel",
+  logi: "Logi Bot in a green cap carrying a parcel",
   hr: "HR Bot smiling and holding a staff profile card",
   support: "Support Bot wearing a headset",
 };
