@@ -33,7 +33,7 @@ export const founder: Person = {
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
   photo: "/founder.jpg",
   linkedin: "https://www.linkedin.com/in/vinod-perera-a2136131a",
-  github: "https://github.com/Perera1325",
+  phone: "+94 704856979",
   // Draft wording: review before publishing.
   message:
     "I started Soluva because good software should remove friction from people's work, not add to it. My aim is to listen closely, explain things plainly and build technology that earns its place in your business.",
