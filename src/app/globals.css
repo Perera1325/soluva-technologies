@@ -40,6 +40,20 @@
   .float { animation: float 6s ease-in-out infinite; }
 }
 
+.logo-look { animation: logo-look 4.5s ease-in-out infinite; }
+.logo-blink { animation: logo-blink 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+@keyframes logo-look {
+  0%, 10%, 90%, 100% { transform: translateX(0); }
+  22%, 40% { transform: translateX(-3.2px); }
+  55%, 75% { transform: translateX(3.2px); }
+}
+
+@keyframes logo-blink {
+  0%, 44%, 50%, 94%, 100% { transform: scaleY(1); }
+  47%, 97% { transform: scaleY(0.12); }
+}
+
 @keyframes float {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 -10px; }
