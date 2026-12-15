@@ -17,7 +17,7 @@ export const contact: { email: string | null; phone: string | null; linkedin: st
 export const founder = {
   name: "Vinod Ravindu Perera",
   role: "Founder – Soluva Technologies",
-  slogan: "Make a Better World with Software!",
+  slogan: "Creating a Better World Through Intelligent Innovation",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
   photo: "/founder.jpg" as string | null,
   linkedin: "https://www.linkedin.com/in/vinod-perera-a2136131a",
