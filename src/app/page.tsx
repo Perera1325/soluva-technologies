@@ -152,7 +152,7 @@ export default function Home() {
 
       <section className="bg-navy py-20 text-white sm:py-24">
         <div className="wrap">
-          <SectionHead title="Our founders" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+          <SectionHead title="Meet our team" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
           <Reveal><TeamGrid /></Reveal>
         </div>
       </section>
