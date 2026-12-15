@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { BarChart3, Bot, Cloud, Code2, FileSearch, GitBranch, Sparkles, Zap } from "lucide-react";
+import { ArrowRight, BarChart3, Bot, Cloud, Code2, FileSearch, GitBranch, Sparkles, Zap } from "lucide-react";
 import { CTA, FounderProfile, SectionHead } from "@/components/Blocks";
+import { DotField } from "@/components/DotField";
 import { HeroConsole } from "@/components/HeroConsole";
 import { Reveal } from "@/components/Motion";
 import { ProblemCards } from "@/components/ProblemCards";
@@ -31,16 +32,32 @@ const preview = [
 export default function Home() {
   return (
     <>
+      <section className="relative overflow-hidden">
+        <DotField />
+        <div className="wrap relative flex min-h-[max(30rem,calc(100svh-19rem))] flex-col justify-between gap-16 pt-12 pb-10 sm:pt-20">
+          <div className="max-w-xl">
+            <p className="inline-flex items-center gap-2 bg-blue-strong px-3 py-1.5 text-sm font-semibold text-white"><Sparkles size={16} aria-hidden /> AI for offices</p>
+            <p className="mt-4 text-lg font-semibold sm:text-xl">Your team already has the work.<br className="hidden sm:block" /> We help AI make it easier.</p>
+            <Link href="/services#ai-for-offices" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-blue-strong hover:underline">See how <ArrowRight size={18} aria-hidden /></Link>
+          </div>
+          <h1 className="text-[clamp(2.75rem,8.4vw,7.25rem)] leading-[0.95] tracking-[-0.035em]">Turning Complexity<br />Into Clarity.</h1>
+        </div>
+      </section>
+
+      <section className="grid border-y border-slate-200 lg:grid-cols-[1fr_1fr_1fr]">
+        <p className="px-5 py-8 font-display text-2xl leading-tight sm:px-8 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))]">Start with one task.</p>
+        <p className="border-slate-200 px-5 pb-8 text-lg text-slate-600 sm:px-8 lg:border-x lg:pt-8">We transform complex business challenges into intelligent digital solutions.</p>
+        <div className="flex flex-col items-start justify-center gap-3 bg-blue-strong px-5 py-8 text-white sm:flex-row sm:items-center sm:justify-start sm:px-8">
+          <Link href="/contact" className="btn bg-navy text-white hover:bg-deep">Let&apos;s Work Together</Link>
+          <Link href="/solutions" className="btn btn-outline">Explore Our Solutions</Link>
+        </div>
+      </section>
+
       <section className="bg-navy text-white">
-        <div className="wrap grid items-center gap-12 py-16 lg:grid-cols-[1.1fr_1fr] lg:py-24">
+        <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">
           <div>
-            <h1 className="text-5xl sm:text-6xl">Turning Complexity Into Clarity.</h1>
-            <p className="mt-6 max-w-xl text-lg text-slate-300 sm:text-xl">We transform complex business challenges into intelligent digital solutions, and help your people use AI with confidence.</p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href="/solutions" className="btn btn-primary">Explore Our Solutions</Link>
-              <Link href="/contact" className="btn btn-outline">Let&apos;s Work Together</Link>
-            </div>
-            <p className="mt-8 text-sm text-slate-400">Based in Sri Lanka. Working with clients worldwide.</p>
+            <h2 className="text-3xl sm:text-4xl">From tangled to clear</h2>
+            <p className="mt-4 max-w-xl text-lg text-slate-300">Switch between before and after to see what we mean: the same work, with every stream in its own lane.</p>
           </div>
           <HeroConsole />
         </div>

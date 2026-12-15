@@ -55,4 +55,4 @@ Reviews arrive in Netlify under the `client-feedback` form (add an email notific
 - Check that the name "Soluva" is free for company registration, trademark and domain.
 
 ## Artwork
-The robots in `public/robots` are original 3D renders made with `design/robots.py` (Blender Python module: `pip install bpy`, then `python robots.py solu data logi hr support`). The script writes PNG files, which were then cropped and converted to WebP. Social sharing images are in `public/og`. No stock or third-party images are used. Fonts: Sora and Inter, bundled through Fontsource.
+The robots in `public/robots` are original 3D renders made with `design/robots.py` (Blender Python module: `pip install bpy`, then `python robots.py solu data logi hr support`). The script writes PNG files, which were then cropped and converted to WebP. Social sharing images are in `public/og`. No stock or third-party images are used. Font: Sora, bundled through Fontsource.

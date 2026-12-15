@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/inter";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import "@fontsource-variable/sora";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -21,6 +22,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <noscript><style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style></noscript>
         <a href="#main" className="sr-only z-[60] rounded-full bg-white px-4 py-2 font-semibold focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
         <MotionProvider>
+          <aside aria-label="Availability" className="bg-navy px-5 py-2.5 text-center text-sm text-white">
+            <span className="font-semibold">Online worldwide, on-site in Sri Lanka</span>
+            <Link href="/services" className="ml-4 inline-flex items-center gap-1 font-semibold text-lav hover:underline">Our services <ArrowRight size={14} aria-hidden /></Link>
+          </aside>
           <Header />
           <main id="main">{children}</main>
           <Footer />

@@ -12,7 +12,7 @@ export function Workflow() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.7", "end 0.7"] });
   const scaleY = useSpring(scrollYProgress, { stiffness: 120, damping: 30 });
   return (
-    <div className="wrap py-20">
+    <div className="wrap overflow-x-clip py-20">
       <ol ref={ref} className="relative space-y-10">
         <div aria-hidden className="absolute bottom-0 left-4 top-0 w-1 rounded bg-slate-200 md:left-8" />
         <motion.div aria-hidden style={{ scaleY }} className="absolute bottom-0 left-4 top-0 w-1 origin-top rounded bg-gradient-to-b from-blue to-lav md:left-8" />

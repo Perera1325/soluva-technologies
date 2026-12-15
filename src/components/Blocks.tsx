@@ -3,13 +3,15 @@ import { Github, Linkedin } from "./Icons";
 import { founder } from "@/lib/site";
 import { projects } from "@/lib/projects";
 import { Reveal } from "./Motion";
+import { DotField } from "./DotField";
 
 export function PageHero({ title, intro }: { title: string; intro: string }) {
   return (
-    <section className="bg-navy text-white">
-      <div className="wrap py-16 md:py-20">
-        <h1 className="max-w-3xl text-4xl sm:text-5xl">{title}</h1>
-        <p className="mt-5 max-w-2xl text-lg text-slate-300">{intro}</p>
+    <section className="relative overflow-hidden border-b border-slate-200">
+      <DotField />
+      <div className="wrap relative pt-24 pb-14 md:pt-36">
+        <h1 className="max-w-4xl text-4xl leading-[1.02] sm:text-6xl lg:text-7xl">{title}</h1>
+        <p className="mt-6 max-w-2xl text-lg text-slate-600">{intro}</p>
       </div>
     </section>
   );
