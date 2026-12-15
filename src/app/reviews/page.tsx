@@ -12,12 +12,12 @@ export default function Reviews() {
       <section className="py-16">
         <div className="wrap">
           {reviews.length === 0 ? (
-            <p className="max-w-2xl border-l-4 border-leaf pl-5 text-lg text-slate-600">No reviews have been published yet. If you have worked with us, yours can be the first.</p>
+            <p className="max-w-2xl border-l-4 border-aqua pl-5 text-lg text-slate-600">No reviews have been published yet. If you have worked with us, yours can be the first.</p>
           ) : (
             <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {reviews.map((r) => (
                 <li key={r.name + r.text} className="card p-7">
-                  <p className="text-leaf-strong" role="img" aria-label={`${r.rating} out of 5`}>{"★".repeat(r.rating)}{"☆".repeat(5 - r.rating)}</p>
+                  <p className="text-aqua-strong" role="img" aria-label={`${r.rating} out of 5`}>{"★".repeat(r.rating)}{"☆".repeat(5 - r.rating)}</p>
                   <blockquote className="mt-3">{r.text}</blockquote>
                   <p className="mt-5 font-semibold">{r.name}</p>
                   <p className="text-sm text-slate-600">{[r.role, r.company, r.country].filter(Boolean).join(", ")}</p>

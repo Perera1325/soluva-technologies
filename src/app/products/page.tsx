@@ -16,7 +16,7 @@ export default function Products() {
           <Reveal key={p.name}>
             <article className="card grid overflow-hidden lg:grid-cols-2">
               <div className="p-7 sm:p-10">
-                <p className="inline-block rounded-md bg-mint/20 px-3 py-1 text-sm font-semibold text-leaf-strong">Concept, not yet built</p>
+                <p className="inline-block rounded-md bg-foam/20 px-3 py-1 text-sm font-semibold text-aqua-strong">Concept, not yet built</p>
                 <h2 className="mt-4 text-2xl sm:text-3xl">{p.name}</h2>
                 <p className="mt-4 text-slate-600">{p.text}</p>
                 <ul className="mt-5 list-disc space-y-1 pl-5">{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
@@ -27,7 +27,7 @@ export default function Products() {
                   {p.panel.map((row, i) => (
                     <div key={row} className="rounded-xl border border-white/15 bg-white/10 p-4">
                       <p className="text-sm font-medium">{row}</p>
-                      <div aria-hidden className="mt-3 h-2 rounded-md bg-gradient-to-r from-leaf to-mint" style={{ width: `${85 - i * 22}%` }} />
+                      <div aria-hidden className="mt-3 h-2 rounded-md bg-gradient-to-r from-aqua to-foam" style={{ width: `${85 - i * 22}%` }} />
                     </div>
                   ))}
                 </div>

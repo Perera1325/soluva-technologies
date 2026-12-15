@@ -5,9 +5,9 @@ import { Robot } from "./Robot";
 
 // Each pair uses identical path commands so one can morph smoothly into the other.
 const threads = [
-  { color: "#6DBE35", messy: "M10 30 C 190 30, 20 170, 150 130 C 260 90, 120 20, 330 130", clear: "M10 30 C 60 30, 100 30, 150 30 C 210 30, 270 30, 330 30" },
+  { color: "#22C3C8", messy: "M10 30 C 190 30, 20 170, 150 130 C 260 90, 120 20, 330 130", clear: "M10 30 C 60 30, 100 30, 150 30 C 210 30, 270 30, 330 30" },
   { color: "#F4F7F2", messy: "M10 80 C 90 190, 210 -20, 180 80 C 140 190, 300 170, 330 30", clear: "M10 80 C 60 80, 100 80, 150 80 C 210 80, 270 80, 330 80" },
-  { color: "#A6DC7C", messy: "M10 130 C 220 100, 40 0, 210 40 C 330 70, 170 180, 330 80", clear: "M10 130 C 60 130, 100 130, 150 130 C 210 130, 270 130, 330 130" },
+  { color: "#FF7A59", messy: "M10 130 C 220 100, 40 0, 210 40 C 330 70, 170 180, 330 80", clear: "M10 130 C 60 130, 100 130, 150 130 C 210 130, 270 130, 330 130" },
 ];
 const rows = ["Claims", "Orders", "Reports"];
 
@@ -25,7 +25,7 @@ export function HeroConsole() {
           <p className="text-sm font-medium" aria-live="polite">{clear ? "Clear, connected work" : "Tangled work"}</p>
           <div className="flex rounded-md bg-navy p-1 text-xs" role="group" aria-label="Compare before and after">
             {[false, true].map((v) => (
-              <button key={String(v)} type="button" aria-pressed={clear === v} onClick={() => setClear(v)} className={`min-h-8 rounded px-3 transition-colors ${clear === v ? "bg-leaf-strong text-white" : "text-slate-300 hover:text-white"}`}>
+              <button key={String(v)} type="button" aria-pressed={clear === v} onClick={() => setClear(v)} className={`min-h-8 rounded px-3 transition-colors ${clear === v ? "bg-aqua-strong text-white" : "text-slate-300 hover:text-white"}`}>
                 {v ? "After" : "Before"}
               </button>
             ))}

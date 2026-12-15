@@ -19,7 +19,7 @@ export default function Industries() {
               <h2 className="text-3xl sm:text-4xl">{ind.name}</h2>
               <p className="mt-4 text-lg text-slate-600">{ind.summary}</p>
               <h3 className="mt-7 text-base">What we can develop</h3>
-              <ul className="mt-3 space-y-3">{ind.items.map((t) => <li key={t} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-leaf-strong" aria-hidden />{t}</li>)}</ul>
+              <ul className="mt-3 space-y-3">{ind.items.map((t) => <li key={t} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-aqua-strong" aria-hidden />{t}</li>)}</ul>
               <Link href="/contact" className="link mt-7 inline-block">Talk about {ind.name.toLowerCase()}</Link>
             </div>
             <div className="bg-navy grid min-h-72 place-items-center rounded-xl p-6">

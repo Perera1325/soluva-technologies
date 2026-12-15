@@ -21,7 +21,7 @@ export default function Services() {
             </div>
             <div className="rounded-lg bg-mist p-7">
               <h3 className="text-lg">What is included</h3>
-              <ul className="mt-4 space-y-3">{s.includes.map((i) => <li key={i} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-leaf-strong" aria-hidden />{i}</li>)}</ul>
+              <ul className="mt-4 space-y-3">{s.includes.map((i) => <li key={i} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-aqua-strong" aria-hidden />{i}</li>)}</ul>
             </div>
           </section>
         ))}

@@ -23,13 +23,13 @@ export function ProblemCards() {
           <li key={title}>
             <Spotlight className="h-full rounded-lg border border-slate-200 bg-white">
               <div className="flex h-full min-h-56 flex-col p-6" onPointerEnter={(e) => e.pointerType === "mouse" && setOpen(i)} onPointerLeave={(e) => e.pointerType === "mouse" && setOpen(null)}>
-                <Icon className="text-leaf-strong" aria-hidden />
+                <Icon className="text-aqua-strong" aria-hidden />
                 <h3 className="mt-4 text-xl">{title}</h3>
                 <svg viewBox="0 0 200 30" className="my-3 h-8 w-full" aria-hidden>
-                  <motion.path fill="none" stroke={on ? "#3D7A18" : "#8FCB63"} strokeWidth="2.5" strokeLinecap="round" initial={false} animate={{ d: on ? "M4 15 C 30 15, 50 15, 70 15 C 100 15, 130 15, 196 15" : "M4 15 C 90 -20, 10 50, 80 20 C 150 -25, 90 55, 196 15" }} transition={{ duration: 0.6 }} />
+                  <motion.path fill="none" stroke={on ? "#0B6E7A" : "#7CCFD0"} strokeWidth="2.5" strokeLinecap="round" initial={false} animate={{ d: on ? "M4 15 C 30 15, 50 15, 70 15 C 100 15, 130 15, 196 15" : "M4 15 C 90 -20, 10 50, 80 20 C 150 -25, 90 55, 196 15" }} transition={{ duration: 0.6 }} />
                 </svg>
                 <p id={`answer-${href}-${i}`} hidden={!on} className="text-slate-600">{answer} <a className="link" href={`/solutions#${href}`}>See the solution</a></p>
-                <button type="button" aria-expanded={on} onClick={() => setOpen(on ? null : i)} className="mt-auto min-h-11 self-start pt-2 text-sm font-semibold text-leaf-strong">
+                <button type="button" aria-expanded={on} onClick={() => setOpen(on ? null : i)} className="mt-auto min-h-11 self-start pt-2 text-sm font-semibold text-aqua-strong">
                   {on ? "Hide our approach" : "Show our approach"}
                 </button>
               </div>

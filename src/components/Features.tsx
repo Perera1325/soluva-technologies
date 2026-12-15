@@ -18,7 +18,7 @@ export function Features() {
               <Robot name={f.bot} className="w-40 sm:w-56" />
             </div>
             <div className={`self-center pb-12 md:py-16 ${i % 2 ? "md:pr-12" : "md:pl-12"}`}>
-              <p className="flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-leaf" />{f.label}</p>
+              <p className="flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-aqua" />{f.label}</p>
               <h3 className="mt-4 text-3xl sm:text-4xl">{f.title}</h3>
               <p className="mt-4 max-w-md text-lg text-slate-600">{f.text}</p>
               <Link href={f.href} className="btn btn-primary mt-7" aria-label={`Learn more about ${f.title}`}>Learn more <ArrowRight size={18} aria-hidden /></Link>

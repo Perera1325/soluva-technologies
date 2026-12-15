@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} | ${site.tagline}`, template: `%s | ${site.name}` },
   description: site.description,
 };
-export const viewport: Viewport = { themeColor: "#1C242F" };
+export const viewport: Viewport = { themeColor: "#111B2E" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MotionProvider>
           <aside aria-label="Availability" className="bg-navy px-5 py-2.5 text-center text-sm text-white">
             <span className="font-semibold">Online worldwide, on-site in Sri Lanka</span>
-            <Link href="/services" className="ml-4 inline-flex items-center gap-1 font-semibold text-mint hover:underline">Our services <ArrowRight size={14} aria-hidden /></Link>
+            <Link href="/services" className="ml-4 inline-flex items-center gap-1 font-semibold text-foam hover:underline">Our services <ArrowRight size={14} aria-hidden /></Link>
           </aside>
           <Header />
           <main id="main">{children}</main>

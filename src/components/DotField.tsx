@@ -55,7 +55,7 @@ export function DotField() {
       seed = 7;
       dots = Array.from({ length: Math.min(Math.round((w * h) / 210), 6000) }, () => {
         const tint = rand();
-        return { x: rand() * w, y: rand() * h, r: 0.6 + rand() * 1.1, p: rand() * 6.28, c: tint > 0.96 ? "#8fd05f" : tint > 0.93 ? "#b9e49a" : "#c9ced9" };
+        return { x: rand() * w, y: rand() * h, r: 0.6 + rand() * 1.1, p: rand() * 6.28, c: tint > 0.96 ? "#3cc9cf" : tint > 0.93 ? "#ffa58c" : "#c9ced9" };
       });
       draw(0);
     };

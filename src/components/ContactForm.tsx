@@ -28,7 +28,7 @@ export function ContactForm() {
   if (status === "sent")
     return (
       <div role="status" className="card p-8">
-        <CheckCircle2 className="text-leaf-strong" aria-hidden />
+        <CheckCircle2 className="text-aqua-strong" aria-hidden />
         <h2 className="mt-3 text-2xl">Your enquiry was sent</h2>
         <p className="mt-2 text-slate-600">Thank you. We will reply to the business email you gave.</p>
         <button type="button" className="btn btn-outline mt-6" onClick={() => setStatus("idle")}>Send another enquiry</button>
@@ -56,7 +56,7 @@ export function ContactForm() {
       </label>
       <label className="field sm:col-span-2">Message<textarea name="message" required rows={5} maxLength={4000} /></label>
       <label className="flex items-start gap-3 text-sm sm:col-span-2">
-        <input type="checkbox" name="consent" value="yes" required className="mt-1 size-5 shrink-0 accent-leaf-strong" />
+        <input type="checkbox" name="consent" value="yes" required className="mt-1 size-5 shrink-0 accent-aqua-strong" />
         <span>I agree that Soluva Technologies may use these details to reply to my enquiry, as described in the <Link className="link" href="/privacy">privacy notice</Link>.</span>
       </label>
       <p className="text-sm text-slate-600 sm:col-span-2">Please do not include passwords, ID numbers or other sensitive information.</p>

@@ -21,7 +21,7 @@ export function ArticleList() {
               <Link href={`/insights/${a.slug}`} className="flex h-full flex-col">
                 <span aria-hidden className={`block ${i < 2 ? "h-40" : "h-28"} bg-deep`} />
                 <span className="flex grow flex-col p-6">
-                  <span className="text-sm font-semibold text-leaf-strong">{a.category}</span>
+                  <span className="text-sm font-semibold text-aqua-strong">{a.category}</span>
                   <span className="mt-2 font-display text-xl font-semibold leading-snug">{a.title}</span>
                   <span className="mt-3 text-slate-600">{a.summary}</span>
                   <span className="mt-auto pt-5 text-sm text-slate-500">Sample article</span>

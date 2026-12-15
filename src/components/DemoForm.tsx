@@ -52,7 +52,7 @@ export function DemoForm() {
       <label className="field sm:col-span-2">Anything we should know (optional)<textarea name="message" rows={4} maxLength={2000} /></label>
       <p className="text-sm text-slate-600 sm:col-span-2">See the <Link className="link" href="/privacy">privacy notice</Link>.</p>
       {status === "error" && <p role="alert" className="rounded-md bg-red-50 p-4 text-sm text-red-800 sm:col-span-2">Your request was not sent. Check your connection and try again. Your details are still in the form.</p>}
-      <button type="submit" disabled={status === "sending"} className="btn btn-primary justify-self-start disabled:opacity-60">{status === "sending" ? "Sending request…" : "Book a demo"}</button>
+      <button type="submit" disabled={status === "sending"} className="btn btn-spark justify-self-start disabled:opacity-60">{status === "sending" ? "Sending request…" : "Book a demo"}</button>
     </form>
   );
 }
