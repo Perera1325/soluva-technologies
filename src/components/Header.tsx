@@ -29,10 +29,10 @@ export function Header() {
       <div className="wrap flex h-18 items-center justify-between gap-4">
         <Link href="/" aria-label="Soluva Technologies home" className="shrink-0"><Logo /></Link>
         <nav aria-label="Main" className="hidden xl:block">
-          <ul className="flex items-center gap-1 text-sm">
+          <ul className="flex items-center gap-0 text-sm 2xl:gap-1">
             {nav.slice(1, -1).map((n) => (
               <li key={n.href}>
-                <Link href={n.href} aria-current={active(n.href) ? "page" : undefined} className={`rounded-md px-3 py-2 transition-colors hover:bg-mist ${active(n.href) ? "bg-mist font-semibold text-aqua-strong" : ""}`}>
+                <Link href={n.href} aria-current={active(n.href) ? "page" : undefined} className={`rounded-md px-2 py-2 transition-colors 2xl:px-3 hover:bg-mist ${active(n.href) ? "bg-mist font-semibold text-aqua-strong" : ""}`}>
                   {n.label}
                 </Link>
               </li>

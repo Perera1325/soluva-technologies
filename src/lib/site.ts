@@ -99,5 +99,6 @@ export const nav = [
   { href: "/approach", label: "Approach" },
   { href: "/insights", label: "Insights" },
   { href: "/reviews", label: "Reviews" },
+  { href: "/volunteer", label: "Volunteer" },
   { href: "/contact", label: "Contact" },
 ];
