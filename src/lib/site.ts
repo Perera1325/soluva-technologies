@@ -19,7 +19,7 @@ export const founder = {
   role: "Founder – Soluva Technologies",
   slogan: "Make a Better World with Software!",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
-  photo: null as string | null,
+  photo: "/founder.jpg" as string | null,
   linkedin: "https://www.linkedin.com/in/vinod-perera-a2136131a",
   github: "https://github.com/Perera1325",
   // Draft wording: review before publishing.
