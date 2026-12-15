@@ -23,7 +23,7 @@ export function ImpactBoard() {
       )}
       <ul className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-3 ${any ? "" : "mt-6"}`}>
         {metrics.map(([label, value]) => (
-          <li key={label} className="rounded-2xl bg-white p-6 text-night">
+          <li key={label} className="rounded-2xl bg-white p-6 text-navy">
             <p className="text-sm font-semibold text-slate-600">{label}</p>
             <p className={`mt-2 font-display ${value ? "text-4xl" : "text-lg text-slate-500"}`}>{value ?? "Not yet verified"}</p>
           </li>
@@ -35,7 +35,7 @@ export function ImpactBoard() {
       ) : (
         <ul className="mt-6 grid gap-3">
           {reports.map((r) => (
-            <li key={r.file}><a href={r.file} className="flex items-center justify-between rounded-xl bg-white p-5 text-night hover:bg-sage"><span><span className="block text-sm text-slate-600">{r.month}</span><span className="font-semibold">{r.title}</span></span><Download aria-hidden /></a></li>
+            <li key={r.file}><a href={r.file} className="flex items-center justify-between rounded-xl bg-white p-5 text-navy hover:bg-mist"><span><span className="block text-sm text-slate-600">{r.month}</span><span className="font-semibold">{r.title}</span></span><Download aria-hidden /></a></li>
           ))}
         </ul>
       )}

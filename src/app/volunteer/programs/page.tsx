@@ -18,17 +18,17 @@ export default function Programs() {
               <h2 className="mt-1 text-3xl sm:text-5xl">{p.title}</h2>
               <p className="mt-4"><Planned /></p>
               <p className="mt-6 max-w-2xl text-lg text-slate-700">{p.description}</p>
-              <div className="mt-6 max-w-2xl rounded-xl border-l-4 border-gold bg-gold/15 p-5 text-sm">
+              <div className="mt-6 max-w-2xl rounded-xl border-l-4 border-aqua bg-mist p-5 text-sm">
                 {p.notes.map((n) => <p key={n} className="mt-1 first:mt-0">{n}</p>)}
               </div>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link href={`/volunteer/remember?program=${p.id}`} className="btn btn-forest">Remember a loved one</Link>
+                <Link href={`/volunteer/remember?program=${p.id}`} className="btn btn-primary">Remember a loved one</Link>
                 <Link href="/volunteer#contribute" className="btn btn-outline">Send a contribution intent</Link>
               </div>
             </div>
-            <div className="h-fit rounded-2xl bg-forest p-7 text-white">
+            <div className="h-fit rounded-2xl bg-deep p-7 text-white">
               <h3 className="text-lg">{p.id === "tree" ? "What each tribute holds" : "What it includes"}</h3>
-              <ul className="mt-4 space-y-3">{p.features.map((f) => <li key={f} className="flex gap-3"><Check aria-hidden className="mt-0.5 shrink-0 text-gold" />{f}</li>)}</ul>
+              <ul className="mt-4 space-y-3">{p.features.map((f) => <li key={f} className="flex gap-3"><Check aria-hidden className="mt-0.5 shrink-0 text-aqua" />{f}</li>)}</ul>
             </div>
           </div>
         </VSection>

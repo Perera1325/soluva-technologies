@@ -2,9 +2,9 @@ import { Reveal } from "@/components/Motion";
 
 export function VHero({ title, intro }: { title: string; intro: string }) {
   return (
-    <section className="bg-gradient-to-b from-night to-forest text-white">
+    <section className="bg-gradient-to-b from-navy to-deep text-white">
       <div className="wrap py-16 sm:py-24">
-        <p className="text-sm font-semibold text-gold">Soluva · Make a Better World</p>
+        <p className="text-sm font-semibold text-aqua">Soluva · Make a Better World</p>
         <h1 className="mt-4 max-w-4xl text-4xl sm:text-6xl">{title}</h1>
         <p className="mt-6 max-w-2xl text-lg text-slate-200">{intro}</p>
       </div>
@@ -13,7 +13,7 @@ export function VHero({ title, intro }: { title: string; intro: string }) {
 }
 
 export function VSection({ id, tone = "paper", title, intro, children }: { id?: string; tone?: "paper" | "night" | "forest" | "white"; title?: string; intro?: string; children: React.ReactNode }) {
-  const bg = { paper: "bg-paper text-night", white: "bg-white text-night", night: "bg-night text-white", forest: "bg-forest text-white" }[tone];
+  const bg = { paper: "bg-mist text-navy", white: "bg-white text-navy", night: "bg-navy text-white", forest: "bg-deep text-white" }[tone];
   return (
     <section id={id} className={`${bg} py-16 sm:py-24`}>
       <div className="wrap">
@@ -30,5 +30,5 @@ export function VSection({ id, tone = "paper", title, intro, children }: { id?: 
 }
 
 export function Planned() {
-  return <span className="inline-block rounded-full border border-gold-deep/40 bg-gold/20 px-3 py-1 text-xs font-semibold text-gold-deep">Planned, not yet running</span>;
+  return <span className="inline-block rounded-full border border-aqua-strong/40 bg-mist px-3 py-1 text-xs font-semibold text-aqua-strong">Planned, not yet running</span>;
 }

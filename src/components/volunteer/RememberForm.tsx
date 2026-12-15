@@ -68,7 +68,7 @@ export function RememberForm() {
 
   if (status === "sent")
     return (
-      <div role="status" className="rounded-2xl bg-white p-8 text-night">
+      <div role="status" className="rounded-2xl bg-white p-8 text-navy">
         <h2 className="text-2xl">Your tribute is waiting for review</h2>
         <p className="mt-3">Thank you. We have received it. Nothing is published until our team has reviewed and approved it, and no payment has been taken.</p>
         <p className="mt-3">A tribute is never shown as a planted tree or a delivered meal until that has really happened and been verified.</p>
@@ -76,11 +76,11 @@ export function RememberForm() {
     );
 
   return (
-    <form name="memorial-submission" method="POST" action="/__forms.html" encType="multipart/form-data" onSubmit={submit} className="grid gap-8 rounded-2xl bg-white p-6 text-night shadow-2xl shadow-black/20 sm:p-8">
+    <form name="memorial-submission" method="POST" action="/__forms.html" encType="multipart/form-data" onSubmit={submit} className="grid gap-8 rounded-2xl bg-white p-6 text-navy shadow-2xl shadow-black/20 sm:p-8">
       <input type="hidden" name="form-name" value="memorial-submission" />
       <input type="hidden" name="status" value="pending review" />
       <p hidden><label>Leave this empty <input name="bot-field" tabIndex={-1} autoComplete="off" /></label></p>
-      <p role="note" className="rounded-lg border border-gold/60 bg-gold/15 p-4 text-sm"><strong>Online donations are not open yet.</strong> This form records your tribute and your intended contribution. No payment is taken, and nothing is published until we review it.</p>
+      <p role="note" className="rounded-lg border border-aqua bg-mist p-4 text-sm"><strong>Online donations are not open yet.</strong> This form records your tribute and your intended contribution. No payment is taken, and nothing is published until we review it.</p>
 
       <fieldset className="grid gap-4 sm:grid-cols-2">
         <legend className="mb-2 text-lg font-semibold">About you</legend>
@@ -101,7 +101,7 @@ export function RememberForm() {
           <span className="text-xs font-normal text-slate-600">Up to 500 characters.</span>
         </label>
         <label className="field sm:col-span-2">Photograph (optional)
-          <input name="photo" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" onChange={onPhoto} className="!min-h-0 file:mr-4 file:rounded-full file:border-0 file:bg-sage file:px-4 file:py-2 file:font-semibold" />
+          <input name="photo" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" onChange={onPhoto} className="!min-h-0 file:mr-4 file:rounded-full file:border-0 file:bg-mist file:px-4 file:py-2 file:font-semibold" />
           <span className="text-xs font-normal text-slate-600">JPG, PNG or WebP, up to 4 MB. Only share a photograph you have the right to share.</span>
           {photoError && <span role="alert" className="text-sm text-red-800">{photoError}</span>}
         </label>
@@ -111,8 +111,8 @@ export function RememberForm() {
         <legend className="mb-2 text-lg font-semibold">Program</legend>
         <div className="grid gap-2 sm:grid-cols-3">
           {programs.map((p) => (
-            <label key={p.id} className={`flex cursor-pointer items-center gap-3 rounded-lg border p-3 text-sm ${program === p.id ? "border-forest bg-sage/50 font-semibold" : "border-slate-300"}`}>
-              <input type="radio" name="program" value={p.title} checked={program === p.id} onChange={() => setProgram(p.id)} className="size-4 accent-forest" />{p.title}
+            <label key={p.id} className={`flex cursor-pointer items-center gap-3 rounded-lg border p-3 text-sm ${program === p.id ? "border-aqua-strong bg-mist font-semibold" : "border-slate-300"}`}>
+              <input type="radio" name="program" value={p.title} checked={program === p.id} onChange={() => setProgram(p.id)} className="size-4 accent-aqua-strong" />{p.title}
             </label>
           ))}
         </div>
@@ -158,7 +158,7 @@ export function RememberForm() {
         </div>
       )}
       {status === "error" && <p role="alert" className="rounded-md bg-red-50 p-4 text-sm text-red-800">Your tribute was not sent. Check your connection and try again. Your details are still in the form.</p>}
-      <button type="submit" disabled={status === "sending"} className="btn btn-forest justify-self-start disabled:opacity-60">{status === "sending" ? "Sending…" : "Send my tribute for review"}</button>
+      <button type="submit" disabled={status === "sending"} className="btn btn-primary justify-self-start disabled:opacity-60">{status === "sending" ? "Sending…" : "Send my tribute for review"}</button>
     </form>
   );
 }

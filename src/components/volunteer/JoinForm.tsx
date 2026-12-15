@@ -25,14 +25,14 @@ export function JoinForm() {
 
   if (status === "sent")
     return (
-      <div role="status" className="rounded-2xl bg-white p-8 text-night">
+      <div role="status" className="rounded-2xl bg-white p-8 text-navy">
         <h2 className="text-2xl">Thank you for offering your time</h2>
         <p className="mt-3">We have received your application. Our team reviews every application before approval, and we will email you.</p>
       </div>
     );
 
   return (
-    <form name="volunteer-application" method="POST" action="/__forms.html" onSubmit={submit} className="grid gap-5 rounded-2xl bg-white p-6 text-night shadow-2xl shadow-black/20 sm:grid-cols-2 sm:p-8">
+    <form name="volunteer-application" method="POST" action="/__forms.html" onSubmit={submit} className="grid gap-5 rounded-2xl bg-white p-6 text-navy shadow-2xl shadow-black/20 sm:grid-cols-2 sm:p-8">
       <input type="hidden" name="form-name" value="volunteer-application" />
       <input type="hidden" name="status" value="pending review" />
       <p hidden><label>Leave this empty <input name="bot-field" tabIndex={-1} autoComplete="off" /></label></p>
@@ -53,7 +53,7 @@ export function JoinForm() {
       <label className="check sm:col-span-2"><input type="checkbox" name="consent" value="yes" required />I agree that Soluva may store these details to review my application and contact me. See the <Link className="link" href="/privacy">privacy notice</Link>.</label>
       {error && <p role="alert" className="rounded-md bg-red-50 p-3 text-sm text-red-800 sm:col-span-2">{error}</p>}
       {status === "error" && <p role="alert" className="rounded-md bg-red-50 p-4 text-sm text-red-800 sm:col-span-2">Your application was not sent. Check your connection and try again. Your details are still in the form.</p>}
-      <button type="submit" disabled={status === "sending"} className="btn btn-forest justify-self-start disabled:opacity-60">{status === "sending" ? "Sending…" : "Send my application"}</button>
+      <button type="submit" disabled={status === "sending"} className="btn btn-primary justify-self-start disabled:opacity-60">{status === "sending" ? "Sending…" : "Send my application"}</button>
     </form>
   );
 }
