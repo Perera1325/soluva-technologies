@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone } from "lucide-react";
+import { GraduationCap, Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
 import { coFounderCount, founder, team, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
@@ -67,23 +67,32 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
 
 export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "partners" }) {
   const list = group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
+  const rows = full ? 7 : 6; // photo, area, name, role, slogan, [message], education
+  const width = group === "partners" ? "lg:max-w-[42rem] lg:grid-cols-2" : "lg:max-w-5xl lg:grid-cols-3";
   return (
-    <ul className="flex flex-wrap justify-center gap-x-8 gap-y-12">
+    // Subgrid rows keep photo, name, slogan and education lined up across every card in a row.
+    <ul className={`mx-auto grid gap-x-8 sm:grid-cols-2 ${width}`}>
       {list.map(({ person, area }) => (
-        <li key={person.name} className="flex w-full flex-col sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.34rem)] xl:w-[calc(20%-1.6rem)]">
-          {person.photo && (
+        <li key={person.name} className="grid pb-14" style={{ gridRow: `span ${rows}`, gridTemplateRows: "subgrid" }}>
+          {person.photo ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={person.photo} alt={`Portrait of ${person.name}`} width={640} height={800} loading="lazy" className="aspect-[4/5] w-full rounded-lg object-cover" />
-          )}
-          <p className="mt-5 flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-aqua" />{area}</p>
+          ) : <span />}
+          <p className="mt-5 flex items-start gap-3 text-sm font-semibold"><span aria-hidden className="mt-2 h-0.5 w-8 shrink-0 bg-aqua" />{area}</p>
           <h3 className="mt-2 text-2xl">{person.name}</h3>
           <p className="opacity-70">{person.role}</p>
           <p className="mt-4 font-display text-lg leading-snug">“{person.slogan}”</p>
           {full && <p className="mt-4 text-sm opacity-85">{person.message}</p>}
-          <div className="mt-auto flex flex-wrap gap-2 pt-5">
-            {person.linkedin && <a className="btn btn-outline !min-h-11 !px-4 text-sm" href={person.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin /> LinkedIn</a>}
-            {person.phone && <a className="btn btn-spark !min-h-11 !px-4 text-sm" href={`tel:${person.phone.replace(/\s/g, "")}`}><Phone aria-hidden size={16} /> Call</a>}
-            {person.github && <a className="btn btn-outline !min-h-11 !px-4 text-sm" href={person.github} target="_blank" rel="noopener noreferrer"><Github /> GitHub</a>}
+          <div className="mt-5 flex gap-3 rounded-lg border border-white/15 bg-white/5 px-4 py-3">
+            <GraduationCap aria-hidden className="mt-0.5 shrink-0 text-aqua" size={22} />
+            <ul className="space-y-1 text-sm">
+              {person.credentials.map((c) => (
+                <li key={c.title}>
+                  <span className="font-semibold">{c.title}</span>
+                  {c.school && <span className="block opacity-70">{c.school}</span>}
+                </li>
+              ))}
+            </ul>
           </div>
         </li>
       ))}

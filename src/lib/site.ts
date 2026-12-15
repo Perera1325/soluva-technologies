@@ -24,6 +24,8 @@ export type Person = {
   phone?: string;
   message: string;
   interests: string[];
+  /** Education shown on the team card. `school` is optional. */
+  credentials: { title: string; school?: string }[];
 };
 
 export const founder: Person = {
@@ -38,6 +40,7 @@ export const founder: Person = {
   message:
     "I started Soluva because good software should remove friction from people's work, not add to it. My aim is to listen closely, explain things plainly and build technology that earns its place in your business.",
   interests: ["Artificial intelligence", "Software engineering", "Automation", "Cloud engineering", "Data and analytics"],
+  credentials: [{ title: "BSc (Hons) Computer Science" }, { title: "Electrical and Electronic Engineering" }],
 };
 
 export const coFounder: Person = {
@@ -50,6 +53,7 @@ export const coFounder: Person = {
   message:
     "Siyath's focus is cyber security: protecting government websites and supporting the development of the country's digital infrastructure, so that public services can be trusted and stay online.",
   interests: ["Cyber security", "Government website security", "National digital infrastructure", "Secure development"],
+  credentials: [{ title: "Cyber Security", school: "University of Birmingham" }],
 };
 
 export const coFounderAu: Person = {
@@ -62,6 +66,7 @@ export const coFounderAu: Person = {
   message:
     "Daham is based in Australia and is Soluva's main contact for clients in Australia and New Zealand. Reach him for enquiries, to plan a project in your time zone, or for support after a project is delivered.",
   interests: ["Australia and New Zealand clients", "Client support", "Project coordination", "Business technology"],
+  credentials: [{ title: "BSc (Hons) Computer Systems Engineering" }, { title: "Diploma in Marketing" }],
 };
 
 export const partnerEu: Person = {
@@ -74,6 +79,7 @@ export const partnerEu: Person = {
   message:
     "Anjana is a co-founder of Soluva. He is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
   interests: ["European clients", "Data science", "Data and analytics", "Client partnerships"],
+  credentials: [{ title: "Master of Science in Data Science" }],
 };
 
 export const coFounderIs: Person = {
@@ -85,6 +91,7 @@ export const coFounderIs: Person = {
   message:
     "Miyesi is a partner at Soluva. Her background is in Information Systems (B.Comp. Honours, University of Sri Jayawardenepura). Reach her to talk about how your information, processes and systems can work better together.",
   interests: ["Information systems", "Business processes", "Client partnerships"],
+  credentials: [{ title: "B.Comp. (Hons) in Information Systems", school: "University of Sri Jayawardenepura" }],
 };
 
 export const team: { person: Person; area: string }[] = [
