@@ -1,4 +1,4 @@
-import { CTA, FounderProfile, FounderProjects, PageHero, SectionHead } from "@/components/Blocks";
+import { CTA, FounderProfile, PageHero, SectionHead } from "@/components/Blocks";
 import { Reveal } from "@/components/Motion";
 import { pageMeta } from "@/lib/seo";
 
@@ -59,7 +59,6 @@ export default function About() {
       <section id="founder" className="bg-navy py-20 text-white">
         <div className="wrap"><FounderProfile full /></div>
       </section>
-      <FounderProjects />
       <CTA />
     </>
   );

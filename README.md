@@ -44,7 +44,7 @@ Reviews arrive in Netlify under the `client-feedback` form (add an email notific
 | Solutions, industries, products, articles | `src/lib/content.ts` |
 | Services | `src/lib/services.ts` |
 | Client reviews | `src/lib/reviews.ts` |
-| Founder projects and screenshots | `src/lib/projects.ts`, `public/projects/` |
+| Work shown on the home page and /work, with screenshots | `src/lib/projects.ts`, `public/projects/` |
 | Privacy notice | `src/app/privacy/page.tsx` |
 | Colours and shared styles | `src/app/globals.css` |
 

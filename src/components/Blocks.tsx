@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Github, Linkedin } from "./Icons";
 import { founder } from "@/lib/site";
-import { projects } from "@/lib/projects";
 import { Reveal } from "./Motion";
 import { DotField } from "./DotField";
 
@@ -61,31 +60,6 @@ export function FounderProfile({ full = false }: { full?: boolean }) {
         </div>
       </div>
     </div>
-  );
-}
-
-export function FounderProjects() {
-  if (projects.length === 0) return null;
-  return (
-    <section className="py-20">
-      <div className="wrap">
-        <SectionHead title="Projects by our founder" />
-        <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {projects.map((p) => (
-            <li key={p.title} className="card overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              {p.image && <img src={p.image} alt="" loading="lazy" className="aspect-video w-full object-cover" />}
-              <div className="p-6">
-                <h3 className="text-xl">{p.title}</h3>
-                <p className="mt-2 text-slate-600">{p.summary}</p>
-                {p.tags && <p className="mt-3 text-sm text-slate-500">{p.tags.join(", ")}</p>}
-                {p.link && <a className="link mt-4 inline-block" href={p.link} target="_blank" rel="noopener noreferrer">View {p.title}</a>}
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
   );
 }
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { projects } from "@/lib/projects";
 import { ArrowRight, BarChart3, Bot, Cloud, Code2, FileSearch, GitBranch, Sparkles, Zap } from "lucide-react";
 import { CTA, FounderProfile, SectionHead } from "@/components/Blocks";
 import { DotField } from "@/components/DotField";
@@ -80,6 +81,24 @@ export default function Home() {
                 <Link href={`/services#${s.id}`} className="group block py-7">
                   <h3 className="text-2xl group-hover:text-leaf-strong">{s.title}</h3>
                   <p className="mt-2 text-slate-600">{s.summary}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 py-20">
+        <div className="wrap">
+          <SectionHead title="Our work" intro="Recent websites and platforms we have delivered." />
+          <ul className="grid gap-6 md:grid-cols-2">
+            {projects.map((p) => (
+              <li key={p.id}>
+                <Link href={`/work#${p.id}`} className="card group flex h-full flex-col p-7">
+                  <h3 className="text-2xl group-hover:text-leaf-strong">{p.title}</h3>
+                  <p className="mt-1 text-sm font-semibold text-leaf-strong">{p.kind}</p>
+                  <p className="mt-4 text-slate-600">{p.summary}</p>
+                  <p className="mt-auto pt-6 text-sm">Delivered to {p.market}</p>
                 </Link>
               </li>
             ))}
