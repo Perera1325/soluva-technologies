@@ -15,7 +15,7 @@ export function Footer() {
         <p className="font-display text-2xl font-semibold text-white sm:text-3xl">{site.tagline}</p>
         <div className="mt-12 grid gap-10 border-t border-white/10 pt-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div className="space-y-4">
-            <div className="text-white"><Logo /></div>
+            <div className="text-white"><Logo light /></div>
             <p className="max-w-sm text-sm">{site.description}</p>
             <p className="text-sm">Based in Sri Lanka. Working with clients worldwide.</p>
           </div>
