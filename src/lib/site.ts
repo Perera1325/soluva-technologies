@@ -28,7 +28,7 @@ export type Person = {
 
 export const founder: Person = {
   name: "Vinod Ravindu Perera",
-  role: "Founder and Co-Founder",
+  role: "Founder",
   slogan: "Creating a Better World Through Intelligent Innovation",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
   photo: "/founder.jpg",
@@ -42,7 +42,7 @@ export const founder: Person = {
 
 export const coFounder: Person = {
   name: "Siyath Sathnidu",
-  role: "Co-Founder",
+  role: "Partner",
   slogan: "Securing the Digital Foundations of Our Nation",
   photo: "/cofounder.jpg",
   linkedin: "https://www.linkedin.com/in/siyath-sathnidu-aa508b367/",
@@ -54,7 +54,7 @@ export const coFounder: Person = {
 
 export const coFounderAu: Person = {
   name: "Daham Fernando",
-  role: "Co-Founder",
+  role: "Partner",
   slogan: "Making Technology Work for Australia and New Zealand",
   photo: "/daham.jpg",
   phone: "+61 414 901 272",
@@ -66,24 +66,24 @@ export const coFounderAu: Person = {
 
 export const partnerEu: Person = {
   name: "Anjana Fernando",
-  role: "Co-Founder",
+  role: "Partner",
   slogan: "Turning Data into Decisions Across Europe",
   photo: "/anjana.jpg",
   phone: "+39 344 421 6936",
   // Draft wording: review before publishing.
   message:
-    "Anjana is a co-founder of Soluva. He is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
+    "Anjana is a partner at Soluva. He is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
   interests: ["European clients", "Data science", "Data and analytics", "Client partnerships"],
 };
 
 export const coFounderIs: Person = {
   name: "Miyesi Kavindhya",
-  role: "Co-Founder",
+  role: "Partner",
   slogan: "Designing Systems That Make Information Useful",
   photo: "/miyesi.jpg",
   // Draft wording: review before publishing.
   message:
-    "Miyesi is a co-founder of Soluva. Her background is in Information Systems (B.Comp. Honours, University of Sri Jayawardenepura). Reach her to talk about how your information, processes and systems can work better together.",
+    "Miyesi is a partner at Soluva. Her background is in Information Systems (B.Comp. Honours, University of Sri Jayawardenepura). Reach her to talk about how your information, processes and systems can work better together.",
   interests: ["Information systems", "Business processes", "Client partnerships"],
 };
 

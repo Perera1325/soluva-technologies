@@ -1,4 +1,4 @@
-import { CTA, PageHero, SectionHead, TeamGrid } from "@/components/Blocks";
+import { CTA, PageHero, SectionHead, TeamSection } from "@/components/Blocks";
 import { Reveal } from "@/components/Motion";
 import { pageMeta } from "@/lib/seo";
 
@@ -58,8 +58,7 @@ export default function About() {
       </section>
       <section id="founders" className="bg-navy py-20 text-white">
         <div className="wrap">
-          <SectionHead title="Meet our team" intro="Five co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
-          <TeamGrid full />
+          <TeamSection full />
         </div>
       </section>
       <CTA />

@@ -65,10 +65,11 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
   );
 }
 
-export function TeamGrid({ full = false }: { full?: boolean }) {
+export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "founder" | "partners" }) {
+  const list = group === "founder" ? team.slice(0, 1) : group === "partners" ? team.slice(1) : team;
   return (
     <ul className="flex flex-wrap justify-center gap-x-8 gap-y-12">
-      {team.map(({ person, area }) => (
+      {list.map(({ person, area }) => (
         <li key={person.name} className="flex w-full flex-col sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.34rem)] xl:w-[calc(20%-1.6rem)]">
           {person.photo && (
             // eslint-disable-next-line @next/next/no-img-element
@@ -87,6 +88,17 @@ export function TeamGrid({ full = false }: { full?: boolean }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+export function TeamSection({ full = false }: { full?: boolean }) {
+  return (
+    <>
+      <SectionHead title="Meet our team" intro="Soluva is led by its founder, with partners working across Sri Lanka, Australia, New Zealand and Europe." />
+      <div><TeamGrid full={full} group="founder" /></div>
+      <div className="mt-20"><SectionHead title="Our partners" intro="Four partners who work with Soluva in their own fields and regions." /></div>
+      <TeamGrid full={full} group="partners" />
+    </>
   );
 }
 

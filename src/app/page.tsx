@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
 import { ArrowRight, BarChart3, Cloud, Code2, Sparkles, Zap } from "lucide-react";
-import { CTA, SectionHead, TeamGrid } from "@/components/Blocks";
+import { CTA, SectionHead, TeamSection } from "@/components/Blocks";
 import { Features } from "@/components/Features";
 import { DotField } from "@/components/DotField";
 import { HeroConsole } from "@/components/HeroConsole";
@@ -152,8 +152,7 @@ export default function Home() {
 
       <section className="bg-navy py-20 text-white sm:py-24">
         <div className="wrap">
-          <SectionHead title="Meet our team" intro="Five co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
-          <Reveal><TeamGrid /></Reveal>
+          <TeamSection />
         </div>
       </section>
 
