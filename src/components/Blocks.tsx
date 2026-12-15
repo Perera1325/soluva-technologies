@@ -67,9 +67,9 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
 
 export function TeamGrid({ full = false }: { full?: boolean }) {
   return (
-    <ul className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+    <ul className="flex flex-wrap justify-center gap-x-8 gap-y-12">
       {team.map(({ person, area }) => (
-        <li key={person.name} className="flex flex-col">
+        <li key={person.name} className="flex w-full flex-col sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.34rem)] xl:w-[calc(20%-1.6rem)]">
           {person.photo && (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={person.photo} alt={`Portrait of ${person.name}`} width={640} height={800} loading="lazy" className="aspect-[4/5] w-full rounded-lg object-cover" />

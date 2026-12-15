@@ -76,11 +76,23 @@ export const partnerEu: Person = {
   interests: ["European clients", "Data science", "Data and analytics", "Client partnerships"],
 };
 
+export const coFounderIs: Person = {
+  name: "Miyesi Kavindhya",
+  role: "Co-Founder",
+  slogan: "Designing Systems That Make Information Useful",
+  photo: "/miyesi.jpg",
+  // Draft wording: review before publishing.
+  message:
+    "Miyesi is a co-founder of Soluva. Her background is in Information Systems (B.Comp. Honours, University of Sri Jayawardenepura). Reach her to talk about how your information, processes and systems can work better together.",
+  interests: ["Information systems", "Business processes", "Client partnerships"],
+};
+
 export const team: { person: Person; area: string }[] = [
   { person: founder, area: "Sri Lanka" },
   { person: coFounder, area: "Cyber security" },
   { person: coFounderAu, area: "Australia and New Zealand" },
   { person: partnerEu, area: "Europe" },
+  { person: coFounderIs, area: "Information systems" },
 ];
 
 export const regionalContacts = [
