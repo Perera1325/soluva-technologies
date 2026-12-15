@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
 import { ArrowRight, BarChart3, Cloud, Code2, Sparkles, Zap } from "lucide-react";
-import { CTA, FounderProfile, PersonCard, SectionHead } from "@/components/Blocks";
+import { CTA, SectionHead, TeamGrid } from "@/components/Blocks";
 import { Features } from "@/components/Features";
 import { DotField } from "@/components/DotField";
 import { HeroConsole } from "@/components/HeroConsole";
@@ -11,7 +11,7 @@ import { Process } from "@/components/Process";
 import { industries } from "@/lib/content";
 import { services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
-import { coFounder, regionalContacts, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta("Home", site.description, "/", "home"),
@@ -147,15 +147,9 @@ export default function Home() {
       </section>
 
       <section className="bg-navy py-20 text-white sm:py-24">
-        <div className="wrap grid gap-16">
-          <Reveal><FounderProfile /></Reveal>
-          <Reveal><FounderProfile person={coFounder} /></Reveal>
-          <Reveal>
-            <h3 className="accent-line text-2xl sm:text-3xl">Working with clients worldwide</h3>
-            <div className="mt-8 grid gap-12 lg:grid-cols-2">
-              {regionalContacts.map((r) => <PersonCard key={r.region} person={r.person} region={r.region} />)}
-            </div>
-          </Reveal>
+        <div className="wrap">
+          <SectionHead title="Our founders" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+          <Reveal><TeamGrid /></Reveal>
         </div>
       </section>
 

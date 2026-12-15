@@ -1,6 +1,5 @@
-import { CTA, FounderProfile, PageHero, SectionHead } from "@/components/Blocks";
+import { CTA, PageHero, SectionHead, TeamGrid } from "@/components/Blocks";
 import { Reveal } from "@/components/Motion";
-import { coFounder, coFounderAu, partnerEu } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta("About Us", "The vision, mission, philosophy and values of Soluva Technologies, an emerging technology company in Sri Lanka.", "/about", "about");
@@ -57,17 +56,11 @@ export default function About() {
           </dl>
         </div>
       </section>
-      <section id="founder" className="bg-navy py-20 text-white">
-        <div className="wrap"><FounderProfile full /></div>
-      </section>
-      <section id="co-founder" className="bg-deep py-20 text-white">
-        <div className="wrap"><FounderProfile full person={coFounder} /></div>
-      </section>
-      <section id="australia-new-zealand" className="bg-navy py-20 text-white">
-        <div className="wrap"><FounderProfile full person={coFounderAu} /></div>
-      </section>
-      <section id="europe" className="bg-deep py-20 text-white">
-        <div className="wrap"><FounderProfile full person={partnerEu} /></div>
+      <section id="founders" className="bg-navy py-20 text-white">
+        <div className="wrap">
+          <SectionHead title="Our founders" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+          <TeamGrid full />
+        </div>
       </section>
       <CTA />
     </>

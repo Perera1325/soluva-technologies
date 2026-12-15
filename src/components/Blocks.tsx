@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
-import { founder, type Person } from "@/lib/site";
+import { founder, team, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
 import { DotField } from "./DotField";
 
@@ -65,21 +65,28 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
   );
 }
 
-export function PersonCard({ person, region }: { person: Person; region: string }) {
+export function TeamGrid({ full = false }: { full?: boolean }) {
   return (
-    <div className="grid gap-5 sm:grid-cols-[8rem_1fr]">
-      {person.photo && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={person.photo} alt={`Portrait of ${person.name}`} width={320} height={400} loading="lazy" className="aspect-[4/5] w-32 rounded-lg object-cover" />
-      )}
-      <div>
-        <p className="flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-aqua" />{region}</p>
-        <p className="mt-3 font-display text-2xl font-semibold">{person.name}</p>
-        <p className="opacity-70">{person.role}</p>
-        <p className="mt-3 font-display text-lg">“{person.slogan}”</p>
-        {person.phone && <a className="btn btn-spark mt-4" href={`tel:${person.phone.replace(/\s/g, "")}`}><Phone aria-hidden size={18} /> Call {person.phone}</a>}
-      </div>
-    </div>
+    <ul className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+      {team.map(({ person, area }) => (
+        <li key={person.name} className="flex flex-col">
+          {person.photo && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={person.photo} alt={`Portrait of ${person.name}`} width={640} height={800} loading="lazy" className="aspect-[4/5] w-full rounded-lg object-cover" />
+          )}
+          <p className="mt-5 flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-aqua" />{area}</p>
+          <h3 className="mt-2 text-2xl">{person.name}</h3>
+          <p className="opacity-70">{person.role}</p>
+          <p className="mt-4 font-display text-lg leading-snug">“{person.slogan}”</p>
+          {full && <p className="mt-4 text-sm opacity-85">{person.message}</p>}
+          <div className="mt-auto flex flex-wrap gap-2 pt-5">
+            {person.linkedin && <a className="btn btn-outline !min-h-11 !px-4 text-sm" href={person.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin /> LinkedIn</a>}
+            {person.phone && <a className="btn btn-spark !min-h-11 !px-4 text-sm" href={`tel:${person.phone.replace(/\s/g, "")}`}><Phone aria-hidden size={16} /> Call</a>}
+            {person.github && <a className="btn btn-outline !min-h-11 !px-4 text-sm" href={person.github} target="_blank" rel="noopener noreferrer"><Github /> GitHub</a>}
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }
 
