@@ -27,7 +27,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b-2 border-leaf bg-white text-navy">
       <div className="wrap flex h-18 items-center justify-between gap-4">
-        <Link href="/" aria-label="Soluva Technologies home"><Logo /></Link>
+        <Link href="/" aria-label="Soluva Technologies home" className="shrink-0"><Logo /></Link>
         <nav aria-label="Main" className="hidden xl:block">
           <ul className="flex items-center gap-1 text-sm">
             {nav.slice(1, -1).map((n) => (
@@ -40,7 +40,7 @@ export function Header() {
           </ul>
         </nav>
         <div className="flex items-center gap-2">
-          <Link href="/contact" className="btn btn-primary hidden !min-h-11 !rounded-full !px-6 text-sm sm:inline-flex">Contact us</Link>
+          <Link href="/demo" className="btn btn-primary hidden !min-h-11 !px-6 shrink-0 whitespace-nowrap text-sm sm:inline-flex">Book a demo</Link>
           <button type="button" className="grid size-11 place-items-center rounded-full hover:bg-mist xl:hidden" aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen(!open)}>
             {open ? <X /> : <Menu />}
           </button>
@@ -55,6 +55,7 @@ export function Header() {
                   <Link href={n.href} onClick={() => setOpen(false)} aria-current={active(n.href) ? "page" : undefined} className={`block py-3 font-display text-lg ${active(n.href) ? "text-leaf-strong" : ""}`}>{n.label}</Link>
                 </li>
               ))}
+              <li><Link href="/demo" onClick={() => setOpen(false)} className="btn btn-primary mt-4 w-full">Book a demo</Link></li>
             </ul>
           </motion.nav>
         )}

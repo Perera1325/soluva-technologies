@@ -68,7 +68,10 @@ export function CTA({ title = "Let's solve something meaningful together." }: { 
     <section className="border-t border-slate-200 bg-mist py-16">
       <div className="wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
         <h2 className="max-w-2xl text-3xl sm:text-4xl">{title}</h2>
-        <Link href="/contact" className="btn btn-primary shrink-0">Start a conversation</Link>
+        <div className="flex shrink-0 flex-wrap gap-3">
+          <Link href="/demo" className="btn btn-primary">Book a demo</Link>
+          <Link href="/contact" className="btn btn-outline">Start a conversation</Link>
+        </div>
       </div>
     </section>
   );
