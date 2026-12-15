@@ -19,8 +19,9 @@ export type Person = {
   role: string;
   slogan: string;
   photo: string | null;
-  linkedin: string;
+  linkedin?: string;
   github?: string;
+  phone?: string;
   message: string;
   interests: string[];
 };
@@ -50,6 +51,35 @@ export const coFounder: Person = {
     "Siyath's focus is cyber security: protecting government websites and supporting the development of the country's digital infrastructure, so that public services can be trusted and stay online.",
   interests: ["Cyber security", "Government website security", "National digital infrastructure", "Secure development"],
 };
+
+export const coFounderAu: Person = {
+  name: "Daham Fernando",
+  role: "Co-Founder – Australia and New Zealand",
+  slogan: "Making Technology Work for Australia and New Zealand",
+  photo: "/daham.jpg",
+  phone: "+61 414 901 272",
+  // Draft wording: review before publishing.
+  message:
+    "Daham is based in Australia and is Soluva's main contact for clients in Australia and New Zealand. Reach him for enquiries, to plan a project in your time zone, or for support after a project is delivered.",
+  interests: ["Australia and New Zealand clients", "Client support", "Project coordination", "Business technology"],
+};
+
+export const partnerEu: Person = {
+  name: "Anjana Fernando",
+  role: "Partner – Europe",
+  slogan: "Turning Data into Decisions Across Europe",
+  photo: "/anjana.jpg",
+  phone: "+39 344 421 6936",
+  // Draft wording: review before publishing.
+  message:
+    "Anjana is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
+  interests: ["European clients", "Data science", "Data and analytics", "Client partnerships"],
+};
+
+export const regionalContacts = [
+  { region: "Australia and New Zealand", person: coFounderAu },
+  { region: "Europe", person: partnerEu },
+];
 
 export const nav = [
   { href: "/", label: "Home" },

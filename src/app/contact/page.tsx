@@ -1,7 +1,7 @@
 import { PageHero } from "@/components/Blocks";
 import { ContactForm } from "@/components/ContactForm";
 import { pageMeta } from "@/lib/seo";
-import { contact } from "@/lib/site";
+import { contact, regionalContacts } from "@/lib/site";
 
 export const metadata = pageMeta("Contact", "Send a business enquiry to Soluva Technologies.", "/contact", "contact");
 
@@ -20,6 +20,13 @@ export default function Contact() {
               <div><dt className="font-semibold">Social links</dt><dd className="text-slate-600">{[contact.linkedin, contact.facebook].filter(Boolean).join(", ") || "To be announced"}</dd></div>
               <div><dt className="font-semibold">Location</dt><dd className="text-slate-600">Sri Lanka</dd></div>
             </dl>
+            {regionalContacts.map(({ region, person }) => (
+              <div key={region}>
+                <h2 className="mt-10 text-2xl">{region}</h2>
+                <p className="mt-3 text-slate-600">Clients in {region} can reach {person.name} directly for enquiries and support.</p>
+                <p className="mt-3"><a className="btn btn-spark" href={`tel:${person.phone!.replace(/\s/g, "")}`}>Call {person.phone}</a></p>
+              </div>
+            ))}
           </aside>
         </div>
       </section>

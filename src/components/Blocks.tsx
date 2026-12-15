@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
 import { founder, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
@@ -36,7 +37,7 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
           <div role="img" aria-label="Photograph placeholder" className="grid aspect-[4/5] place-items-center rounded-lg border border-current/20 bg-deep text-center text-white">
             <div>
               <span className="font-display text-6xl font-semibold">{person.name.split(" ").map((w) => w[0]).join("").slice(0, 2)}</span>
-              <p className="mt-3 text-sm">Photograph to be added</p>
+              
             </div>
           </div>
         )}
@@ -48,16 +49,35 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
         <p className="mt-5 max-w-xl opacity-85">{person.message}</p>
         {full && (
           <>
-            <h3 className="mt-7 text-lg">Technology and innovation interests</h3>
+            <h3 className="mt-7 text-lg">Focus areas</h3>
             <ul className="mt-3 flex flex-wrap gap-2">
               {person.interests.map((i) => <li key={i} className="rounded-md border border-current/20 px-4 py-1.5 text-sm">{i}</li>)}
             </ul>
           </>
         )}
         <div className="mt-7 flex flex-wrap gap-3">
-          <a className="btn btn-outline" href={person.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin /> LinkedIn</a>
+          {person.linkedin && <a className="btn btn-outline" href={person.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin /> LinkedIn</a>}
+          {person.phone && <a className="btn btn-spark" href={`tel:${person.phone.replace(/\s/g, "")}`}><Phone aria-hidden size={18} /> Call {person.phone}</a>}
           {person.github && <a className="btn btn-outline" href={person.github} target="_blank" rel="noopener noreferrer"><Github /> GitHub</a>}
         </div>
+      </div>
+    </div>
+  );
+}
+
+export function PersonCard({ person, region }: { person: Person; region: string }) {
+  return (
+    <div className="grid gap-5 sm:grid-cols-[8rem_1fr]">
+      {person.photo && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={person.photo} alt={`Portrait of ${person.name}`} width={320} height={400} loading="lazy" className="aspect-[4/5] w-32 rounded-lg object-cover" />
+      )}
+      <div>
+        <p className="flex items-center gap-3 text-sm font-semibold"><span aria-hidden className="h-0.5 w-8 bg-aqua" />{region}</p>
+        <p className="mt-3 font-display text-2xl font-semibold">{person.name}</p>
+        <p className="opacity-70">{person.role}</p>
+        <p className="mt-3 font-display text-lg">“{person.slogan}”</p>
+        {person.phone && <a className="btn btn-spark mt-4" href={`tel:${person.phone.replace(/\s/g, "")}`}><Phone aria-hidden size={18} /> Call {person.phone}</a>}
       </div>
     </div>
   );
