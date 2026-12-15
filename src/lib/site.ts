@@ -28,7 +28,7 @@ export type Person = {
 
 export const founder: Person = {
   name: "Vinod Ravindu Perera",
-  role: "Founder",
+  role: "Founder and Co-Founder",
   slogan: "Creating a Better World Through Intelligent Innovation",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
   photo: "/founder.jpg",
@@ -54,7 +54,7 @@ export const coFounder: Person = {
 
 export const coFounderAu: Person = {
   name: "Daham Fernando",
-  role: "Partner",
+  role: "Co-Founder",
   slogan: "Making Technology Work for Australia and New Zealand",
   photo: "/daham.jpg",
   phone: "+61 414 901 272",
@@ -66,13 +66,13 @@ export const coFounderAu: Person = {
 
 export const partnerEu: Person = {
   name: "Anjana Fernando",
-  role: "Partner",
+  role: "Co-Founder",
   slogan: "Turning Data into Decisions Across Europe",
   photo: "/anjana.jpg",
   phone: "+39 344 421 6936",
   // Draft wording: review before publishing.
   message:
-    "Anjana is a partner at Soluva. He is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
+    "Anjana is a co-founder of Soluva. He is studying for a Master's degree in Data Science in Italy and works with Soluva's clients in Europe. Reach him to discuss a project, arrange a call in a European time zone, or ask how data and AI could help your team.",
   interests: ["European clients", "Data science", "Data and analytics", "Client partnerships"],
 };
 
@@ -89,11 +89,13 @@ export const coFounderIs: Person = {
 
 export const team: { person: Person; area: string }[] = [
   { person: founder, area: "Sri Lanka" },
-  { person: coFounder, area: "Cyber security" },
   { person: coFounderAu, area: "Australia and New Zealand" },
   { person: partnerEu, area: "Europe" },
+  { person: coFounder, area: "Cyber security" },
   { person: coFounderIs, area: "Information systems" },
 ];
+/** The first three are co-founders; the rest are partners. */
+export const coFounderCount = 3;
 
 export const regionalContacts = [
   { region: "Australia and New Zealand", person: coFounderAu },

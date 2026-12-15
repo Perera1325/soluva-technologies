@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
-import { founder, team, type Person } from "@/lib/site";
+import { coFounderCount, founder, team, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
 import { DotField } from "./DotField";
 
@@ -65,8 +65,8 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
   );
 }
 
-export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "founder" | "partners" }) {
-  const list = group === "founder" ? team.slice(0, 1) : group === "partners" ? team.slice(1) : team;
+export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "partners" }) {
+  const list = group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
   return (
     <ul className="flex flex-wrap justify-center gap-x-8 gap-y-12">
       {list.map(({ person, area }) => (
@@ -94,9 +94,9 @@ export function TeamGrid({ full = false, group = "all" }: { full?: boolean; grou
 export function TeamSection({ full = false }: { full?: boolean }) {
   return (
     <>
-      <SectionHead title="Meet our team" intro="Soluva is led by its founder, with partners working across Sri Lanka, Australia, New Zealand and Europe." />
-      <div><TeamGrid full={full} group="founder" /></div>
-      <div className="mt-20"><SectionHead title="Our partners" intro="Four partners who work with Soluva in their own fields and regions." /></div>
+      <SectionHead title="Meet our team" intro="Three co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+      <div><TeamGrid full={full} group="cofounders" /></div>
+      <div className="mt-20"><SectionHead title="Our partners" intro="Two partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />
     </>
   );
