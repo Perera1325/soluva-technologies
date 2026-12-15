@@ -33,6 +33,7 @@ export const projects: Project[] = [
       "Commercial and contract administration",
     ],
     link: "https://www.entitleedgeadvisory.com/",
+    image: "/projects/entitleedge.jpg",
   },
   {
     id: "ceyloneat",
@@ -45,6 +46,7 @@ export const projects: Project[] = [
     highlightsTitle: "What the platform offers",
     highlights: ["Table reservations online", "Instant payments", "Guaranteed confirmations", "Partnership for hotels and restaurants"],
     link: "https://ceyloneat.lk/",
+    image: "/projects/ceyloneat.jpg",
   },
   {
     id: "octoberone",
@@ -63,5 +65,6 @@ export const projects: Project[] = [
       "Fan map and a wall for listener reviews",
     ],
     link: "https://october-one-website.vercel.app/it",
+    image: "/projects/octoberone.jpg",
   },
 ];

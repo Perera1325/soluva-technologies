@@ -95,11 +95,15 @@ export default function Home() {
           <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((p) => (
               <li key={p.id}>
-                <Link href={`/work#${p.id}`} className="card group flex h-full flex-col p-7">
+                <Link href={`/work#${p.id}`} className="card group flex h-full flex-col overflow-hidden">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {p.image && <img src={p.image} alt={`${p.title} website`} loading="lazy" className="aspect-[19/10] w-full border-b border-slate-200 object-cover object-top" />}
+                  <div className="flex flex-1 flex-col p-7">
                   <h3 className="text-2xl group-hover:text-aqua-strong">{p.title}</h3>
                   <p className="mt-1 text-sm font-semibold text-aqua-strong">{p.kind}</p>
                   <p className="mt-4 text-slate-600">{p.summary}</p>
                   <p className="mt-auto pt-6 text-sm">Delivered to {p.market}</p>
+                  </div>
                 </Link>
               </li>
             ))}
