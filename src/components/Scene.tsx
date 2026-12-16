@@ -2,7 +2,7 @@
 export type SceneName =
   | "use-case" | "process" | "steps" | "numbers" | "code"
   | "construction" | "banking" | "education"
-  | "people" | "consult" | "planning" | "public" | "branding";
+  | "people" | "consult" | "planning" | "public" | "branding" | "healthcare" | "government" | "professional";
 
 export const articleScenes: Record<string, SceneName> = {
   "public-services-without-the-queue": "public",
@@ -183,6 +183,7 @@ function Art({ name }: { name: SceneName }) {
         </>
       );
     case "public":
+    case "government":
       return (
         <>
           <circle cx="110" cy="150" r="30" fill={WHITE} fillOpacity="0.22" stroke={AQUA} strokeWidth="3" />
@@ -217,7 +218,21 @@ function Art({ name }: { name: SceneName }) {
           <path d="M520 40 l8 18 l20 2 l-15 13 l5 20 l-18 -10 l-18 10 l5 -20 l-15 -13 l20 -2 z" fill={SPARK} />
         </>
       );
+    case "healthcare":
+      return (
+        <>
+          <rect x="120" y="60" width="230" height="290" rx="20" {...soft} stroke={AQUA} strokeWidth="3" />
+          <rect x="190" y="44" width="90" height="34" rx="12" fill={AQUA} />
+          {[130, 170, 210].map((y) => <g key={y}><circle cx="156" cy={y + 8} r="9" fill={FOAM} fillOpacity="0.9" /><rect x="180" y={y} width="140" height="12" rx="6" fill={WHITE} fillOpacity="0.4" /></g>)}
+          <rect x="146" y="262" width="176" height="52" rx="12" fill={WHITE} fillOpacity="0.1" />
+          <path d="M156 288 h30 l12 -22 l18 40 l12 -18 h24 h46" fill="none" stroke={SPARK} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="470" cy="190" r="100" fill={AQUA} fillOpacity="0.18" stroke={AQUA} strokeWidth="3" />
+          <path d="M452 130 h36 v42 h42 v36 h-42 v42 h-36 v-42 h-42 v-36 h42 z" fill={WHITE} />
+          <circle cx="560" cy="86" r="14" fill={SPARK} />
+        </>
+      );
     case "planning":
+    case "professional":
       return (
         <>
           {[0, 1, 2, 3, 4, 5].map((i) => {

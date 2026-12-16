@@ -152,7 +152,7 @@ export default function Home() {
 
       <section className="bg-deep py-20 text-white sm:py-24">
         <div className="wrap">
-          <SectionHead title="Industries we serve" intro="Construction, banking and education: solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
+          <SectionHead title="Industries we serve" intro="Construction, banking, education, healthcare, government and professional services: solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
           <ul className="grid gap-x-10 sm:grid-cols-3">
             {industries.map((i) => (
               <li key={i.id} className="border-t border-white/20">
