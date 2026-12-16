@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { articles } from "@/lib/content";
 import { Spotlight } from "./Spotlight";
+import { Scene, articleScenes } from "./Scene";
 
 export function ArticleList() {
   const [filter, setFilter] = useState("All");
@@ -19,7 +20,7 @@ export function ArticleList() {
           <li key={a.slug} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
             <Spotlight className="card h-full">
               <Link href={`/insights/${a.slug}`} className="flex h-full flex-col">
-                <span aria-hidden className={`block ${i < 2 ? "h-40" : "h-28"} bg-deep`} />
+                <Scene name={articleScenes[a.slug]} className={`block w-full ${i < 2 ? "aspect-[2/1]" : "aspect-[8/5]"}`} />
                 <span className="flex grow flex-col p-6">
                   <span className="text-sm font-semibold text-aqua-strong">{a.category}</span>
                   <span className="mt-2 font-display text-xl font-semibold leading-snug">{a.title}</span>

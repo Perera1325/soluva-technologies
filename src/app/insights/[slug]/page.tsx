@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CTA } from "@/components/Blocks";
 import { articles } from "@/lib/content";
+import { Scene, articleScenes } from "@/components/Scene";
 import { pageMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -23,6 +24,7 @@ export default async function Article({ params }: Props) {
   return (
     <>
       <article className="mx-auto max-w-2xl px-5 py-16">
+        <Scene name={articleScenes[a.slug]} className="mb-10 aspect-[16/9] w-full rounded-xl" />
         <p className="font-semibold text-aqua-strong">{a.category}</p>
         <h1 className="mt-3 text-4xl sm:text-5xl">{a.title}</h1>
         <p className="mt-5 rounded-xl bg-foam/20 p-4 text-sm">This is a sample article with general guidance. It does not report news, statistics or client work.</p>

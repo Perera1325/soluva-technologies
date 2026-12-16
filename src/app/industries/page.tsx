@@ -3,6 +3,7 @@ import { Check } from "lucide-react";
 import { CTA, PageHero } from "@/components/Blocks";
 import { Reveal } from "@/components/Motion";
 import { Robot, type RobotName } from "@/components/Robot";
+import { Scene, type SceneName } from "@/components/Scene";
 import { industries } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
@@ -22,8 +23,9 @@ export default function Industries() {
               <ul className="mt-3 space-y-3">{ind.items.map((t) => <li key={t} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-aqua-strong" aria-hidden />{t}</li>)}</ul>
               <Link href="/contact" className="link mt-7 inline-block">Talk about {ind.name.toLowerCase()}</Link>
             </div>
-            <div className="bg-navy grid min-h-72 place-items-center rounded-xl p-6">
-              <Robot name={ind.bot as RobotName} className="w-48 sm:w-60" />
+            <div className="relative overflow-hidden rounded-xl">
+              <Scene name={ind.id as SceneName} className="block aspect-[8/5] w-full" />
+              <Robot name={ind.bot as RobotName} className="absolute -bottom-2 left-3 w-24 sm:w-28" />
             </div>
           </Reveal>
         </section>
