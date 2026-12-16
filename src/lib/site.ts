@@ -94,15 +94,27 @@ export const coFounderIs: Person = {
   credentials: [{ title: "B.Comp. (Hons) in Information Systems", school: "University of Sri Jayawardenepura" }],
 };
 
+export const coFounderNz: Person = {
+  name: "Vikum Perera",
+  role: "Co-Founder",
+  slogan: "Delivering Projects With Precision and Collaboration",
+  photo: "/vikum.jpg",
+  message:
+    "Project Controls and Commercial Specialist, and Senior Project Controller at WSP New Zealand, with over 10 years of international experience in project controls, cost management and contract administration. Expert in budgeting, forecasting and cost reconciliation, and focused on project success through efficient budget management and critical path analysis across sectors including transport and infrastructure.",
+  interests: ["Project controls", "Cost management", "Contract administration"],
+  credentials: [{ title: "MEngNZ, MRICS" }, { title: "M.Sc QS, B.Sc Eng." }],
+};
+
 export const team: { person: Person; area: string }[] = [
   { person: founder, area: "Sri Lanka" },
+  { person: coFounderNz, area: "New Zealand" },
   { person: coFounderAu, area: "Australia and New Zealand" },
   { person: partnerEu, area: "Europe" },
   { person: coFounder, area: "Cyber security" },
   { person: coFounderIs, area: "Information systems" },
 ];
-/** The first three are co-founders; the rest are partners. */
-export const coFounderCount = 3;
+/** The first four are co-founders; the rest are partners. */
+export const coFounderCount = 4;
 
 export const regionalContacts = [
   { region: "Australia and New Zealand", person: coFounderAu },

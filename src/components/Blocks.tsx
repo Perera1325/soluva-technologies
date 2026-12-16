@@ -68,7 +68,7 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
 export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "partners" }) {
   const list = group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
   const rows = full ? 7 : 6; // photo, area, name, role, slogan, [message], education
-  const width = group === "partners" ? "lg:max-w-[42rem] lg:grid-cols-2" : "lg:max-w-5xl lg:grid-cols-3";
+  const width = group === "partners" ? "lg:max-w-[42rem] lg:grid-cols-2" : "lg:grid-cols-2 xl:max-w-none xl:grid-cols-4";
   return (
     // Subgrid rows keep photo, name, slogan and education lined up across every card in a row.
     <ul className={`mx-auto grid gap-x-8 sm:grid-cols-2 ${width}`}>
@@ -103,7 +103,7 @@ export function TeamGrid({ full = false, group = "all" }: { full?: boolean; grou
 export function TeamSection({ full = false }: { full?: boolean }) {
   return (
     <>
-      <SectionHead title="Meet our team" intro="Three co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+      <SectionHead title="Meet our team" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
       <div><TeamGrid full={full} group="cofounders" /></div>
       <div className="mt-20"><SectionHead title="Our partners" intro="Two partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />
