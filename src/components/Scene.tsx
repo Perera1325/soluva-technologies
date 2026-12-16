@@ -2,9 +2,10 @@
 export type SceneName =
   | "use-case" | "process" | "steps" | "numbers" | "code"
   | "construction" | "banking" | "education"
-  | "people" | "consult" | "planning";
+  | "people" | "consult" | "planning" | "public";
 
 export const articleScenes: Record<string, SceneName> = {
+  "public-services-without-the-queue": "public",
   "choosing-a-first-ai-use-case": "use-case",
   "before-you-automate": "process",
   "transformation-in-small-steps": "steps",
@@ -179,6 +180,26 @@ function Art({ name }: { name: SceneName }) {
           <rect x="388" y="234" width="110" height="14" rx="7" fill={WHITE} fillOpacity="0.35" />
           <circle cx="560" cy="86" r="22" fill={SPARK} />
           <path d="M551 86 h18 M560 77 v18" stroke={WHITE} strokeWidth="4" strokeLinecap="round" />
+        </>
+      );
+    case "public":
+      return (
+        <>
+          <circle cx="110" cy="150" r="30" fill={WHITE} fillOpacity="0.22" stroke={AQUA} strokeWidth="3" />
+          <path d="M52 270 c0 -52 26 -68 58 -68 s58 16 58 68 z" fill={WHITE} fillOpacity="0.16" stroke={AQUA} strokeWidth="3" />
+          <path d="M184 190 h50 m-9 -9 l9 9 l-9 9" fill="none" stroke={WHITE} strokeOpacity="0.55" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="250" y="90" width="150" height="190" rx="14" {...soft} stroke={AQUA} strokeWidth="3" />
+          <rect x="272" y="116" width="80" height="12" rx="6" fill={WHITE} fillOpacity="0.45" />
+          <rect x="272" y="144" width="104" height="10" rx="5" fill={WHITE} fillOpacity="0.25" />
+          <rect x="272" y="164" width="90" height="10" rx="5" fill={WHITE} fillOpacity="0.25" />
+          <circle cx="294" cy="226" r="17" fill={FOAM} />
+          <path d="M286 226 l6 6 l11 -13" fill="none" stroke={NAVY} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="324" y="220" width="52" height="12" rx="6" fill={WHITE} fillOpacity="0.35" />
+          <path d="M420 190 h40 m-9 -9 l9 9 l-9 9" fill="none" stroke={WHITE} strokeOpacity="0.55" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M530 80 l66 24 v70 c0 50 -30 82 -66 98 c-36 -16 -66 -48 -66 -98 v-70 z" fill={AQUA} fillOpacity="0.22" stroke={AQUA} strokeWidth="4" strokeLinejoin="round" />
+          <rect x="506" y="164" width="48" height="40" rx="8" fill={SPARK} />
+          <path d="M514 164 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke={SPARK} strokeWidth="6" strokeLinecap="round" transform="translate(0 0)" />
+          <circle cx="530" cy="184" r="6" fill={NAVY} />
         </>
       );
     case "planning":

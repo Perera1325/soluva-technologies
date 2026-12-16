@@ -94,6 +94,18 @@ export const coFounderIs: Person = {
   credentials: [{ title: "B.Comp. (Hons) in Information Systems", school: "University of Sri Jayawardenepura" }],
 };
 
+export const partnerPm: Person = {
+  name: "Sadani Wimalasiri",
+  role: "Partner",
+  slogan: "Keeping Projects Clear, On Time and On Track",
+  photo: "/sadani.jpg",
+  // Draft wording: review before publishing.
+  message:
+    "Sadani is a partner at Soluva. She studies Computer Science at the Sri Lanka Institute of Information Technology (SLIIT) and works on the project management side. Reach her to talk about planning, coordination and keeping a project moving from idea to delivery.",
+  interests: ["Project management", "Planning and coordination", "Computer science"],
+  credentials: [{ title: "Computer Science, project management", school: "Sri Lanka Institute of Information Technology (SLIIT)" }],
+};
+
 export const coFounderNz: Person = {
   name: "Vikum Perera",
   role: "Co-Founder",
@@ -112,6 +124,7 @@ export const team: { person: Person; area: string }[] = [
   { person: partnerEu, area: "Europe" },
   { person: coFounder, area: "Cyber security" },
   { person: coFounderIs, area: "Information systems" },
+  { person: partnerPm, area: "Project management" },
 ];
 /** The first four are co-founders; the rest are partners. */
 export const coFounderCount = 4;
