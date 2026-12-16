@@ -184,7 +184,7 @@ export default function Home() {
           <div className="mt-14 grid items-center gap-10 lg:grid-cols-[1fr_1.05fr]">
             <ul>
               {([
-                [Users, "Co-founders in four regions", "Sri Lanka, Australia, New Zealand and Europe, working together on every project."],
+                [Users, "Co-founders and partners in four regions", "Sri Lanka, Australia, New Zealand and Europe, working together on every project."],
                 [Clock3, "Someone in your time zone", "Daham looks after clients in Australia and New Zealand, and Anjana looks after clients in Europe."],
                 [Layers, "Different skills, one team", "AI, software, cyber security, information systems, project management and quantity surveying."],
                 [MapPin, "Online worldwide, on-site in Sri Lanka", "Work with us from anywhere. When you are in Sri Lanka, we can come to your office."],

@@ -45,7 +45,7 @@ export const founder: Person = {
 
 export const coFounder: Person = {
   name: "Siyath Sathnidu",
-  role: "Partner",
+  role: "Co-Founder",
   slogan: "Securing the Digital Foundations of Our Nation",
   photo: "/cofounder.jpg",
   linkedin: "https://www.linkedin.com/in/siyath-sathnidu-aa508b367/",
@@ -108,7 +108,7 @@ export const partnerPm: Person = {
 
 export const coFounderNz: Person = {
   name: "Vikum Perera",
-  role: "Co-Founder",
+  role: "Partner",
   slogan: "Delivering Projects With Precision and Collaboration",
   photo: "/vikum.jpg",
   message:
@@ -119,10 +119,10 @@ export const coFounderNz: Person = {
 
 export const team: { person: Person; area: string }[] = [
   { person: founder, area: "Sri Lanka" },
-  { person: coFounderNz, area: "New Zealand" },
+  { person: coFounder, area: "Cyber security" },
   { person: coFounderAu, area: "Australia and New Zealand" },
   { person: partnerEu, area: "Europe" },
-  { person: coFounder, area: "Cyber security" },
+  { person: coFounderNz, area: "New Zealand" },
   { person: coFounderIs, area: "Information systems" },
   { person: partnerPm, area: "Project management" },
 ];

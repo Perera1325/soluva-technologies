@@ -103,7 +103,7 @@ export function TeamGrid({ full = false, group = "all" }: { full?: boolean; grou
 export function TeamSection({ full = false }: { full?: boolean }) {
   return (
     <>
-      <SectionHead title="Meet our team" intro="Four co-founders working together across Sri Lanka, Australia, New Zealand and Europe." />
+      <SectionHead title="Meet our team" intro="Four co-founders who lead Soluva together." />
       <div><TeamGrid full={full} group="cofounders" /></div>
       <div className="mt-20"><SectionHead title="Our partners" intro="Three partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />

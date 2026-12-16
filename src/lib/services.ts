@@ -9,7 +9,7 @@ export const pillars: Pillar[] = [
   { id: "ai-solutions", title: "AI solutions for business", short: "Put modern AI to work in your company, and get advice on where it fits.", intro: "Practical AI for your company's daily work, and consultations on where AI, banking, growth and new ideas fit together. If you need custom software or automation built, see our solutions.", scene: "consult", groups: ["business-ai"] },
   { id: "mentoring-programmes", title: "Mentoring and programmes", short: "Learn to finish your own work faster with modern AI, one-to-one, in teams or on site.", intro: "Hands-on mentoring and programmes for managers, HR teams and individuals. We take the tasks you already do and show the simplest way to do them with modern AI. You keep the checking and the decisions.", scene: "people", groups: ["mentoring"] },
   { id: "personal-branding", title: "Personal branding", short: "Present your skills and real work clearly and professionally online.", intro: "A service of its own for individuals: your profile, portfolio and the story behind your work, polished with modern AI tools and based only on what you have really done.", scene: "branding", groups: ["branding"] },
-  { id: "construction-qs", title: "Construction and QS consultations", short: "Project controls, cost management and contract advice for construction and infrastructure.", intro: "Consultations from the quantity surveying and project controls side, with our co-founder Vikum Perera and our main partner EntitleEdge Advisory.", scene: "construction", groups: ["qs", "partner"] },
+  { id: "construction-qs", title: "Construction and QS consultations", short: "Project controls, cost management and contract advice for construction and infrastructure.", intro: "Consultations from the quantity surveying and project controls side, with our partner Vikum Perera and our main partner EntitleEdge Advisory.", scene: "construction", groups: ["qs", "partner"] },
 ];
 
 export const partnerOrg = {
@@ -103,7 +103,7 @@ const allServices: Service[] = [
     id: "civil-qs",
     title: "Civil Engineering and QS Consultation",
     summary: "Project controls, cost management and contract advice for construction and infrastructure.",
-    detail: "Consultations on civil engineering and quantity surveying topics such as budgeting, forecasting, cost reconciliation, contract administration and critical path analysis. Delivered with our co-founder Vikum Perera, a Project Controls and Commercial Specialist working in transport and infrastructure projects, and through our main partner EntitleEdge Advisory.",
+    detail: "Consultations on civil engineering and quantity surveying topics such as budgeting, forecasting, cost reconciliation, contract administration and critical path analysis. Delivered with our partner Vikum Perera, a Project Controls and Commercial Specialist working in transport and infrastructure projects, and through our main partner EntitleEdge Advisory.",
     group: "qs",
     includes: ["Budgeting, forecasting and cost control", "Contract administration support", "Programme and critical path review", "Cost and commercial questions on your project"],
   },
