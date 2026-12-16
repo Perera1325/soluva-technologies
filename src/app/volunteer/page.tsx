@@ -60,6 +60,19 @@ export default function Volunteer() {
         </ul>
       </VSection>
 
+      <VSection tone="white">
+        <div className="grid items-center gap-8 md:grid-cols-[1.3fr_1fr]">
+          <div>
+            <h2 className="text-3xl sm:text-4xl">Digital Futures for Everyone</h2>
+            <p className="mt-2 font-display text-xl text-aqua-strong">Empowering the Next Generation Through Technology.</p>
+            <p className="mt-4 max-w-xl text-lg text-slate-700">We believe every child deserves the opportunity to understand, explore and participate in the digital world. Our educational outreach initiative aims to introduce children and young people in Sri Lanka to the technologies shaping our future.</p>
+            <p className="mt-4"><Planned /></p>
+            <Link href="/volunteer/digital-futures" className="btn btn-primary mt-6">Explore Digital Futures <ArrowRight size={18} aria-hidden /></Link>
+          </div>
+          <p className="rounded-2xl bg-deep p-8 font-display text-2xl text-white">Because the future should not belong only to those who have access to technology.</p>
+        </div>
+      </VSection>
+
       <VSection id="contribute" tone="night" title="Start with as little as $1" intro="Choose a program, an amount and how often. This sends us your intention. No payment is taken here.">
         <div className="mx-auto max-w-2xl"><DonateWidget /></div>
       </VSection>

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 const items = [
   ["/volunteer", "Overview"],
   ["/volunteer/programs", "Programs"],
+  ["/volunteer/digital-futures", "Digital Futures"],
   ["/volunteer/remember", "Remember a loved one"],
   ["/volunteer/tributes", "Tributes"],
   ["/volunteer/impact", "Impact"],
