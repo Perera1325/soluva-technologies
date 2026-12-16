@@ -1,9 +1,18 @@
-export const services = [
+export type Service = { id: string; title: string; summary: string; detail: string; includes: string[]; group: "services" | "consultations" | "partner" };
+
+export const partnerOrg = {
+  name: "EntitleEdge Advisory",
+  url: "https://www.entitleedgeadvisory.com/",
+  blurb: "A civil engineering and construction consultancy that helps contractors plan programmes, analyse delays and support extension of time claims.",
+};
+
+export const services: Service[] = [
   {
     id: "ai-for-offices",
     title: "AI for Office Work",
     summary: "Help your company use AI properly, so everyday office work gets easier.",
     detail: "We look at how your teams spend their week, choose the tasks where AI genuinely helps, and set up the tools with clear rules for checking results and protecting company data.",
+    group: "services",
     includes: ["Review of daily office tasks", "Tool selection and setup", "Rules for safe and responsible use", "Team training on your own work"],
   },
   {
@@ -11,6 +20,7 @@ export const services = [
     title: "AI Mentoring for Management",
     summary: "Show managers how AI can lighten reporting, planning and decisions.",
     detail: "Mentoring for company leaders and managers in Sri Lanka. We sit with you, take the tasks that fill your week, such as reports, meeting notes, planning and follow-ups, and show the simplest way to get each one done with AI. You learn on your own work, and you keep the checking and the decisions.",
+    group: "services",
     includes: ["Review of your weekly management tasks", "Step-by-step ways to finish each task faster", "Reports, summaries and planning with AI", "Rules for checking results and protecting company data"],
   },
   {
@@ -18,6 +28,7 @@ export const services = [
     title: "AI Mentoring for HR Teams",
     summary: "Help HR teams use AI to finish routine people work with less effort.",
     detail: "Practical mentoring for HR teams. We work through the tasks you repeat, such as job descriptions, screening notes, policy drafts, staff communication, onboarding material and records, and show an easy way to do each one with AI. People decisions stay with your team, and we set clear rules for handling staff information.",
+    group: "services",
     includes: ["Review of your routine HR tasks", "Drafting job ads, policies and staff messages", "Onboarding and training material", "Rules for protecting staff information"],
   },
   {
@@ -25,6 +36,7 @@ export const services = [
     title: "On-site Office Programmes",
     summary: "We come to your office and run the programme with your team.",
     detail: "Practical sessions at your workplace where staff learn by doing, and where we build the small automations and tools your team needs. On-site visits are arranged in Sri Lanka, and online sessions are available anywhere.",
+    group: "services",
     includes: ["Hands-on workshops", "Building automations with your team", "Setup on your systems", "Follow-up support"],
   },
   {
@@ -32,6 +44,7 @@ export const services = [
     title: "Mentoring",
     summary: "Guidance for people and teams who want to grow in technology.",
     detail: "One-to-one or small group mentoring on software, AI tools, projects and career direction, built around your goals.",
+    group: "services",
     includes: ["Goal setting", "Regular sessions", "Project and code feedback", "A practical learning plan"],
   },
   {
@@ -39,6 +52,63 @@ export const services = [
     title: "Personal Branding Support",
     summary: "Present your skills and work clearly and professionally online.",
     detail: "Help with your professional profile, portfolio website and the story behind your work, using only what you have really done.",
+    group: "services",
     includes: ["Profile review and writing", "Portfolio website", "Project presentation", "Content direction"],
+  },
+  {
+    id: "ai-consultation",
+    title: "AI Consultation",
+    summary: "Talk through where AI fits in your work, your company or your idea.",
+    detail: "A one-to-one or team consultation to explain what AI can and cannot do for your situation, which tools are worth trying, what they cost in time and money, and how to use them responsibly.",
+    group: "consultations",
+    includes: ["Where AI helps and where it does not", "Choosing and comparing AI tools", "A simple first plan you can start with", "Safe use of company and customer data"],
+  },
+  {
+    id: "business-startup",
+    title: "Business Start-up Consultation",
+    summary: "Think through a new business idea and plan your first steps.",
+    detail: "For people starting a business or a new product. We help you describe the problem you solve, who it is for, what to build first and how technology and AI can keep your early costs and effort down.",
+    group: "consultations",
+    includes: ["Shaping and testing the idea", "Planning a first version", "Choosing technology and tools", "A realistic list of next steps"],
+  },
+  {
+    id: "ai-in-banking",
+    title: "AI in Banking and Finance",
+    summary: "Understand how banks and financial teams use AI, and where the risks are.",
+    detail: "A consultation for banking and finance professionals, students and teams who want to understand how AI is used in the sector, for example in customer service, document handling, fraud and risk monitoring, and reporting. We cover the benefits, the risks and the questions to ask before adopting any tool. This is an educational and advisory discussion, not legal, regulatory or investment advice.",
+    group: "consultations",
+    includes: ["How AI is used across banking tasks", "Benefits, limits and risks", "Data protection and responsible use", "Questions to ask before adopting a tool"],
+  },
+  {
+    id: "grow-with-ai",
+    title: "Grow Your Business with AI",
+    summary: "Find practical ways to use AI to serve customers and save effort.",
+    detail: "For owners and managers of existing businesses. We look at your sales, customer service, marketing and daily operations, pick the few places where AI can help most, and plan a small first step before you invest more.",
+    group: "consultations",
+    includes: ["Review of sales, service and operations", "Ideas ranked by effort and benefit", "A small pilot plan", "Measuring whether it worked"],
+  },
+  {
+    id: "civil-qs",
+    title: "Civil Engineering and QS Consultation",
+    summary: "Project controls, cost management and contract advice for construction and infrastructure.",
+    detail: "Consultations on civil engineering and quantity surveying topics such as budgeting, forecasting, cost reconciliation, contract administration and critical path analysis. Delivered with our co-founder Vikum Perera, a Project Controls and Commercial Specialist working in transport and infrastructure projects, and through our main partner EntitleEdge Advisory.",
+    group: "consultations",
+    includes: ["Budgeting, forecasting and cost control", "Contract administration support", "Programme and critical path review", "Cost and commercial questions on your project"],
+  },
+  {
+    id: "planning-programming",
+    title: "Planning and Programming",
+    summary: "Construction programmes, built and kept up to date, through our partner EntitleEdge Advisory.",
+    detail: "Programme planning for contractors and project teams, delivered by our main partner EntitleEdge Advisory. From the first baseline to updates and recovery, so everyone can see what must happen and when.",
+    group: "partner",
+    includes: ["Primavera P6 programming", "MS Project scheduling", "Baseline programme development", "Construction sequencing", "Resource-loaded programmes", "Programme updates", "Recovery programmes", "Critical path reviews", "Lookahead planning"],
+  },
+  {
+    id: "delay-analysis-eot",
+    title: "Delay Analysis and EOT Support",
+    summary: "Clear evidence for delays and extension of time claims, through our partner EntitleEdge Advisory.",
+    detail: "Analysis of what caused a delay and what it did to the project, delivered by our main partner EntitleEdge Advisory, with the documentation to support a claim.",
+    group: "partner",
+    includes: ["Delay event tracking", "Delay registers", "Cause-and-effect analysis", "Critical path impact reviews", "Time impact assessments", "EOT claim support", "Prolongation support", "Supporting documentation"],
   },
 ];

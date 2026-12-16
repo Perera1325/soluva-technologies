@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
-import { ArrowRight, BarChart3, Cloud, Code2, Sparkles, Zap } from "lucide-react";
+import { ArrowRight, BarChart3, Check, Cloud, Code2, Sparkles, Zap } from "lucide-react";
 import { CTA, SectionHead, TeamSection } from "@/components/Blocks";
 import { Features } from "@/components/Features";
 import { DotField } from "@/components/DotField";
@@ -9,7 +9,7 @@ import { Reveal } from "@/components/Motion";
 import { ProblemCards } from "@/components/ProblemCards";
 import { Process } from "@/components/Process";
 import { industries } from "@/lib/content";
-import { services } from "@/lib/services";
+import { partnerOrg, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -77,7 +77,7 @@ export default function Home() {
         <div className="wrap">
           <SectionHead title="Services for your office and your people" intro="Practical help to bring AI into daily work, grow skills and present them well." />
           <ul className="grid border-t border-slate-200 md:grid-cols-2">
-            {services.map((s) => (
+            {services.filter((s) => s.group === "services").map((s) => (
               <li key={s.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
                 <Link href={`/services#${s.id}`} className="group block py-7">
                   <h3 className="text-2xl group-hover:text-aqua-strong">{s.title}</h3>
@@ -85,6 +85,39 @@ export default function Home() {
                 </Link>
               </li>
             ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 py-20">
+        <div className="wrap">
+          <SectionHead title="Consultations in different fields" intro="Talk to us about AI, starting or growing a business, AI in banking, and civil engineering and QS." />
+          <ul className="grid border-t border-slate-200 md:grid-cols-2">
+            {services.filter((s) => s.group === "consultations").map((s) => (
+              <li key={s.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
+                <Link href={`/services#${s.id}`} className="group block py-7">
+                  <h3 className="text-2xl group-hover:text-aqua-strong">{s.title}</h3>
+                  <p className="mt-2 text-slate-600">{s.summary}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 bg-mist py-16">
+        <div className="wrap grid items-center gap-8 md:grid-cols-[1.2fr_1fr]">
+          <div>
+            <h2 className="text-3xl sm:text-4xl">Our main partner: {partnerOrg.name}</h2>
+            <p className="mt-4 max-w-xl text-lg text-slate-700">{partnerOrg.blurb}</p>
+            <p className="mt-3 max-w-xl text-slate-700">Through them we offer project planning and programming, and delay analysis and extension of time support.</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/services#planning-programming" className="btn btn-primary">See these services</Link>
+              <a href={partnerOrg.url} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Visit {partnerOrg.name}</a>
+            </div>
+          </div>
+          <ul className="space-y-3 rounded-2xl bg-white p-7">
+            {["Planning and Programming", "Delay Analysis and EOT Support"].map((t) => <li key={t} className="flex gap-3 font-display text-xl"><Check aria-hidden className="mt-1 shrink-0 text-aqua-strong" size={20} />{t}</li>)}
           </ul>
         </div>
       </section>
