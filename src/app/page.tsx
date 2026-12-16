@@ -5,7 +5,7 @@ import { CTA, SectionHead, TeamSection } from "@/components/Blocks";
 import { Features } from "@/components/Features";
 import { Globe } from "@/components/Globe";
 import { DotField } from "@/components/DotField";
-import { HeroConsole } from "@/components/HeroConsole";
+import { TidyScene } from "@/components/TidyScene";
 import { Reveal } from "@/components/Motion";
 import { ProblemCards } from "@/components/ProblemCards";
 import { Process } from "@/components/Process";
@@ -60,9 +60,9 @@ export default function Home() {
         <div className="wrap grid items-center gap-10 py-16 lg:grid-cols-2">
           <div>
             <h2 className="text-3xl sm:text-4xl">From tangled to clear</h2>
-            <p className="mt-4 max-w-xl text-lg text-slate-300">Switch between before and after to see what we mean: the same work, with every stream in its own lane.</p>
+            <p className="mt-4 max-w-xl text-lg text-slate-300">Press Before and After to see what we mean: a heap of loose documents, requests and reports, sorted by our assistant onto shelves where each one has its place.</p>
           </div>
-          <HeroConsole />
+          <TidyScene />
         </div>
       </section>
 
@@ -136,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-mist py-20 sm:py-24">
+      <section className="border-y border-aqua/20 bg-gradient-to-b from-[#e3f3f4] via-[#eaf5f6] to-[#f3f7f9] py-20 sm:py-24">
         <div className="wrap">
           <SectionHead title="Problems we solve" intro="Pick the one that sounds familiar and see how we would untangle it." />
           <ProblemCards />
