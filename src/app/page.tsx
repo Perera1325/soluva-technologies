@@ -9,6 +9,7 @@ import { TidyScene } from "@/components/TidyScene";
 import { Reveal } from "@/components/Motion";
 import { ProblemCards } from "@/components/ProblemCards";
 import { Process } from "@/components/Process";
+import { SavingsCalculator } from "@/components/SavingsCalculator";
 import { industries } from "@/lib/content";
 import { partnerOrg, pillars, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
@@ -149,6 +150,16 @@ export default function Home() {
           <Link href="/solutions" className="link mb-12">View all ten solutions</Link>
         </div>
         <Features />
+      </section>
+
+      <section id="savings" aria-labelledby="savings-title" className="border-y border-slate-200 bg-mist py-20 sm:py-24">
+        <div className="wrap">
+          <Reveal className="mb-10 max-w-2xl">
+            <h2 id="savings-title" className="accent-line text-3xl sm:text-4xl">What could simple AI give back to your team?</h2>
+            <p className="mt-4 text-lg opacity-80">Add your own numbers in rupees. See how much time and pay goes into routine work each month, and what a modest saving is worth.</p>
+          </Reveal>
+          <SavingsCalculator />
+        </div>
       </section>
 
       <section className="bg-deep py-20 text-white sm:py-24">
