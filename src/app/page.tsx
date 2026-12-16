@@ -161,8 +161,8 @@ export default function Home() {
 
       <section className="bg-deep py-20 text-white sm:py-24">
         <div className="wrap">
-          <SectionHead title="Industries we want to serve" intro="These are solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
-          <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-4">
+          <SectionHead title="Industries we serve" intro="Construction, banking and education: solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
+          <ul className="grid gap-x-10 sm:grid-cols-3">
             {industries.map((i) => (
               <li key={i.id} className="border-t border-white/20">
                 <Link href={`/industries#${i.id}`} className="group block py-6">

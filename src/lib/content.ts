@@ -14,14 +14,9 @@ export const solutions: Solution[] = [
 ];
 
 export const industries = [
-  { id: "insurance", name: "Insurance", summary: "Move claims and policy work forward with less retyping.", items: ["Claims document processing", "Claims and underwriting workflow automation", "Policy support assistants"], bot: "support" },
-  { id: "logistics", name: "Logistics", summary: "See shipments, vehicles and stock in one picture.", items: ["Shipment visibility", "Fleet intelligence", "Warehouse automation"], bot: "logi" },
-  { id: "hospitality", name: "Hospitality", summary: "Answer guests sooner and keep operations coordinated.", items: ["AI guest assistance", "Booking enquiry handling", "Hotel operations workflows"], bot: "support" },
-  { id: "retail", name: "Retail", summary: "Know what is selling and what to reorder.", items: ["Inventory intelligence", "Sales analytics", "Demand forecasting"], bot: "data" },
-  { id: "manufacturing", name: "Manufacturing", summary: "Catch quality and equipment problems earlier.", items: ["Production analytics", "Quality monitoring", "Predictive maintenance"], bot: "logi" },
-  { id: "healthcare", name: "Healthcare", summary: "Give care teams back time spent on administration.", items: ["Administrative workflows", "Appointment assistance", "Document processing"], bot: "hr" },
+  { id: "construction", name: "Construction", summary: "Keep programmes, costs and site records in one clear picture.", items: ["Programme and progress dashboards", "Site reports and document workflows", "Cost, variation and claims records"], bot: "logi" },
   { id: "banking", name: "Banking and Finance", summary: "Handle documents and questions with traceable steps.", items: ["Document workflows", "Customer support", "Internal knowledge systems"], bot: "data" },
-  { id: "agriculture", name: "Agriculture", summary: "Turn field and operating data into practical decisions.", items: ["Operational analytics", "Crop monitoring", "Resource optimisation"], bot: "solu" },
+  { id: "education", name: "Education", summary: "Give schools and institutes less paperwork and quicker answers.", items: ["Admissions and enquiry assistants", "Student records and document workflows", "Attendance and learning analytics"], bot: "support" },
 ];
 
 export const products = [

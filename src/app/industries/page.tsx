@@ -6,12 +6,12 @@ import { Robot, type RobotName } from "@/components/Robot";
 import { industries } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Industries", "Technology solutions Soluva can develop for insurance, logistics, hospitality, retail, manufacturing, healthcare, banking and agriculture.", "/industries", "industries");
+export const metadata = pageMeta("Industries", "Technology solutions Soluva can develop for the construction, banking and education sectors.", "/industries", "industries");
 
 export default function Industries() {
   return (
     <>
-      <PageHero title="Built for businesses outside the IT industry" intro="The sections below describe solutions we can develop. They are not completed customer deployments." />
+      <PageHero title="Built for construction, banking and education" intro="The sections below describe solutions we can develop. They are not completed customer deployments." />
       {industries.map((ind, i) => (
         <section key={ind.id} id={ind.id} className={`py-16 sm:py-20 ${i % 2 ? "bg-mist" : ""}`}>
           <Reveal className="wrap grid items-center gap-8 md:grid-cols-2">
@@ -30,8 +30,8 @@ export default function Industries() {
       ))}
       <section className="bg-deep py-16 text-white">
         <div className="wrap max-w-3xl">
-          <h2 className="text-3xl">Conglomerates, education and other sectors</h2>
-          <p className="mt-4 text-slate-300">Groups with several businesses often need shared reporting and consistent workflows. Schools and institutes need less paperwork and quicker answers. If your organisation is not listed, tell us what slows it down.</p>
+          <h2 className="text-3xl">Another sector?</h2>
+          <p className="mt-4 text-slate-300">Our focus is construction, banking and education. If your organisation works in another field, tell us what slows it down and we will say honestly whether we can help.</p>
           <Link href="/contact" className="btn btn-primary mt-7">Describe your challenge</Link>
         </div>
       </section>

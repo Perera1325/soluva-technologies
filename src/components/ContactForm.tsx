@@ -45,7 +45,7 @@ export function ContactForm() {
       <label className="field">Industry
         <select name="industry" required defaultValue="">
           <option value="" disabled>Choose an industry</option>
-          {[...industries.map((i) => i.name), "Conglomerate", "Education", "Individual", "Other"].map((n) => <option key={n}>{n}</option>)}
+          {[...industries.map((i) => i.name), "Individual", "Other"].map((n) => <option key={n}>{n}</option>)}
         </select>
       </label>
       <label className="field sm:col-span-2">Service required
