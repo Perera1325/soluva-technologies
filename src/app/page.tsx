@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
-import { ArrowRight, BarChart3, Check, Cloud, Code2, Sparkles, Zap } from "lucide-react";
+import { ArrowRight, BarChart3, Check, Clock3, Cloud, Code2, Layers, MapPin, Sparkles, Users, Zap } from "lucide-react";
 import { CTA, SectionHead, TeamSection } from "@/components/Blocks";
 import { Features } from "@/components/Features";
+import { Globe } from "@/components/Globe";
 import { DotField } from "@/components/DotField";
 import { HeroConsole } from "@/components/HeroConsole";
 import { Reveal } from "@/components/Motion";
@@ -171,6 +172,35 @@ export default function Home() {
           <SectionHead title="How we work" />
           <Process />
           <Link href="/approach" className="link mt-10 inline-block">Read our approach</Link>
+        </div>
+      </section>
+
+      <section aria-labelledby="global-team" className="border-t border-slate-200 py-20 sm:py-24">
+        <div className="wrap">
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 id="global-team" className="text-3xl sm:text-5xl">One team, working across time zones</h2>
+            <p className="mt-4 text-lg text-slate-600">Our co-founders and partners are based in four regions, so there is someone to talk to in your day.</p>
+          </div>
+          <div className="mt-14 grid items-center gap-10 lg:grid-cols-[1fr_1.05fr]">
+            <ul>
+              {([
+                [Users, "Co-founders in four regions", "Sri Lanka, Australia, New Zealand and Europe, working together on every project."],
+                [Clock3, "Someone in your time zone", "Daham looks after clients in Australia and New Zealand, and Anjana looks after clients in Europe."],
+                [Layers, "Different skills, one team", "AI, software, cyber security, information systems, project management and quantity surveying."],
+                [MapPin, "Online worldwide, on-site in Sri Lanka", "Work with us from anywhere. When you are in Sri Lanka, we can come to your office."],
+              ] as const).map(([Icon, title, text]) => (
+                <li key={title} className="flex gap-5 border-b border-slate-200 py-6 first:pt-0 last:border-0">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-mist text-aqua-strong"><Icon size={22} aria-hidden /></span>
+                  <div><h3 className="text-lg">{title}</h3><p className="mt-1 text-slate-600">{text}</p></div>
+                </li>
+              ))}
+            </ul>
+            <div className="overflow-hidden rounded-3xl bg-navy p-5 text-white sm:p-7">
+              <Globe className="aspect-square w-full sm:aspect-[5/4]" />
+              <h3 className="mt-2 text-2xl sm:text-3xl">One team, spread across the world.</h3>
+              <p className="mt-2 text-slate-300">Drag the globe to turn it. Highlighted countries are where our team is based.</p>
+            </div>
+          </div>
         </div>
       </section>
 
