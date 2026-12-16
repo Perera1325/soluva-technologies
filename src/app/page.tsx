@@ -9,7 +9,7 @@ import { Reveal } from "@/components/Motion";
 import { ProblemCards } from "@/components/ProblemCards";
 import { Process } from "@/components/Process";
 import { industries } from "@/lib/content";
-import { partnerOrg, services } from "@/lib/services";
+import { partnerOrg, pillars, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -29,9 +29,9 @@ export default function Home() {
         <DotField />
         <div className="wrap relative flex min-h-[max(30rem,calc(100svh-19rem))] flex-col justify-between gap-16 pt-12 pb-10 sm:pt-20">
           <div className="max-w-xl">
-            <p className="inline-flex items-center gap-2 bg-aqua-strong px-3 py-1.5 text-sm font-semibold text-white"><Sparkles size={16} aria-hidden /> AI for offices</p>
+            <p className="inline-flex items-center gap-2 bg-aqua-strong px-3 py-1.5 text-sm font-semibold text-white"><Sparkles size={16} aria-hidden /> Modern AI, made simple</p>
             <p className="mt-4 text-lg font-semibold sm:text-xl">Your team already has the work.<br className="hidden sm:block" /> We help AI make it easier.</p>
-            <Link href="/services#ai-for-offices" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-aqua-strong hover:underline">See how <ArrowRight size={18} aria-hidden /></Link>
+            <Link href="/services" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-aqua-strong hover:underline">See how <ArrowRight size={18} aria-hidden /></Link>
           </div>
           <h1 className="accent-line text-[clamp(2.75rem,8.4vw,7.25rem)] leading-[0.95] tracking-[-0.035em]">Turning Complexity<br />Into Clarity.</h1>
         </div>
@@ -75,30 +75,21 @@ export default function Home() {
 
       <section className="py-20">
         <div className="wrap">
-          <SectionHead title="Services for your office and your people" intro="Practical help to bring AI into daily work, grow skills and present them well." />
+          <SectionHead title="What we do" intro="Four ways we help people and companies get more done with modern AI." />
           <ul className="grid border-t border-slate-200 md:grid-cols-2">
-            {services.filter((s) => s.group === "services").map((s) => (
-              <li key={s.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
-                <Link href={`/services#${s.id}`} className="group block py-7">
-                  <h3 className="text-2xl group-hover:text-aqua-strong">{s.title}</h3>
-                  <p className="mt-2 text-slate-600">{s.summary}</p>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="border-t border-slate-200 py-20">
-        <div className="wrap">
-          <SectionHead title="Consultations in different fields" intro="Talk to us about AI, starting or growing a business, AI in banking, and civil engineering and QS." />
-          <ul className="grid border-t border-slate-200 md:grid-cols-2">
-            {services.filter((s) => s.group === "consultations").map((s) => (
-              <li key={s.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
-                <Link href={`/services#${s.id}`} className="group block py-7">
-                  <h3 className="text-2xl group-hover:text-aqua-strong">{s.title}</h3>
-                  <p className="mt-2 text-slate-600">{s.summary}</p>
-                </Link>
+            {pillars.map((p) => (
+              <li key={p.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
+                <div className="py-8">
+                  <Link href={`/services#${p.id}`} className="group block">
+                    <h3 className="text-2xl group-hover:text-aqua-strong">{p.title}</h3>
+                    <p className="mt-2 text-slate-600">{p.short}</p>
+                  </Link>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {services.filter((s) => p.groups.includes(s.group)).map((s) => (
+                      <li key={s.id}><Link href={`/services#${s.id}`} className="inline-flex min-h-9 items-center rounded-md border border-slate-200 px-3 text-sm hover:border-aqua-strong hover:text-aqua-strong">{s.title}</Link></li>
+                    ))}
+                  </ul>
+                </div>
               </li>
             ))}
           </ul>
@@ -112,7 +103,7 @@ export default function Home() {
             <p className="mt-4 max-w-xl text-lg text-slate-700">{partnerOrg.blurb}</p>
             <p className="mt-3 max-w-xl text-slate-700">Through them we offer project planning and programming, and delay analysis and extension of time support.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/services#planning-programming" className="btn btn-primary">See these services</Link>
+              <Link href="/services#construction-qs" className="btn btn-primary">See construction and QS services</Link>
               <a href={partnerOrg.url} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Visit {partnerOrg.name}</a>
             </div>
           </div>

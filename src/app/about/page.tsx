@@ -35,6 +35,7 @@ export default function About() {
             <SectionHead title="Our story" />
             <p>Soluva is at the beginning of its journey. It was founded by Vinod Ravindu Perera around a simple observation: many organisations that are not technology companies still depend on manual work, scattered data and slow reporting.</p>
             <p className="mt-4">We are building Soluva to close that gap, starting in Sri Lanka with the intention of serving businesses internationally.</p>
+            <p className="mt-4">Today our work has four parts: AI solutions for business, mentoring and programmes that help people finish their own work faster with modern AI, personal branding support, and construction and QS consultations with our main partner EntitleEdge Advisory.</p>
           </div>
           <div>
             <SectionHead title="Our philosophy" />

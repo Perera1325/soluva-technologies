@@ -2,7 +2,7 @@ export const site = {
   name: "Soluva Technologies",
   tagline: "Turning Complexity Into Clarity.",
   description:
-    "Soluva Technologies is an emerging enterprise technology company in Sri Lanka, helping organisations in Sri Lanka and around the world use AI, automation and software well.",
+    "Soluva Technologies is an emerging enterprise technology company in Sri Lanka, helping organisations and individuals in Sri Lanka and around the world use modern AI, automation and software well, with mentoring, consultations and personal branding support.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? process.env.URL ?? "http://localhost:3000").replace(/\/$/, ""),
 };
 

@@ -21,7 +21,7 @@ export default function Industries() {
               <p className="mt-4 text-lg text-slate-600">{ind.summary}</p>
               <h3 className="mt-7 text-base">What we can develop</h3>
               <ul className="mt-3 space-y-3">{ind.items.map((t) => <li key={t} className="flex gap-3"><Check className="mt-0.5 shrink-0 text-aqua-strong" aria-hidden />{t}</li>)}</ul>
-              <Link href="/contact" className="link mt-7 inline-block">Talk about {ind.name.toLowerCase()}</Link>
+              <p className="mt-7 flex flex-wrap gap-x-6 gap-y-2"><Link href="/contact" className="link">Talk about {ind.name.toLowerCase()}</Link><Link href={ind.related.href} className="link">{ind.related.label}</Link></p>
             </div>
             <div className="relative overflow-hidden rounded-xl">
               <Scene name={ind.id as SceneName} className="block aspect-[8/5] w-full" />

@@ -14,16 +14,16 @@ export const solutions: Solution[] = [
 ];
 
 export const industries = [
-  { id: "construction", name: "Construction", summary: "Keep programmes, costs and site records in one clear picture.", items: ["Programme and progress dashboards", "Site reports and document workflows", "Cost, variation and claims records"], bot: "logi" },
-  { id: "banking", name: "Banking and Finance", summary: "Handle documents and questions with traceable steps.", items: ["Document workflows", "Customer support", "Internal knowledge systems"], bot: "data" },
-  { id: "education", name: "Education", summary: "Give schools and institutes less paperwork and quicker answers.", items: ["Admissions and enquiry assistants", "Student records and document workflows", "Attendance and learning analytics"], bot: "support" },
+  { id: "construction", name: "Construction", summary: "Keep programmes, costs and site records in one clear picture.", items: ["Programme and progress dashboards", "Site reports and document workflows", "Cost, variation and claims records"], bot: "logi", related: { href: "/services#construction-qs", label: "See our construction and QS consultations" } },
+  { id: "banking", name: "Banking and Finance", summary: "Handle documents and questions with traceable steps.", items: ["Document workflows", "Customer support", "Internal knowledge systems"], bot: "data", related: { href: "/services#ai-in-banking", label: "See our AI in banking consultation" } },
+  { id: "education", name: "Education", summary: "Give schools and institutes less paperwork and quicker answers.", items: ["Admissions and enquiry assistants", "Student records and document workflows", "Attendance and learning analytics"], bot: "support", related: { href: "/services#mentoring-programmes", label: "See our mentoring and programmes" } },
 ];
 
 export const products = [
   { name: "Soluva HR Intelligence", bot: "hr", text: "A concept for bringing leave, attendance and hiring information together, with an assistant for common HR questions.", features: ["HR question assistant", "Leave and attendance overview", "Onboarding checklists"], panel: ["Leave requests", "New joiners", "Policy questions"] },
-  { name: "Soluva Logistics Intelligence", bot: "logi", text: "A concept for tracking shipments and fleet activity, and flagging delays before the customer calls.", features: ["Shipment timeline", "Delay alerts", "Fleet and warehouse view"], panel: ["In transit", "Needs attention", "Warehouse tasks"] },
-  { name: "Soluva Insurance Intelligence", bot: "support", text: "A concept for reading claim documents, checking completeness and routing each case to the right person.", features: ["Claim document intake", "Missing-item checks", "Reviewer queue"], panel: ["Received claims", "Awaiting documents", "Ready for review"] },
-  { name: "Soluva Hospitality Intelligence", bot: "solu", text: "A concept for answering booking enquiries and passing guest requests to hotel teams.", features: ["Guest enquiry assistant", "Request hand-off", "Daily operations view"], panel: ["Guest enquiries", "Room requests", "Team hand-offs"] },
+  { name: "Soluva Construction Intelligence", bot: "logi", text: "A concept for keeping programmes, site reports and cost records in one place, and flagging slipping activities early.", features: ["Programme progress view", "Site report intake", "Cost and variation log"], panel: ["Programme progress", "Site reports", "Variations"] },
+  { name: "Soluva Banking Document Intelligence", bot: "support", text: "A concept for reading customer documents, checking them for completeness and routing each case to the right person with a clear record.", features: ["Document intake", "Missing-item checks", "Reviewer queue with audit trail"], panel: ["Received documents", "Awaiting items", "Ready for review"] },
+  { name: "Soluva Education Intelligence", bot: "solu", text: "A concept for answering admissions enquiries and keeping student records and attendance organised for schools and institutes.", features: ["Admissions enquiry assistant", "Student record workflows", "Attendance overview"], panel: ["Enquiries", "Student records", "Attendance"] },
   { name: "Soluva Business Intelligence", bot: "data", text: "A concept for one reporting workspace across sales, finance and operations.", features: ["Connected data sources", "Management dashboards", "Scheduled summaries"], panel: ["Sales view", "Cost view", "Operations view"] },
 ] as const;
 
