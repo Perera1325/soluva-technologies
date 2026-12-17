@@ -3,7 +3,11 @@ export const site = {
   tagline: "Turning Complexity Into Clarity.",
   description:
     "Soluva Technologies is an emerging enterprise technology company in Sri Lanka, helping organisations and individuals in Sri Lanka and around the world use modern AI, automation and software well, with mentoring, consultations and personal branding support.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? process.env.URL ?? "http://localhost:3000").replace(/\/$/, ""),
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    process.env.URL ??
+    (process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://soluva-technologies.vercel.app")
+  ).replace(/\/$/, ""),
 };
 
 /** Replace each `null` with the official value once it exists. */
