@@ -57,7 +57,7 @@ export const coFounder: Person = {
   message:
     "Siyath's focus is cyber security: protecting government websites and supporting the development of the country's digital infrastructure, so that public services can be trusted and stay online.",
   interests: ["Cyber security", "Government website security", "National digital infrastructure", "Secure development"],
-  credentials: [{ title: "Cyber Security", school: "University of Birmingham" }],
+  credentials: [{ title: "Cyber Security", school: "BSc (Hons), Birmingham City University" }],
 };
 
 export const coFounderAu: Person = {
