@@ -68,7 +68,7 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
 export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "partners" }) {
   const list = group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
   const rows = full ? 7 : 6; // photo, area, name, role, slogan, [message], education
-  const width = group === "partners" ? "lg:grid-cols-3" : "lg:grid-cols-2 xl:max-w-none xl:grid-cols-4";
+  const width = "lg:grid-cols-2 xl:max-w-none xl:grid-cols-4";
   return (
     // Subgrid rows keep photo, name, slogan and education lined up across every card in a row.
     <ul className={`mx-auto grid gap-x-8 sm:grid-cols-2 ${width}`}>
