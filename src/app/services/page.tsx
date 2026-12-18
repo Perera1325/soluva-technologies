@@ -4,6 +4,8 @@ import { CTA, PageHero } from "@/components/Blocks";
 import { Scene } from "@/components/Scene";
 import { partnerOrg, pillars, services, type Service } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
+import { divisions } from "@/lib/gov";
+import { Disclaimer, StatusTag } from "@/components/Gov";
 
 export const metadata = pageMeta("Services", "AI solutions for business, mentoring and programmes with modern AI, personal branding, and construction and QS consultations from Soluva Technologies.", "/services", "services");
 
@@ -35,6 +37,23 @@ export default function Services() {
           ))}
         </ul>
       </nav>
+      <section aria-labelledby="divisions" className="border-b border-slate-200 bg-ink py-16 text-white">
+        <div className="wrap">
+          <h2 id="divisions" className="text-3xl sm:text-4xl">Six technology divisions</h2>
+          <p className="mt-4 max-w-3xl text-slate-300">Our longer-term engineering work for institutions and enterprises. Each division is labelled as a current offering, a proposed solution, a research initiative or a long-term ambition.</p>
+          <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {divisions.map((d) => (
+              <li key={d.slug} className="flex flex-col border border-white/20 bg-white/[0.04] p-5">
+                <div className="flex flex-wrap gap-2 [&_span]:!border-white/40 [&_span]:!text-slate-200">{d.status.map((s) => <StatusTag key={s} status={s} />)}</div>
+                <h3 className="mt-3 text-xl">{d.title}</h3>
+                <p className="mt-2 flex-1 text-sm text-slate-300">{d.short}</p>
+                <Link href={`/services/${d.slug}`} className="mt-4 text-sm font-semibold text-emerald underline underline-offset-4">Read more</Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8"><Disclaimer dark /></div>
+        </div>
+      </section>
       <div className="wrap py-6">
         {pillars.map((p) => {
           const own = services.filter((s) => p.groups.includes(s.group) && s.group !== "partner");

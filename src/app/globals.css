@@ -8,6 +8,9 @@
   --color-spark: #ff7a59; /* coral, used sparingly for calls to action */ /* accessible behind white text and as link text */
   --color-foam: #9be7e0;
   --color-mist: #f3f7f9;
+  --color-ink: #070d18; /* near-black navy for institutional sections */
+  --color-emerald: #2bbf8b; /* restrained accent on dark */
+  --color-emerald-strong: #0b7a58; /* accent text and rules on white */
   --font-sans: "Sora Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Sora Variable", ui-sans-serif, system-ui, sans-serif;
 }

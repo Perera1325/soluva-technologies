@@ -142,6 +142,17 @@ export const nav = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
+  { href: "/government-solutions", label: "Government" },
+  { href: "/national-digital-vision", label: "National vision" },
+  { href: "/projects", label: "Projects" },
+  { href: "/research", label: "Research" },
+  { href: "/technology", label: "Technology" },
+  { href: "/careers", label: "Careers" },
+  { href: "/contact", label: "Contact" },
+];
+
+/** Earlier pages, kept and reachable from the "More" menu and the footer. */
+export const navMore = [
   { href: "/work", label: "Work" },
   { href: "/solutions", label: "Solutions" },
   { href: "/industries", label: "Industries" },
@@ -149,5 +160,4 @@ export const nav = [
   { href: "/approach", label: "Approach" },
   { href: "/insights", label: "Insights" },
   { href: "/volunteer", label: "Volunteer" },
-  { href: "/contact", label: "Contact" },
 ];

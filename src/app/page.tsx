@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
-import { ArrowRight, BarChart3, Check, Clock3, Cloud, Code2, Layers, MapPin, Sparkles, Users, Zap } from "lucide-react";
+import { ArrowRight, Check, Clock3, Layers, MapPin, Sparkles, Users } from "lucide-react";
 import { CTA, SectionHead, TeamSection } from "@/components/Blocks";
 import { Features } from "@/components/Features";
 import { Globe } from "@/components/Globe";
@@ -13,16 +13,14 @@ import { SavingsCalculator } from "@/components/SavingsCalculator";
 import { industries } from "@/lib/content";
 import { partnerOrg, pillars, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
+import { Disclaimer } from "@/components/Gov";
+import { divisions } from "@/lib/gov";
 import { site } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta("Home", site.description, "/", "home"),
   title: { absolute: `${site.name} | ${site.tagline}` },
 };
-
-const capabilities = [
-  [Sparkles, "AI & Machine Learning"], [Zap, "Automation"], [Cloud, "Cloud Engineering"], [BarChart3, "Data Intelligence"], [Code2, "Enterprise Software"],
-] as const;
 
 export default function Home() {
   return (
@@ -65,14 +63,6 @@ export default function Home() {
           </div>
           <TidyScene />
         </div>
-      </section>
-
-      <section aria-label="Technology capabilities" className="border-b border-slate-200 bg-white">
-        <ul className="wrap flex flex-wrap justify-center gap-x-10 gap-y-4 py-7 lg:justify-between">
-          {capabilities.map(([Icon, name]) => (
-            <li key={name} className="flex items-center gap-2.5 font-display font-medium text-deep"><Icon size={20} className="text-aqua-strong" aria-hidden />{name}</li>
-          ))}
-        </ul>
       </section>
 
       <section className="py-20">
@@ -218,6 +208,23 @@ export default function Home() {
       <section className="bg-navy py-20 text-white sm:py-24">
         <div className="wrap">
           <TeamSection />
+        </div>
+      </section>
+
+      <section aria-labelledby="national" className="bg-ink py-20 text-white sm:py-24">
+        <div className="wrap">
+          <h2 id="national" className="max-w-3xl text-3xl sm:text-5xl">Building a digitally empowered Sri Lanka</h2>
+          <p className="mt-6 max-w-3xl text-lg text-slate-300">We are not simply building software. We are working towards the digital foundations that help organisations, communities and nations move forward. This is a long-term ambition, and we say so plainly. Today it means research, honest proposals and careful pilots.</p>
+          <ul className="mt-10 grid gap-px bg-white/15 sm:grid-cols-2 lg:grid-cols-3">
+            {divisions.map((d) => (
+              <li key={d.slug} className="bg-ink"><Link href={`/services/${d.slug}`} className="block h-full p-6 hover:bg-white/[0.05]"><p className="font-display text-lg font-semibold">{d.title}</p><p className="mt-2 text-sm text-slate-300">{d.short}</p></Link></li>
+            ))}
+          </ul>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <Link href="/national-digital-vision" className="btn bg-emerald text-ink hover:bg-white">Read the national vision</Link>
+            <Link href="/government-solutions" className="btn border border-white/30 text-white hover:border-white">Explore government solutions</Link>
+          </div>
+          <div className="mt-10"><Disclaimer dark /></div>
         </div>
       </section>
 
