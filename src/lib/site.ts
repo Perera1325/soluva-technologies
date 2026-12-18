@@ -147,7 +147,6 @@ export const nav = [
   { href: "/projects", label: "Projects" },
   { href: "/research", label: "Research" },
   { href: "/technology", label: "Technology" },
-  { href: "/careers", label: "Careers" },
   { href: "/contact", label: "Contact" },
 ];
 
