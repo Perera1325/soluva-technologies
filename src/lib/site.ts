@@ -34,7 +34,7 @@ export type Person = {
 
 export const founder: Person = {
   name: "Vinod Ravindu Perera",
-  role: "Founder and Co-Founder",
+  role: "Founder",
   slogan: "Creating a Better World Through Intelligent Innovation",
   /** Put a file in /public (for example /founder.jpg) and set its path here. */
   photo: "/founder.jpg",
