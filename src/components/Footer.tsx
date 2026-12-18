@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { contact, nav, navMore, site } from "@/lib/site";
+import { contact, nav, site } from "@/lib/site";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -21,7 +21,7 @@ export function Footer() {
           </div>
           <nav aria-label="Footer">
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
-              {[...nav, ...navMore].map((n) => <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>)}
+              {nav.map((n) => <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>)}
               <li><Link className="hover:text-white" href="/privacy">Privacy notice</Link></li>
             </ul>
           </nav>

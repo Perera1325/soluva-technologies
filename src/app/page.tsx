@@ -13,8 +13,6 @@ import { SavingsCalculator } from "@/components/SavingsCalculator";
 import { industries } from "@/lib/content";
 import { partnerOrg, pillars, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
-import { Disclaimer } from "@/components/Gov";
-import { divisions } from "@/lib/gov";
 import { site } from "@/lib/site";
 
 export const metadata = {
@@ -208,23 +206,6 @@ export default function Home() {
       <section className="bg-navy py-20 text-white sm:py-24">
         <div className="wrap">
           <TeamSection />
-        </div>
-      </section>
-
-      <section aria-labelledby="national" className="bg-ink py-20 text-white sm:py-24">
-        <div className="wrap">
-          <h2 id="national" className="max-w-3xl text-3xl sm:text-5xl">Building a digitally empowered Sri Lanka</h2>
-          <p className="mt-6 max-w-3xl text-lg text-slate-300">We are not simply building software. We are working towards the digital foundations that help organisations, communities and nations move forward. This is a long-term ambition, and we say so plainly. Today it means research, honest proposals and careful pilots.</p>
-          <ul className="mt-10 grid gap-px bg-white/15 sm:grid-cols-2 lg:grid-cols-3">
-            {divisions.map((d) => (
-              <li key={d.slug} className="bg-ink"><Link href={`/services/${d.slug}`} className="block h-full p-6 hover:bg-white/[0.05]"><p className="font-display text-lg font-semibold">{d.title}</p><p className="mt-2 text-sm text-slate-300">{d.short}</p></Link></li>
-            ))}
-          </ul>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Link href="/national-digital-vision" className="btn bg-emerald text-ink hover:bg-white">Read the national vision</Link>
-            <Link href="/government-solutions" className="btn border border-white/30 text-white hover:border-white">Explore government solutions</Link>
-          </div>
-          <div className="mt-10"><Disclaimer dark /></div>
         </div>
       </section>
 
