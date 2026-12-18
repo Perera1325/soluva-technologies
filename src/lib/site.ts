@@ -110,6 +110,18 @@ export const partnerPm: Person = {
   credentials: [{ title: "Computer Science, project management", school: "Sri Lanka Institute of Information Technology (SLIIT)" }],
 };
 
+export const partnerSa: Person = {
+  name: "Imalka Perera",
+  role: "Partner",
+  slogan: "Designing Solutions That Fit the Problem",
+  photo: "/imalka.jpg",
+  // Draft wording: review before publishing.
+  message:
+    "Imalka is a partner at Soluva. He studies Computer Science at the Sri Lanka Institute of Information Technology (SLIIT) and works as a Solutions Architect at Fortude. Reach him to talk about how a system should be structured before it is built, so it stays clear, secure and easy to grow.",
+  interests: ["Solution architecture", "Software design", "Computer science"],
+  credentials: [{ title: "Computer Science", school: "Sri Lanka Institute of Information Technology (SLIIT)" }],
+};
+
 export const coFounderNz: Person = {
   name: "Vikum Perera",
   role: "Partner",
@@ -129,6 +141,7 @@ export const team: { person: Person; area: string }[] = [
   { person: coFounderNz, area: "New Zealand" },
   { person: coFounderIs, area: "Information systems" },
   { person: partnerPm, area: "Project management" },
+  { person: partnerSa, area: "Solution architecture" },
 ];
 /** The first four are co-founders; the rest are partners. */
 export const coFounderCount = 4;
