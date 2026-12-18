@@ -14,7 +14,7 @@ export const site = {
 export const contact: { email: string | null; phone: string | null; linkedin: string | null; facebook: string | null } = {
   email: null,
   phone: null,
-  linkedin: null,
+  linkedin: "https://www.linkedin.com/company/soluva-technologies",
   facebook: null,
 };
 

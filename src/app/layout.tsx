@@ -6,7 +6,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { MotionProvider } from "@/components/Motion";
-import { site } from "@/lib/site";
+import { contact, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -30,6 +30,7 @@ const jsonLd = {
       slogan: site.tagline,
       areaServed: "Worldwide",
       address: { "@type": "PostalAddress", addressCountry: "LK" },
+      sameAs: [contact.linkedin, contact.facebook].filter(Boolean),
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, publisher: { "@id": `${site.url}/#organization` } },
   ],
