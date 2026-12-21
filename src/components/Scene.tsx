@@ -1,3 +1,5 @@
+import { BrandingArt, ConstructionArt, ConsultArt, PeopleArt } from "./PillarArt";
+
 // Original illustrations drawn for Soluva in the site palette (no stock or third-party artwork).
 export type SceneName =
   | "use-case" | "process" | "steps" | "numbers" | "code"
@@ -30,6 +32,10 @@ function Bg() {
 
 function Art({ name }: { name: SceneName }) {
   switch (name) {
+    case "consult": return <ConsultArt />;
+    case "people": return <PeopleArt />;
+    case "branding": return <BrandingArt />;
+    case "construction": return <ConstructionArt />;
     case "use-case":
       return (
         <>
