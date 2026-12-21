@@ -106,3 +106,17 @@
 @keyframes sc-pulse-s { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
 @keyframes sc-shackle { 0%, 18% { transform: translateY(-9px); } 34%, 100% { transform: translateY(0); } }
 @keyframes sc-gone { 0%, 10% { opacity: 0.9; transform: none; } 30%, 70% { opacity: 0; transform: translateX(30px); } 90%, 100% { opacity: 0.9; transform: none; } }
+
+.sc-spin, .sc-climb, .sc-flag, .sc-drop, .sc-cursor-b, .sc-sweep { transform-box: fill-box; }
+.sc-spin { animation: sc-spin 8s linear infinite; transform-origin: center; }
+.sc-climb { animation: sc-climb 9s ease-in-out infinite; }
+.sc-flag { animation: sc-flag 1.8s ease-in-out infinite; transform-origin: 0 50%; }
+.sc-drop { animation: sc-drop 9s ease-in infinite both; }
+.sc-cursor-b { animation: sc-blink 1s steps(2) infinite; }
+.sc-sweep { animation: sc-sweep 9s ease-in-out infinite; }
+@keyframes sc-spin { to { transform: rotate(360deg); } }
+@keyframes sc-climb { 0%, 6% { transform: translate(0, 0); } 20% { transform: translate(108px, -48px); } 34% { transform: translate(216px, -96px); } 48% { transform: translate(324px, -144px); } 62%, 90% { transform: translate(432px, -192px); } 100% { transform: translate(0, 0); } }
+@keyframes sc-flag { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.8); } }
+@keyframes sc-drop { 0%, 30% { transform: translateY(-120px) rotate(-8deg); opacity: 0; } 50% { transform: none; opacity: 1; } 90% { transform: none; opacity: 1; } 100% { transform: translateY(-120px); opacity: 0; } }
+@keyframes sc-blink { 50% { opacity: 0; } }
+@keyframes sc-sweep { 0% { transform: translateX(70px); } 60%, 100% { transform: translateX(560px); } }

@@ -260,3 +260,133 @@ export function GovernmentArt() {
     </>
   );
 }
+
+const DEEPC = "#1c2a40";
+
+/** Use case: a target on the real problem; arrow flies in and the checklist ticks off. */
+export function UseCaseArt() {
+  return (
+    <>
+      {[130, 92, 54].map((r, i) => <circle key={r} cx="330" cy="205" r={r} fill={AQUA} fillOpacity={0.06 + i * 0.07} stroke={AQUA} strokeOpacity="0.7" strokeWidth="3" />)}
+      <g className="sc-pulse"><circle cx="330" cy="205" r="16" fill={SPARK} /></g>
+      <g className="sc-in" style={d(0.5)}>
+        <path d="M520 60 L342 196" fill="none" stroke={WHITE} strokeOpacity="0.9" strokeWidth="6" strokeLinecap="round" />
+        <path d="M520 60 l-8 -34 M520 60 l-34 8 M508 70 l-8 -30 M508 70 l-30 8" fill="none" stroke={FOAM} strokeWidth="5" strokeLinecap="round" />
+      </g>
+      {[110, 165, 220].map((y, i) => (
+        <g key={y} className="sc-in" style={d(0.2 + i * 1.2)}>
+          <rect x="50" y={y} width="150" height="42" rx="10" fill={WHITE} fillOpacity="0.1" stroke={WHITE} strokeOpacity="0.28" strokeWidth="2" />
+          <circle cx="75" cy={y + 21} r="11" fill={WHITE} fillOpacity="0.25" />
+          <g className="sc-pop" style={d(1 + i * 1.2)}>
+            <circle cx="75" cy={y + 21} r="11" fill={FOAM} />
+            <path d={`M69 ${y + 21} l4 5 l8 -10`} fill="none" stroke={NAVY} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+          <rect x="98" y={y + 15} width={i === 1 ? 80 : 62} height="12" rx="6" fill={WHITE} fillOpacity="0.35" />
+        </g>
+      ))}
+    </>
+  );
+}
+
+/** Process: a loop of steps with the wasted step crossed out and a gear turning above. */
+export function ProcessArt() {
+  return (
+    <>
+      {[0, 1, 2, 3, 4].map((i) => {
+        const x = 36 + i * 116, skip = i === 2;
+        return (
+          <g key={i} className="sc-in" style={d(i * 0.6)}>
+            <rect x={x} y="220" width="92" height="76" rx="12" fill={skip ? SPARK : WHITE} fillOpacity={skip ? 0.12 : 0.1} stroke={skip ? SPARK : AQUA} strokeWidth="3" strokeDasharray={skip ? "8 7" : undefined} />
+            <rect x={x + 16} y="244" width="60" height="10" rx="5" fill={WHITE} fillOpacity="0.4" />
+            <rect x={x + 16} y="264" width="38" height="10" rx="5" fill={WHITE} fillOpacity="0.25" />
+            {i < 4 && <path className="sc-flow" d={`M${x + 96} 258 h16 m-7 -7 l7 7 l-7 7`} fill="none" stroke={WHITE} strokeOpacity="0.6" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />}
+            {skip && <g className="sc-pop" style={d(2.4)}><path d={`M${x + 26} 232 l40 52 M${x + 66} 232 l-40 52`} stroke={SPARK} strokeWidth="5" strokeLinecap="round" /></g>}
+          </g>
+        );
+      })}
+      <path className="sc-flow" d="M82 214 C 82 120, 540 120, 540 214" fill="none" stroke={AQUA} strokeWidth="5" strokeLinecap="round" strokeDasharray="2 12" />
+      <g className="sc-spin">
+        <circle cx="310" cy="100" r="38" fill={DEEPC} stroke={AQUA} strokeWidth="14" strokeDasharray="12 10" />
+      </g>
+      <circle cx="310" cy="100" r="14" fill={FOAM} />
+    </>
+  );
+}
+
+/** Steps: staircase builds, a climber steps up and a flag waves at the top. */
+export function StepsArt() {
+  return (
+    <>
+      {[0, 1, 2, 3, 4].map((i) => {
+        const h = 50 + i * 48;
+        return <rect key={i} className="sc-grow" style={d(i * 0.5)} x={50 + i * 108} y={340 - h} width="100" height={h} rx="8" fill={AQUA} fillOpacity={0.14 + i * 0.12} stroke={AQUA} strokeOpacity="0.8" strokeWidth="2" />;
+      })}
+      <rect x="30" y="340" width="580" height="6" rx="3" fill={WHITE} fillOpacity="0.25" />
+      <g className="sc-climb">
+        <circle cx="106" cy="272" r="14" fill={FOAM} />
+        <path d="M106 288 v34 M106 302 l-16 14 M106 302 l16 14 M106 322 l-12 18 M106 322 l12 18" fill="none" stroke={FOAM} strokeWidth="5" strokeLinecap="round" />
+      </g>
+      <path d="M520 94 v-62" stroke={WHITE} strokeWidth="4" strokeLinecap="round" />
+      <g className="sc-flag"><path d="M522 32 l56 18 l-56 18 z" fill={SPARK} /></g>
+    </>
+  );
+}
+
+/** Numbers: bars rise, a dashed link flows to the report card, the tick pops. */
+export function NumbersArt() {
+  return (
+    <>
+      <path d="M44 340 H300" fill="none" stroke={WHITE} strokeOpacity="0.3" strokeWidth="3" strokeLinecap="round" />
+      {[70, 120, 90, 160, 130].map((h, i) => <rect key={i} className="sc-grow" style={d(i * 0.35)} x={56 + i * 48} y={340 - h} width="34" height={h} rx="6" fill={i === 3 ? AQUA : WHITE} fillOpacity={i === 3 ? 1 : 0.2} />)}
+      <path className="sc-flow" d="M300 200 C 320 200, 330 190, 350 190" fill="none" stroke={AQUA} strokeWidth="4" strokeDasharray="2 9" strokeLinecap="round" />
+      <g className="sc-in" style={d(1.6)}>
+        <rect x="350" y="70" width="240" height="230" rx="18" fill={WHITE} fillOpacity="0.09" stroke={AQUA} strokeWidth="3" />
+        <rect x="376" y="98" width="90" height="12" rx="6" fill={WHITE} fillOpacity="0.4" />
+        <rect className="sc-growx" style={d(2.2)} x="376" y="130" width="170" height="46" rx="10" fill={FOAM} />
+        <rect x="376" y="196" width="140" height="10" rx="5" fill={WHITE} fillOpacity="0.25" />
+        <rect x="376" y="216" width="110" height="10" rx="5" fill={WHITE} fillOpacity="0.25" />
+        <g className="sc-pop" style={d(3.2)}>
+          <circle cx="552" cy="262" r="20" fill={SPARK} />
+          <path d="M543 262 l7 7 l12 -14" fill="none" stroke={WHITE} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      </g>
+    </>
+  );
+}
+
+/** Code: blocks stack into place, a stray piece drops in, brackets glow. */
+export function CodeArt() {
+  return (
+    <>
+      <rect className="sc-in" style={d(0)} x="60" y="300" width="300" height="44" rx="10" fill={AQUA} fillOpacity="0.55" />
+      <rect className="sc-in" style={d(0.5)} x="60" y="248" width="140" height="44" rx="10" fill={WHITE} fillOpacity="0.2" />
+      <rect className="sc-in" style={d(0.9)} x="208" y="248" width="152" height="44" rx="10" fill={AQUA} fillOpacity="0.3" />
+      <rect className="sc-in" style={d(1.3)} x="60" y="196" width="190" height="44" rx="10" fill={AQUA} fillOpacity="0.8" />
+      <rect x="258" y="196" width="102" height="44" rx="10" fill={WHITE} fillOpacity="0.09" stroke={FOAM} strokeWidth="3" strokeDasharray="8 7" />
+      <g className="sc-drop"><rect x="258" y="196" width="102" height="44" rx="10" fill={SPARK} /></g>
+      <g className="sc-glow"><path d="M470 140 l-44 44 l44 44 M540 140 l44 44 l-44 44 M518 130 l-30 110" fill="none" stroke={FOAM} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" /></g>
+      <g className="sc-cursor-b"><rect x="470" y="290" width="10" height="26" rx="3" fill={FOAM} /></g>
+    </>
+  );
+}
+
+/** Planning: bars slide in along the timeline while a "today" marker sweeps across. */
+export function PlanningArt() {
+  return (
+    <>
+      {[0, 1, 2, 3, 4, 5].map((i) => {
+        const crit = i % 2 === 0, x = 70 + i * 62, w = crit ? 150 : 100;
+        return (
+          <g key={i}>
+            <rect x="30" y={70 + i * 44} width="580" height="34" rx="8" fill={WHITE} fillOpacity={i % 2 ? 0.04 : 0.08} />
+            <rect className="sc-growx" style={{ transformOrigin: "0 50%", ...d(i * 0.45) }} x={x} y={78 + i * 44} width={w} height="18" rx="9" fill={crit ? SPARK : AQUA} />
+          </g>
+        );
+      })}
+      <g className="sc-sweep">
+        <path d="M0 56 V344" stroke={FOAM} strokeWidth="3" strokeDasharray="8 7" strokeLinecap="round" />
+        <circle cx="0" cy="50" r="9" fill={FOAM} />
+      </g>
+    </>
+  );
+}
