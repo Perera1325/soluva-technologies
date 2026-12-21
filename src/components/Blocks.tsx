@@ -134,7 +134,7 @@ export function TeamSection({ full = false }: { full?: boolean }) {
     <>
       <SectionHead title="Meet our team" intro="Four co-founders who lead Soluva together." />
       <div><TeamGrid full={full} group="cofounders" /></div>
-      <div className="mt-20"><SectionHead title="Our partners" intro="Four partners who work with Soluva in their own fields." /></div>
+      <div className="mt-20"><SectionHead title="Our partners" intro="Five partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />
       <div className="mt-20"><SectionHead title="Our construction and QS partners" intro="People we work with on construction, quantity surveying and project controls projects." /></div>
       <QsPartnersGrid />

@@ -133,6 +133,18 @@ export const coFounderNz: Person = {
   credentials: [{ title: "MEngNZ, MRICS" }, { title: "M.Sc QS, B.Sc Eng." }],
 };
 
+export const partnerBi: Person = {
+  name: "Reena Muktar",
+  role: "Partner",
+  slogan: "Helping Businesses Put AI to Practical Use",
+  photo: "/reena.jpg",
+  // Draft wording: review before publishing.
+  message:
+    "Reena is a partner at Soluva. She works as a Business AI Consultant at IFS and mentors others in business intelligence. Reach her to talk about how data and AI can support everyday business decisions.",
+  interests: ["Business AI", "Business intelligence", "Mentoring"],
+  credentials: [{ title: "Northwood University" }],
+};
+
 export const team: { person: Person; area: string }[] = [
   { person: founder, area: "Sri Lanka" },
   { person: coFounder, area: "Cyber security" },
@@ -142,6 +154,7 @@ export const team: { person: Person; area: string }[] = [
   { person: coFounderIs, area: "Information systems" },
   { person: partnerPm, area: "Project management" },
   { person: partnerSa, area: "Solution architecture" },
+  { person: partnerBi, area: "Business AI" },
 ];
 /** The first four are co-founders; the rest are partners. */
 export const coFounderCount = 4;
