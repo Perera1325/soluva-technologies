@@ -164,3 +164,33 @@ export const nav = [
   { href: "/volunteer", label: "Volunteer" },
   { href: "/contact", label: "Contact" },
 ];
+
+export type QsPartner = { name: string; photo: string; titles: string[]; bio: string; quals: string[]; skills: string[] };
+
+/** People we work with on construction and QS projects. */
+export const qsPartners: QsPartner[] = [
+  {
+    name: "Chathura Udayanga",
+    photo: "/chathura.jpg",
+    titles: ["Forensic Delay Analyst", "Claim Specialist", "Project Controls Lead"],
+    bio: "Chathura is a construction claims and project controls specialist with international experience. He specialises in forensic delay analysis, extension of time claims and programme management across civil, infrastructure and building projects.",
+    quals: ["MBA", "BSc", "MCIOB", "MCIArb"],
+    skills: ["Forensic delay analysis", "Extension of time claims", "Primavera P6 and MSP", "Critical path analysis", "Disruption and prolongation claims"],
+  },
+  {
+    name: "Taarish Punwani",
+    photo: "/taarish.jpg",
+    titles: ["Project Management Consultant", "Commercial Management", "Project and Programme Advisory"],
+    bio: "Taarish is a project management professional with experience across large infrastructure and engineering projects. His work covers project planning, commercial management, financial performance, risk management, governance and delivery strategy.",
+    quals: ["CAPM", "BEng", "BCompSc"],
+    skills: ["Project and programme management", "Planning and scheduling", "Commercial and cost management", "Risk and change management", "Contract and procurement management"],
+  },
+  {
+    name: "Vikum Perera",
+    photo: "/vikum-avatar.jpg",
+    titles: ["Project Controls Specialist", "Commercial Specialist"],
+    bio: "Vikum is a Project Controls and Commercial Specialist and Senior Project Controller at WSP New Zealand, with over 10 years of international experience in project controls, cost management and contract administration.",
+    quals: ["MEngNZ", "MRICS", "M.Sc QS", "B.Sc Eng."],
+    skills: ["Budgeting and forecasting", "Cost reconciliation", "Contract administration", "Critical path analysis"],
+  },
+];
