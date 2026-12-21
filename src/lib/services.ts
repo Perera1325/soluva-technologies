@@ -15,7 +15,8 @@ export const pillars: Pillar[] = [
 export const partnerOrg = {
   name: "EntitleEdge Advisory",
   url: "https://www.entitleedgeadvisory.com/",
-  blurb: "A civil engineering and construction consultancy that helps contractors plan programmes, analyse delays and support extension of time claims.",
+  blurb: "A civil engineering and construction consultancy that helps contractors plan programmes, analyse delays, support extension of time claims, report on project controls and administer contracts.",
+  industries: ["Roads and highways", "Rail", "Utilities", "Airports", "Buildings", "Geotechnical"],
 };
 
 const allServices: Service[] = [
@@ -123,8 +124,24 @@ const allServices: Service[] = [
     group: "partner",
     includes: ["Delay event tracking", "Delay registers", "Cause-and-effect analysis", "Critical path impact reviews", "Time impact assessments", "EOT claim support", "Prolongation support", "Supporting documentation"],
   },
+  {
+    id: "project-controls-reporting",
+    title: "Project Controls and Reporting",
+    summary: "Clear progress, cost and forecast reporting for construction projects, through our partner EntitleEdge Advisory.",
+    detail: "Forecasting, cost tracking and progress reporting for contractors and project teams, delivered by our main partner EntitleEdge Advisory, so managers can see how a project is really doing.",
+    group: "partner",
+    includes: ["Forecasting", "Cost tracking and budget monitoring", "S-curves and progress measurement", "Earned value reporting", "KPI dashboards", "Executive reporting", "Power BI reporting"],
+  },
+  {
+    id: "commercial-contract-admin",
+    title: "Commercial and Contract Administration",
+    summary: "Organised commercial records and contract support, through our partner EntitleEdge Advisory.",
+    detail: "Support with the paperwork that protects a contractor's position, delivered by our main partner EntitleEdge Advisory: variations, notices, site records and the documents behind a claim.",
+    group: "partner",
+    includes: ["Variations tracking", "Correspondence tracking", "Contract notice support", "Site record management", "Commercial registers", "Monthly reporting", "Claim support documentation"],
+  },
 ];
 
-const order = ["ai-for-offices", "ai-consultation", "grow-with-ai", "ai-in-banking", "business-startup", "ai-for-management", "ai-for-hr", "on-site", "mentoring", "personal-branding", "civil-qs", "planning-programming", "delay-analysis-eot"];
+const order = ["ai-for-offices", "ai-consultation", "grow-with-ai", "ai-in-banking", "business-startup", "ai-for-management", "ai-for-hr", "on-site", "mentoring", "personal-branding", "civil-qs", "planning-programming", "delay-analysis-eot", "project-controls-reporting", "commercial-contract-admin"];
 /** Services listed in the same order as the pillars, so menus and pages match. */
 export const services: Service[] = order.map((id) => allServices.find((x) => x.id === id)!);

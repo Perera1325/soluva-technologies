@@ -55,6 +55,7 @@ export default function Services() {
                   <div className="pt-10 pb-2">
                     <h3 className="text-3xl">Through our partner {partnerOrg.name}</h3>
                     <p className="mt-3 max-w-2xl text-slate-600">{partnerOrg.blurb} <a className="link" href={partnerOrg.url} target="_blank" rel="noopener noreferrer">Visit {partnerOrg.name}</a>.</p>
+                    <p className="mt-2 max-w-2xl text-slate-600">Industries covered: {partnerOrg.industries.join(", ")}.</p>
                   </div>
                   {viaPartner.map((s) => <ServiceBlock key={s.id} s={s} />)}
                 </>
