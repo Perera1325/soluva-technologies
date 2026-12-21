@@ -166,6 +166,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="bg-mist py-16 sm:py-20">
+        <div className="wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+          <div className="max-w-2xl">
+            <h2 className="accent-line text-3xl sm:text-4xl">Soluva for Sri Lanka</h2>
+            <p className="mt-4 text-lg text-slate-600">Our goal: use agentic AI to make public services simple and secure, and to end the era of queues. An early-stage plan, shared openly.</p>
+          </div>
+          <Link href="/sri-lanka" className="btn btn-primary shrink-0">Read our goal</Link>
+        </div>
+      </section>
+
       <section className="py-20 sm:py-24">
         <div className="wrap">
           <SectionHead title="How we work" />
