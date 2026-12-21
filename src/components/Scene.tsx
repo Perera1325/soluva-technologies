@@ -1,4 +1,4 @@
-import { BrandingArt, ConstructionArt, ConsultArt, PeopleArt } from "./PillarArt";
+import { BankingArt, BrandingArt, ConstructionArt, ConsultArt, EducationArt, GovernmentArt, HealthcareArt, PeopleArt } from "./PillarArt";
 
 // Original illustrations drawn for Soluva in the site palette (no stock or third-party artwork).
 export type SceneName =
@@ -36,6 +36,11 @@ function Art({ name }: { name: SceneName }) {
     case "people": return <PeopleArt />;
     case "branding": return <BrandingArt />;
     case "construction": return <ConstructionArt />;
+    case "banking": return <BankingArt />;
+    case "education": return <EducationArt />;
+    case "healthcare": return <HealthcareArt />;
+    case "public":
+    case "government": return <GovernmentArt />;
     case "use-case":
       return (
         <>

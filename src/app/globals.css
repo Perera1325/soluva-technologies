@@ -96,3 +96,13 @@
 @keyframes sc-cursor { 0%, 6% { transform: translate(0, 0); } 22% { transform: translate(66px, 0); } 38% { transform: translate(132px, 0); } 58% { transform: translate(132px, 70px); } 78%, 100% { transform: translate(0, 0); } }
 @keyframes sc-glow { 0%, 12% { fill-opacity: 0.2; } 20%, 36% { fill-opacity: 0.95; } 44%, 100% { fill-opacity: 0.2; } }
 @keyframes sc-draw { 0% { stroke-dashoffset: 400; } 20%, 90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 400; } }
+
+.sc-scan, .sc-pulse-s, .sc-shackle, .sc-gone { transform-box: fill-box; }
+.sc-scan { animation: sc-scan 4.5s ease-in-out infinite; }
+.sc-pulse-s { animation: sc-pulse-s 1.6s ease-in-out infinite; transform-origin: center; }
+.sc-shackle { animation: sc-shackle 5s ease-in-out infinite; transform-origin: 100% 100%; }
+.sc-gone { animation: sc-gone 9s ease-in-out infinite both; }
+@keyframes sc-scan { 0%, 100% { transform: translateY(0); opacity: 0.2; } 8% { opacity: 1; } 50% { transform: translateY(262px); opacity: 1; } 92% { opacity: 0.2; } }
+@keyframes sc-pulse-s { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+@keyframes sc-shackle { 0%, 18% { transform: translateY(-9px); } 34%, 100% { transform: translateY(0); } }
+@keyframes sc-gone { 0%, 10% { opacity: 0.9; transform: none; } 30%, 70% { opacity: 0; transform: translateX(30px); } 90%, 100% { opacity: 0.9; transform: none; } }

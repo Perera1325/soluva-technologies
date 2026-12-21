@@ -143,3 +143,120 @@ export function ConstructionArt() {
     </>
   );
 }
+
+/** Banking: documents arrive, are checked for completeness and routed to the bank. */
+export function BankingArt() {
+  const docs = [0, 1, 2];
+  return (
+    <>
+      {docs.map((i) => (
+        <g key={i} className="sc-in" style={d(i * 1.3)}>
+          <rect x="40" y={78 + i * 86} width="132" height="68" rx="10" fill={WHITE} fillOpacity="0.1" stroke={WHITE} strokeOpacity="0.3" strokeWidth="2" />
+          <rect x="56" y={94 + i * 86} width="64" height="9" rx="4.5" fill={WHITE} fillOpacity="0.5" />
+          <rect x="56" y={112 + i * 86} width="92" height="9" rx="4.5" fill={WHITE} fillOpacity="0.28" />
+          <g className="sc-pop" style={d(i * 1.3 + 1)}>
+            <circle cx="150" cy={96 + i * 86} r="11" fill={i === 1 ? SPARK : FOAM} />
+            {i === 1 ? <path d={`M150 ${90 + i * 86} v7 M150 ${102 + i * 86} v1`} stroke={NAVY} strokeWidth="3" strokeLinecap="round" /> : <path d={`M144 ${96 + i * 86} l4 4 l8 -9`} fill="none" stroke={NAVY} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />}
+          </g>
+        </g>
+      ))}
+      <path className="sc-flow" d="M184 164 H262 M184 250 H262 M184 336 H262" fill="none" stroke={FOAM} strokeOpacity="0.8" strokeWidth="3" strokeDasharray="6 7" strokeLinecap="round" />
+      <g>
+        <path d="M300 150 L420 92 L540 150 Z" fill={AQUA} fillOpacity="0.5" stroke={AQUA} strokeWidth="3" strokeLinejoin="round" />
+        <circle cx="420" cy="128" r="11" fill={FOAM} />
+        <rect x="292" y="156" width="256" height="14" rx="4" fill={WHITE} fillOpacity="0.5" />
+        {[0, 1, 2, 3].map((i) => <rect key={i} x={308 + i * 62} y="178" width="28" height="104" rx="5" fill={WHITE} fillOpacity="0.2" stroke={WHITE} strokeOpacity="0.5" strokeWidth="2" />)}
+        <rect x="284" y="288" width="272" height="16" rx="4" fill={WHITE} fillOpacity="0.4" />
+        <rect x="268" y="308" width="304" height="18" rx="4" fill={WHITE} fillOpacity="0.28" />
+      </g>
+      <rect className="sc-scan" x="40" y="70" width="132" height="4" rx="2" fill={FOAM} />
+      <g className="sc-float"><circle cx="580" cy="76" r="26" fill={SPARK} /><path d="M569 76 l8 8 l14 -16" fill="none" stroke={WHITE} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /></g>
+    </>
+  );
+}
+
+/** Education: a lesson path that lights up step by step under a floating graduation cap. */
+export function EducationArt() {
+  return (
+    <>
+      <path d="M90 330 C 170 330, 200 250, 280 250 S 400 200, 470 160 S 540 110, 560 100" fill="none" stroke={WHITE} strokeOpacity="0.18" strokeWidth="10" strokeLinecap="round" />
+      <path className="sc-draw" style={{ strokeDasharray: 400, ...d(0.4) }} d="M90 330 C 170 330, 200 250, 280 250 S 400 200, 470 160 S 540 110, 560 100" fill="none" stroke={AQUA} strokeWidth="10" strokeLinecap="round" />
+      {[[110, 330], [280, 250], [420, 190], [560, 100]].map(([x, y], i) => (
+        <g key={i}>
+          <circle cx={x} cy={y} r="18" fill={NAVY} stroke={AQUA} strokeWidth="3" />
+          <g className="sc-pop" style={d(1.2 + i * 1.6)}>
+            <circle cx={x} cy={y} r="18" fill={i === 3 ? SPARK : FOAM} />
+            <path d={`M${x - 7} ${y} l5 5 l9 -11`} fill="none" stroke={NAVY} strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        </g>
+      ))}
+      {[0, 1, 2].map((i) => (
+        <g key={i} className="sc-in" style={d(0.6 + i * 1.5)}>
+          <rect x={60 + i * 12} y={70 + i * 52} width="150" height="40" rx="10" fill={WHITE} fillOpacity="0.1" stroke={WHITE} strokeOpacity="0.3" strokeWidth="2" />
+          <rect x={78 + i * 12} y={86 + i * 52} width="84" height="9" rx="4.5" fill={WHITE} fillOpacity="0.45" />
+        </g>
+      ))}
+      <g className="sc-float">
+        <path d="M470 40 L560 72 L470 104 L380 72 Z" fill={FOAM} />
+        <path d="M420 92 v22 c 28 16, 76 16, 100 0 v-22 l-50 18 z" fill={AQUA} />
+        <path d="M548 76 v32" stroke={SPARK} strokeWidth="4" strokeLinecap="round" /><circle cx="548" cy="114" r="7" fill={SPARK} />
+      </g>
+    </>
+  );
+}
+
+/** Healthcare: appointments move through a clinic, with a live pulse line. */
+export function HealthcareArt() {
+  return (
+    <>
+      <rect x="50" y="50" width="250" height="300" rx="20" fill={WHITE} fillOpacity="0.08" stroke={AQUA} strokeWidth="3" />
+      <rect x="130" y="34" width="90" height="32" rx="12" fill={AQUA} />
+      {[0, 1, 2].map((i) => (
+        <g key={i} className="sc-in" style={d(0.3 + i * 1.3)}>
+          <rect x="72" y={92 + i * 50} width="206" height="38" rx="10" fill={WHITE} fillOpacity="0.1" />
+          <circle cx="96" cy={111 + i * 50} r="10" fill={FOAM} />
+          <rect x="118" y={104 + i * 50} width={i === 1 ? 110 : 80} height="11" rx="5.5" fill={WHITE} fillOpacity="0.45" />
+          <g className="sc-pop" style={d(0.9 + i * 1.3)}><circle cx="256" cy={111 + i * 50} r="9" fill={i === 2 ? SPARK : AQUA} /></g>
+        </g>
+      ))}
+      <rect x="72" y="262" width="206" height="62" rx="12" fill={WHITE} fillOpacity="0.1" />
+      <path className="sc-draw" style={{ strokeDasharray: 400, ...d(0.2) }} d="M84 296 h38 l14 -26 l22 52 l14 -24 h30 h28 l12 -14 l12 14 h14" fill="none" stroke={SPARK} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+      <path className="sc-flow" d="M312 200 H396" fill="none" stroke={FOAM} strokeWidth="3" strokeDasharray="6 7" strokeLinecap="round" />
+      <circle cx="490" cy="200" r="100" fill={AQUA} fillOpacity="0.18" stroke={AQUA} strokeWidth="3" />
+      <g className="sc-pulse-s"><path d="M472 140 h36 v42 h42 v36 h-42 v42 h-36 v-42 h-42 v-36 h42 z" fill={WHITE} /></g>
+      <g className="sc-float"><circle cx="590" cy="90" r="14" fill={SPARK} /></g>
+    </>
+  );
+}
+
+/** Government: a citizen's request is checked, completed and protected, without a trip to the office. */
+export function GovernmentArt() {
+  return (
+    <>
+      <g className="sc-float">
+        <circle cx="96" cy="140" r="30" fill={WHITE} fillOpacity="0.22" stroke={AQUA} strokeWidth="3" />
+        <path d="M38 262 c0 -52 26 -68 58 -68 s58 16 58 68 z" fill={WHITE} fillOpacity="0.16" stroke={AQUA} strokeWidth="3" />
+      </g>
+      <path className="sc-flow" d="M172 190 H236" fill="none" stroke={FOAM} strokeWidth="3" strokeDasharray="6 7" strokeLinecap="round" />
+      <rect x="240" y="80" width="160" height="200" rx="14" fill={WHITE} fillOpacity="0.09" stroke={AQUA} strokeWidth="3" />
+      <rect x="262" y="104" width="84" height="12" rx="6" fill={WHITE} fillOpacity="0.45" />
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          <rect x="262" y={134 + i * 38} width="116" height="28" rx="8" fill={WHITE} fillOpacity="0.07" />
+          <circle cx="278" cy={148 + i * 38} r="9" fill={FOAM} fillOpacity="0.18" />
+          <g className="sc-pop" style={d(0.8 + i * 1.4)}>
+            <circle cx="278" cy={148 + i * 38} r="9" fill={FOAM} />
+            <path d={`M273 ${148 + i * 38} l4 4 l7 -9`} fill="none" stroke={NAVY} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+          <rect x="296" y={143 + i * 38} width={i === 1 ? 54 : 70} height="10" rx="5" fill={WHITE} fillOpacity="0.35" />
+        </g>
+      ))}
+      <path className="sc-flow" d="M412 190 H452" fill="none" stroke={FOAM} strokeWidth="3" strokeDasharray="6 7" strokeLinecap="round" />
+      <path d="M530 70 l66 24 v70 c0 50 -30 82 -66 98 c-36 -16 -66 -48 -66 -98 v-70 z" fill={AQUA} fillOpacity="0.22" stroke={AQUA} strokeWidth="4" strokeLinejoin="round" />
+      <path className="sc-shackle" d="M514 156 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke={SPARK} strokeWidth="6" strokeLinecap="round" />
+      <rect x="506" y="156" width="48" height="40" rx="8" fill={SPARK} />
+      <circle cx="530" cy="176" r="6" fill={NAVY} />
+      {[0, 1, 2].map((i) => <rect key={i} className="sc-gone" style={d(i * 0.9)} x={60 + i * 40} y="322" width="30" height="40" rx="8" fill={WHITE} fillOpacity="0.15" />)}
+    </>
+  );
+}
