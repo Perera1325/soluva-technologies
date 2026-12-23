@@ -27,7 +27,8 @@ export default function Products() {
             </ul>
             <p className="mt-6 max-w-xl text-sm text-slate-300">Upload two CSV files, review the summary and exceptions, and export the results as CSV. It works alongside your existing systems and only reads the files you give it. Early-stage MVP: not yet available to the public.</p>
             <div className="mt-7 flex flex-wrap items-center gap-4">
-              <Link href="/contact" className="btn btn-spark">Early access enquiries welcome</Link>
+              <Link href="/products/soluva-flow" className="btn btn-spark">Explore SOLUVA FLOW</Link>
+              <Link href="/products/soluva-flow#early-access" className="btn btn-outline text-white">Request early access</Link>
             </div>
           </Reveal>
           <Reveal>
