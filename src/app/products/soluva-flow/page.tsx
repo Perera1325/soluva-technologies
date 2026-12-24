@@ -66,7 +66,7 @@ export default function SoluvaFlowPage() {
             <h1 className="mt-6 max-w-2xl text-4xl leading-[1.05] sm:text-6xl">Bring clarity to your business data.</h1>
             <p className="mt-6 max-w-xl text-lg text-slate-300">SOLUVA FLOW is a business data reconciliation platform. Compare data from two systems and see what matches, what is missing, what is duplicated and what does not agree.</p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <a href="#early-access" className="btn bg-aqua text-navy hover:bg-foam">Request early access</a>
+              <a href="#early-access" className="btn bg-aqua text-navy hover:bg-foam">Apply for the free pilot</a>
               <a href="#how-it-works" className="btn btn-outline text-white">See how it works <ArrowRight aria-hidden size={18} /></a>
             </div>
             <p className="mt-8 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-sm text-slate-200">
@@ -255,7 +255,7 @@ export default function SoluvaFlowPage() {
             <h2 id="soon-title" className="mt-5 text-3xl sm:text-5xl">SOLUVA FLOW is on its way.</h2>
             <p className="mt-6 max-w-xl text-lg text-slate-300">The first version works. Next we are testing it further, learning from teams who reconcile data by hand, and hardening security before we accept real business files.</p>
             <p className="mt-4 max-w-xl text-slate-300">It is not commercially launched yet. Until we say it is ready, please do not upload real business data to any Soluva Flow demo.</p>
-            <a href="#early-access" className="btn mt-8 bg-aqua text-navy hover:bg-foam">Request early access</a>
+            <a href="#early-access" className="btn mt-8 bg-aqua text-navy hover:bg-foam">Apply for the free pilot</a>
           </Reveal>
           <Reveal delay={0.1}>
             <figure>
@@ -273,11 +273,11 @@ export default function SoluvaFlowPage() {
       <section id="early-access" className="scroll-mt-24 bg-navy py-20 text-white md:py-28" aria-labelledby="access-title">
         <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.1fr]">
           <Reveal>
-            <h2 id="access-title" className="accent-line text-3xl sm:text-5xl">Early access enquiries are welcome.</h2>
-            <p className="mt-6 max-w-xl text-lg text-slate-300">If your team compares exports from two systems by hand, we would like to hear from you. Tell us how you do it today, and we will contact you when early access opens.</p>
+            <h2 id="access-title" className="accent-line text-3xl sm:text-5xl">Free 3-month pilot for a small number of businesses.</h2>
+            <p className="mt-6 max-w-xl text-lg text-slate-300">If your team compares exports from two systems by hand, we would like to work with you. We are offering a small number of businesses a free 3-month pilot of SOLUVA FLOW, in return for honest feedback.</p>
             <ul className="mt-8 space-y-3 text-slate-200">
-              <li className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-aqua" />Early access is not open yet.</li>
-              <li className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-aqua" />We may ask a few questions about your current process.</li>
+              <li className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-aqua" />The pilot starts with sample or anonymised data. We will not ask for real business records until security checks are complete.</li>
+              <li className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-aqua" />Afterwards we discuss whether to continue on a paid plan. There is no automatic charge.</li>
               <li className="flex gap-3"><span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-aqua" /><span>Prefer to talk first? <Link href="/contact" className="link text-foam">Contact us</Link>.</span></li>
             </ul>
           </Reveal>

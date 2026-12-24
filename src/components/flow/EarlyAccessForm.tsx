@@ -30,7 +30,7 @@ export function EarlyAccessForm() {
       <div role="status" className="rounded-2xl border border-white/15 bg-white p-8 text-navy">
         <CheckCircle2 className="text-aqua-strong" aria-hidden />
         <h3 className="mt-3 text-2xl">Thank you. Your request was sent.</h3>
-        <p className="mt-2 text-slate-600">We will email you when early access opens, and may ask a few questions about how you compare data today.</p>
+        <p className="mt-2 text-slate-600">Thank you. We will email you to talk about the free 3-month pilot, and may ask a few questions about how you compare data today.</p>
         <button type="button" className="btn btn-outline mt-6" onClick={() => setStatus("idle")}>Send another request</button>
       </div>
     );
@@ -53,11 +53,11 @@ export function EarlyAccessForm() {
       </label>
       <label className="flex items-start gap-3 text-sm sm:col-span-2">
         <input type="checkbox" name="consent" value="yes" required className="mt-1 size-5 shrink-0 accent-aqua-strong" />
-        <span>I agree that Soluva Technologies may use these details to contact me about Soluva Flow early access, as described in the <Link className="link" href="/privacy">privacy notice</Link>.</span>
+        <span>I agree that Soluva Technologies may use these details to contact me about the Soluva Flow free pilot, as described in the <Link className="link" href="/privacy">privacy notice</Link>.</span>
       </label>
       <p className="text-sm text-slate-600 sm:col-span-2">Please do not include real business records, passwords or other sensitive information.</p>
       {status === "error" && <p role="alert" className="rounded-xl bg-red-50 p-4 text-sm text-red-800 sm:col-span-2">Your request was not sent. Check your connection and try again. Your text is still in the form.</p>}
-      <button type="submit" disabled={status === "sending"} className="btn justify-self-start bg-navy text-white hover:bg-aqua-strong disabled:opacity-60">{status === "sending" ? "Sending…" : "Request early access"}</button>
+      <button type="submit" disabled={status === "sending"} className="btn justify-self-start bg-navy text-white hover:bg-aqua-strong disabled:opacity-60">{status === "sending" ? "Sending…" : "Apply for the free pilot"}</button>
     </form>
   );
 }
