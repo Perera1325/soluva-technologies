@@ -7,7 +7,7 @@ import { Scene, type SceneName } from "@/components/Scene";
 import { industries } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Industries", "Technology solutions Soluva can develop for the construction, banking, education, healthcare, government and professional services sectors.", "/industries", "industries");
+export const metadata = pageMeta("Industries", "Technology solutions Soluva can develop for the banking, education, healthcare, government and professional services sectors.", "/industries", "industries");
 
 export default function Industries() {
   return (

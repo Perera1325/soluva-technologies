@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { GraduationCap, Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
-import { coFounderCount, founder, qsPartners, team, type Person } from "@/lib/site";
+import { coFounderCount, founder, team, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
 import { DotField } from "./DotField";
 
@@ -100,44 +100,13 @@ export function TeamGrid({ full = false, group = "all" }: { full?: boolean; grou
   );
 }
 
-export function QsPartnersGrid() {
-  return (
-    <ul className="grid gap-6 lg:grid-cols-3">
-      {qsPartners.map((q) => (
-        <li key={q.name} className="flex flex-col rounded-lg border border-white/15 bg-white/5 p-7">
-          <div className="flex items-center gap-5">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={q.photo} alt={`Portrait of ${q.name}`} width={96} height={96} loading="lazy" className="h-24 w-24 shrink-0 rounded-full object-cover ring-2 ring-aqua/60" />
-            <div>
-              <h3 className="text-2xl">{q.name}</h3>
-              <p className="mt-1 text-sm opacity-70">{q.titles[0]}</p>
-            </div>
-          </div>
-          <p className="mt-5 flex flex-wrap gap-2">
-            {q.titles.slice(1).map((t) => <span key={t} className="rounded-full border border-white/20 px-3 py-1 text-xs">{t}</span>)}
-          </p>
-          <p className="mt-4 text-sm opacity-85">{q.bio}</p>
-          <ul className="mt-5 flex flex-wrap gap-2">
-            {q.quals.map((c) => <li key={c} className="rounded bg-white/10 px-2.5 py-1 text-xs font-semibold text-aqua">{c}</li>)}
-          </ul>
-          <ul className="mt-5 space-y-1.5 text-sm">
-            {q.skills.map((k) => <li key={k} className="flex gap-2"><span aria-hidden className="mt-2 h-0.5 w-4 shrink-0 bg-aqua" />{k}</li>)}
-          </ul>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
 export function TeamSection({ full = false }: { full?: boolean }) {
   return (
     <>
       <SectionHead title="Meet our team" intro="Four co-founders who lead Soluva together." />
       <div><TeamGrid full={full} group="cofounders" /></div>
-      <div className="mt-20"><SectionHead title="Our partners" intro="Five partners who work with Soluva in their own fields." /></div>
+      <div className="mt-20"><SectionHead title="Our partners" intro="Four partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />
-      <div className="mt-20"><SectionHead title="Our construction and QS partners" intro="People we work with on construction, quantity surveying and project controls projects." /></div>
-      <QsPartnersGrid />
     </>
   );
 }

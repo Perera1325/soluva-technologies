@@ -1,23 +1,15 @@
 import type { SceneName } from "@/components/Scene";
 
-export type ServiceGroup = "business-ai" | "mentoring" | "branding" | "qs" | "partner";
+export type ServiceGroup = "business-ai" | "mentoring" | "branding";
 export type Service = { id: string; title: string; summary: string; detail: string; includes: string[]; group: ServiceGroup };
 
-/** The four lines of work Soluva offers, in the order they appear on the site. */
+/** The three lines of work Soluva offers, in the order they appear on the site. */
 export type Pillar = { id: string; title: string; short: string; intro: string; scene: SceneName; groups: ServiceGroup[] };
 export const pillars: Pillar[] = [
   { id: "ai-solutions", title: "AI solutions for business", short: "Put modern AI to work in your company, and get advice on where it fits.", intro: "Practical AI for your company's daily work, and consultations on where AI, banking, growth and new ideas fit together. If you need custom software or automation built, see our solutions.", scene: "consult", groups: ["business-ai"] },
   { id: "mentoring-programmes", title: "Mentoring and programmes", short: "Learn to finish your own work faster with modern AI, one-to-one, in teams or on site.", intro: "Hands-on mentoring and programmes for managers, HR teams and individuals. We take the tasks you already do and show the simplest way to do them with modern AI. You keep the checking and the decisions.", scene: "people", groups: ["mentoring"] },
   { id: "personal-branding", title: "Personal branding", short: "Present your skills and real work clearly and professionally online.", intro: "A service of its own for individuals: your profile, portfolio and the story behind your work, polished with modern AI tools and based only on what you have really done.", scene: "branding", groups: ["branding"] },
-  { id: "construction-qs", title: "Construction and QS consultations", short: "Project controls, cost management and contract advice for construction and infrastructure.", intro: "Consultations from the quantity surveying and project controls side, with our partner Vikum Perera and our main partner EntitleEdge Advisory.", scene: "construction", groups: ["qs", "partner"] },
 ];
-
-export const partnerOrg = {
-  name: "EntitleEdge Advisory",
-  url: "https://www.entitleedgeadvisory.com/",
-  blurb: "A civil engineering and construction consultancy that helps contractors plan programmes, analyse delays, support extension of time claims, report on project controls and administer contracts.",
-  industries: ["Roads and highways", "Rail", "Utilities", "Airports", "Buildings", "Geotechnical"],
-};
 
 const allServices: Service[] = [
   {
@@ -100,48 +92,8 @@ const allServices: Service[] = [
     group: "business-ai",
     includes: ["Review of sales, service and operations", "Ideas ranked by effort and benefit", "A small pilot plan", "Measuring whether it worked"],
   },
-  {
-    id: "civil-qs",
-    title: "Civil Engineering and QS Consultation",
-    summary: "Project controls, cost management and contract advice for construction and infrastructure.",
-    detail: "Consultations on civil engineering and quantity surveying topics such as budgeting, forecasting, cost reconciliation, contract administration and critical path analysis. Delivered with our partner Vikum Perera, a Project Controls and Commercial Specialist working in transport and infrastructure projects, and through our main partner EntitleEdge Advisory.",
-    group: "qs",
-    includes: ["Budgeting, forecasting and cost control", "Contract administration support", "Programme and critical path review", "Cost and commercial questions on your project"],
-  },
-  {
-    id: "planning-programming",
-    title: "Planning and Programming",
-    summary: "Construction programmes, built and kept up to date, through our partner EntitleEdge Advisory.",
-    detail: "Programme planning for contractors and project teams, delivered by our main partner EntitleEdge Advisory. From the first baseline to updates and recovery, so everyone can see what must happen and when.",
-    group: "partner",
-    includes: ["Primavera P6 programming", "MS Project scheduling", "Baseline programme development", "Construction sequencing", "Resource-loaded programmes", "Programme updates", "Recovery programmes", "Critical path reviews", "Lookahead planning"],
-  },
-  {
-    id: "delay-analysis-eot",
-    title: "Delay Analysis and EOT Support",
-    summary: "Clear evidence for delays and extension of time claims, through our partner EntitleEdge Advisory.",
-    detail: "Analysis of what caused a delay and what it did to the project, delivered by our main partner EntitleEdge Advisory, with the documentation to support a claim.",
-    group: "partner",
-    includes: ["Delay event tracking", "Delay registers", "Cause-and-effect analysis", "Critical path impact reviews", "Time impact assessments", "EOT claim support", "Prolongation support", "Supporting documentation"],
-  },
-  {
-    id: "project-controls-reporting",
-    title: "Project Controls and Reporting",
-    summary: "Clear progress, cost and forecast reporting for construction projects, through our partner EntitleEdge Advisory.",
-    detail: "Forecasting, cost tracking and progress reporting for contractors and project teams, delivered by our main partner EntitleEdge Advisory, so managers can see how a project is really doing.",
-    group: "partner",
-    includes: ["Forecasting", "Cost tracking and budget monitoring", "S-curves and progress measurement", "Earned value reporting", "KPI dashboards", "Executive reporting", "Power BI reporting"],
-  },
-  {
-    id: "commercial-contract-admin",
-    title: "Commercial and Contract Administration",
-    summary: "Organised commercial records and contract support, through our partner EntitleEdge Advisory.",
-    detail: "Support with the paperwork that protects a contractor's position, delivered by our main partner EntitleEdge Advisory: variations, notices, site records and the documents behind a claim.",
-    group: "partner",
-    includes: ["Variations tracking", "Correspondence tracking", "Contract notice support", "Site record management", "Commercial registers", "Monthly reporting", "Claim support documentation"],
-  },
 ];
 
-const order = ["ai-for-offices", "ai-consultation", "grow-with-ai", "ai-in-banking", "business-startup", "ai-for-management", "ai-for-hr", "on-site", "mentoring", "personal-branding", "civil-qs", "planning-programming", "delay-analysis-eot", "project-controls-reporting", "commercial-contract-admin"];
+const order = ["ai-for-offices", "ai-consultation", "grow-with-ai", "ai-in-banking", "business-startup", "ai-for-management", "ai-for-hr", "on-site", "mentoring", "personal-branding"];
 /** Services listed in the same order as the pillars, so menus and pages match. */
 export const services: Service[] = order.map((id) => allServices.find((x) => x.id === id)!);

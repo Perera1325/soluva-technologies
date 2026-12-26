@@ -3,7 +3,7 @@ import { CTA, PageHero } from "@/components/Blocks";
 import { projects } from "@/lib/projects";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Our Work", "Websites and platforms delivered by Soluva Technologies, including EntitleEdge Advisory and Ceylon Eat.", "/work", "home");
+export const metadata = pageMeta("Our Work", "Websites and platforms delivered by Soluva Technologies, including the official website for October One.", "/work", "home");
 
 export default function Work() {
   return (

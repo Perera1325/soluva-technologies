@@ -122,17 +122,6 @@ export const partnerSa: Person = {
   credentials: [{ title: "Computer Science", school: "Sri Lanka Institute of Information Technology (SLIIT)" }],
 };
 
-export const coFounderNz: Person = {
-  name: "Vikum Perera",
-  role: "Partner",
-  slogan: "Delivering Projects With Precision and Collaboration",
-  photo: "/vikum.jpg",
-  message:
-    "Project Controls and Commercial Specialist, and Senior Project Controller at WSP New Zealand, with over 10 years of international experience in project controls, cost management and contract administration. Expert in budgeting, forecasting and cost reconciliation, and focused on project success through efficient budget management and critical path analysis across sectors including transport and infrastructure.",
-  interests: ["Project controls", "Cost management", "Contract administration"],
-  credentials: [{ title: "MEngNZ, MRICS" }, { title: "M.Sc QS, B.Sc Eng." }],
-};
-
 export const partnerBi: Person = {
   name: "Reena Muktar",
   role: "Partner",
@@ -150,7 +139,6 @@ export const team: { person: Person; area: string }[] = [
   { person: coFounder, area: "Cyber security" },
   { person: coFounderAu, area: "Australia and New Zealand" },
   { person: partnerEu, area: "Europe" },
-  { person: coFounderNz, area: "New Zealand" },
   { person: coFounderIs, area: "Information systems" },
   { person: partnerPm, area: "Project management" },
   { person: partnerSa, area: "Solution architecture" },
@@ -178,32 +166,3 @@ export const nav = [
   { href: "/contact", label: "Contact" },
 ];
 
-export type QsPartner = { name: string; photo: string; titles: string[]; bio: string; quals: string[]; skills: string[] };
-
-/** People we work with on construction and QS projects. */
-export const qsPartners: QsPartner[] = [
-  {
-    name: "Chathura Udayanga",
-    photo: "/chathura.jpg",
-    titles: ["Forensic Delay Analyst", "Claim Specialist", "Project Controls Lead"],
-    bio: "Chathura is a construction claims and project controls specialist with international experience. He specialises in forensic delay analysis, extension of time claims and programme management across civil, infrastructure and building projects.",
-    quals: ["MBA", "BSc", "MCIOB", "MCIArb"],
-    skills: ["Forensic delay analysis", "Extension of time claims", "Primavera P6 and MSP", "Critical path analysis", "Disruption and prolongation claims"],
-  },
-  {
-    name: "Taarish Punwani",
-    photo: "/taarish.jpg",
-    titles: ["Project Management Consultant", "Commercial Management", "Project and Programme Advisory"],
-    bio: "Taarish is a project management professional with experience across large infrastructure and engineering projects. His work covers project planning, commercial management, financial performance, risk management, governance and delivery strategy.",
-    quals: ["CAPM", "BEng", "BCompSc"],
-    skills: ["Project and programme management", "Planning and scheduling", "Commercial and cost management", "Risk and change management", "Contract and procurement management"],
-  },
-  {
-    name: "Vikum Perera",
-    photo: "/vikum-avatar.jpg",
-    titles: ["Project Controls Specialist", "Commercial Specialist"],
-    bio: "Vikum is a Project Controls and Commercial Specialist and Senior Project Controller at WSP New Zealand, with over 10 years of international experience in project controls, cost management and contract administration.",
-    quals: ["MEngNZ", "MRICS", "M.Sc QS", "B.Sc Eng."],
-    skills: ["Budgeting and forecasting", "Cost reconciliation", "Contract administration", "Critical path analysis"],
-  },
-];

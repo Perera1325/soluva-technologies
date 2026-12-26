@@ -8,7 +8,6 @@ export const metadata = pageMeta("About Us", "The vision, mission, philosophy an
 const focus = [
   { tag: "Our main goal", title: "Sri Lanka's digital infrastructure", text: "We want to use agentic AI to help make Sri Lanka's digital public services simple, secure and free of queues. This is our goal and plan, not yet a completed project.", href: "/sri-lanka", label: "Read our goal" },
   { tag: "Worldwide", title: "Agentic AI business solutions and mentoring", text: "Practical AI solutions for businesses anywhere, and mentoring for teams and individuals who want to finish their own work faster with modern AI.", href: "/services", label: "See our services" },
-  { tag: "With our partner", title: "Construction and QS consulting", text: "Together with our main partner EntitleEdge Advisory, a construction consultancy, we support contractors with programme planning, delay analysis, project controls and contract administration.", href: "/services", label: "See construction services" },
 ];
 
 const values = [
@@ -38,7 +37,7 @@ export default function About() {
       </section>
       <section className="pb-20">
         <div className="wrap">
-          <SectionHead title="What we focus on" intro="Three parts to our work, in the order we think about them." />
+          <SectionHead title="What we focus on" intro="Two parts to our work, in the order we think about them." />
           <ul className="grid gap-6 md:grid-cols-3">
             {focus.map((f, i) => (
               <Reveal key={f.title} delay={i * 0.05}>
@@ -59,7 +58,7 @@ export default function About() {
             <SectionHead title="Our story" />
             <p>Soluva is at the beginning of its journey. It was founded by Vinod Ravindu Perera around a simple observation: many organisations that are not technology companies still depend on manual work, scattered data and slow reporting.</p>
             <p className="mt-4">We are building Soluva to close that gap, starting in Sri Lanka with the intention of serving businesses internationally.</p>
-            <p className="mt-4">Today our work is built around three parts: our goal of helping make Sri Lanka's digital public services simple and queue-free with agentic AI; AI solutions, mentoring and personal branding support for businesses and people worldwide; and construction and QS consultations with our main partner EntitleEdge Advisory.</p>
+            <p className="mt-4">Today our work is built around two parts: our goal of helping make Sri Lanka's digital public services simple and queue-free with agentic AI; and AI solutions, mentoring and personal branding support for businesses and people worldwide.</p>
           </div>
           <div>
             <SectionHead title="Our philosophy" />

@@ -1,4 +1,4 @@
-// Original animated illustrations for Soluva's four lines of work, drawn in the site palette.
+// Original animated illustrations for Soluva's three lines of work, drawn in the site palette.
 // Motion is CSS only and switches off when the visitor prefers reduced motion (see globals.css).
 const NAVY = "#111b2e", AQUA = "#22c3c8", FOAM = "#9be7e0", SPARK = "#ff7a59", WHITE = "#ffffff";
 const d = (s: number) => ({ animationDelay: `${s}s` });
@@ -106,45 +106,6 @@ export function BrandingArt() {
   );
 }
 
-/** Construction and QS: a frame goes up floor by floor while programme bars track it. */
-export function ConstructionArt() {
-  const cell = (f: number, c: number, delay: number) => (
-    <g key={`${f}${c}`}>
-      <rect x={110 + c * 76} y={268 - f * 70} width="76" height="70" fill="none" stroke={AQUA} strokeOpacity="0.4" strokeWidth="3" strokeDasharray="7 6" />
-      <rect className="sc-fade" style={d(delay)} x={110 + c * 76} y={268 - f * 70} width="76" height="70" fill={WHITE} fillOpacity="0.09" stroke={AQUA} strokeWidth="3" />
-    </g>
-  );
-  return (
-    <>
-      <rect x="30" y="338" width="580" height="8" rx="4" fill={WHITE} fillOpacity="0.3" />
-      {[0, 1, 2, 3].map((c) => cell(0, c, 0.2))}
-      {[0, 1, 2, 3].map((c) => cell(1, c, 1.4 + c * 0.9))}
-      {[0, 1, 2, 3].map((c) => cell(2, c, 5 + c * 0.6))}
-      <rect x="98" y="256" width="12" height="82" fill={AQUA} fillOpacity="0.6" />
-      <path d="M492 338 V50 M492 50 H290 M492 50 H572" stroke={WHITE} strokeOpacity="0.85" strokeWidth="7" strokeLinecap="round" />
-      <path d="M492 50 L432 20 L552 20 Z" fill="none" stroke={WHITE} strokeOpacity="0.5" strokeWidth="3" strokeLinejoin="round" />
-      <rect x="474" y="338" width="36" height="8" fill={SPARK} />
-      <g className="sc-load">
-        <path d="M340 50 V104" stroke={FOAM} strokeWidth="3" />
-        <rect x="318" y="104" width="44" height="26" rx="4" fill={SPARK} />
-      </g>
-      <g>
-        {[[40, 150, 0.4], [70, 110, 1.2], [110, 130, 2.2]].map(([w, , dl], i) => (
-          <g key={i}>
-            <rect x="30" y={60 + i * 22} width="68" height="14" rx="7" fill={WHITE} fillOpacity="0.08" />
-            <rect className="sc-growx" style={d(dl as number)} x="30" y={60 + i * 22} width={w as number} height="14" rx="7" fill={i === 1 ? SPARK : AQUA} />
-          </g>
-        ))}
-      </g>
-      <g className="sc-float">
-        <circle cx="570" cy="296" r="22" fill={SPARK} fillOpacity="0.9" />
-        <path d="M556 296 q14 -20 28 0 z" fill={FOAM} />
-      </g>
-    </>
-  );
-}
-
-/** Banking: documents arrive, are checked for completeness and routed to the bank. */
 export function BankingArt() {
   const docs = [0, 1, 2];
   return (

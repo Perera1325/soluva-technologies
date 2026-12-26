@@ -11,7 +11,7 @@ import { ProblemCards } from "@/components/ProblemCards";
 import { Process } from "@/components/Process";
 import { SavingsCalculator } from "@/components/SavingsCalculator";
 import { industries } from "@/lib/content";
-import { partnerOrg, pillars, services } from "@/lib/services";
+import { pillars, services } from "@/lib/services";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -65,7 +65,7 @@ export default function Home() {
 
       <section className="py-20">
         <div className="wrap">
-          <SectionHead title="What we do" intro="Four ways we help people and companies get more done with modern AI." />
+          <SectionHead title="What we do" intro="Three ways we help people and companies get more done with modern AI." />
           <ul className="grid border-t border-slate-200 md:grid-cols-2">
             {pillars.map((p) => (
               <li key={p.id} className="border-b border-slate-200 md:odd:border-r md:odd:pr-10 md:even:pl-10">
@@ -82,23 +82,6 @@ export default function Home() {
                 </div>
               </li>
             ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="border-t border-slate-200 bg-mist py-16">
-        <div className="wrap grid items-center gap-8 md:grid-cols-[1.2fr_1fr]">
-          <div>
-            <h2 className="text-3xl sm:text-4xl">Our main partner: {partnerOrg.name}</h2>
-            <p className="mt-4 max-w-xl text-lg text-slate-700">{partnerOrg.blurb}</p>
-            <p className="mt-3 max-w-xl text-slate-700">Through them we offer project planning and programming, and delay analysis and extension of time support.</p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/services#construction-qs" className="btn btn-primary">See construction and QS services</Link>
-              <a href={partnerOrg.url} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Visit {partnerOrg.name}</a>
-            </div>
-          </div>
-          <ul className="space-y-3 rounded-2xl bg-white p-7">
-            {["Planning and Programming", "Delay Analysis and EOT Support"].map((t) => <li key={t} className="flex gap-3 font-display text-xl"><Check aria-hidden className="mt-1 shrink-0 text-aqua-strong" size={20} />{t}</li>)}
           </ul>
         </div>
       </section>
@@ -152,7 +135,7 @@ export default function Home() {
 
       <section className="bg-deep py-20 text-white sm:py-24">
         <div className="wrap">
-          <SectionHead title="Industries we serve" intro="Construction, banking, education, healthcare, government and professional services: solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
+          <SectionHead title="Industries we serve" intro="Banking, education, healthcare, government and professional services: solutions we can develop for each sector, starting in Sri Lanka with an international outlook." />
           <ul className="grid gap-x-10 sm:grid-cols-3">
             {industries.map((i) => (
               <li key={i.id} className="border-t border-white/20">
@@ -188,14 +171,14 @@ export default function Home() {
         <div className="wrap">
           <div className="mx-auto max-w-3xl text-center">
             <h2 id="global-team" className="text-3xl sm:text-5xl">One team, working across time zones</h2>
-            <p className="mt-4 text-lg text-slate-600">Our co-founders and partners are based in four regions, so there is someone to talk to in your day.</p>
+            <p className="mt-4 text-lg text-slate-600">Our co-founders and partners are based in three regions, so there is someone to talk to in your day.</p>
           </div>
           <div className="mt-14 grid items-center gap-10 lg:grid-cols-[1fr_1.05fr]">
             <ul>
               {([
-                [Users, "Co-founders and partners in four regions", "Sri Lanka, Australia, New Zealand and Europe, working together on every project."],
+                [Users, "Co-founders and partners in three regions", "Sri Lanka, Australia and Europe, working together on every project."],
                 [Clock3, "Someone in your time zone", "Daham looks after clients in Australia and New Zealand, and Anjana looks after clients in Europe."],
-                [Layers, "Different skills, one team", "AI, software, cyber security, information systems, project management and quantity surveying."],
+                [Layers, "Different skills, one team", "AI, software, cyber security, information systems and project management."],
                 [MapPin, "Online worldwide, on-site in Sri Lanka", "Work with us from anywhere. When you are in Sri Lanka, we can come to your office."],
               ] as const).map(([Icon, title, text]) => (
                 <li key={title} className="flex gap-5 border-b border-slate-200 py-6 first:pt-0 last:border-0">

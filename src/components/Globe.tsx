@@ -6,7 +6,6 @@ import { activeDots, landDots } from "@/lib/landDots";
 const places = [
   { name: "Sri Lanka", lat: 7.9, lon: 80.7, home: true },
   { name: "Australia", lat: -25.5, lon: 134, home: false },
-  { name: "New Zealand", lat: -41.2, lon: 173.5, home: false },
   { name: "Europe", lat: 42.5, lon: 12.5, home: false },
 ];
 
@@ -158,7 +157,7 @@ export function Globe({ className = "" }: { className?: string }) {
     <canvas
       ref={ref}
       role="img"
-      aria-label="A turning 3D globe with the countries where Soluva's team is based highlighted: Sri Lanka, Australia, New Zealand and Europe."
+      aria-label="A turning 3D globe with the countries where Soluva's team is based highlighted: Sri Lanka, Australia and Europe."
       className={`block cursor-grab touch-pan-y active:cursor-grabbing ${className}`}
     />
   );

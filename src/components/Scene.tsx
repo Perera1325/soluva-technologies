@@ -1,9 +1,9 @@
-import { CodeArt, NumbersArt, PlanningArt, ProcessArt, StepsArt, UseCaseArt, BankingArt, BrandingArt, ConstructionArt, ConsultArt, EducationArt, GovernmentArt, HealthcareArt, PeopleArt } from "./PillarArt";
+import { CodeArt, NumbersArt, PlanningArt, ProcessArt, StepsArt, UseCaseArt, BankingArt, BrandingArt, ConsultArt, EducationArt, GovernmentArt, HealthcareArt, PeopleArt } from "./PillarArt";
 
 // Original illustrations drawn for Soluva in the site palette (no stock or third-party artwork).
 export type SceneName =
   | "use-case" | "process" | "steps" | "numbers" | "code"
-  | "construction" | "banking" | "education"
+  | "banking" | "education"
   | "people" | "consult" | "planning" | "public" | "branding" | "healthcare" | "government" | "professional";
 
 export const articleScenes: Record<string, SceneName> = {
@@ -35,7 +35,6 @@ function Art({ name }: { name: SceneName }) {
     case "consult": return <ConsultArt />;
     case "people": return <PeopleArt />;
     case "branding": return <BrandingArt />;
-    case "construction": return <ConstructionArt />;
     case "banking": return <BankingArt />;
     case "use-case": return <UseCaseArt />;
     case "process": return <ProcessArt />;
@@ -125,21 +124,6 @@ function Art({ name }: { name: SceneName }) {
           <rect x="300" y="96" width="120" height="44" rx="10" fill={SPARK} transform="rotate(-8 360 118)" />
           <path d="M386 150 C 400 175, 380 185, 330 200" fill="none" stroke={SPARK} strokeWidth="4" strokeLinecap="round" strokeDasharray="2 9" />
           <path d="M490 160 l-44 44 l44 44 M560 160 l44 44 l-44 44 M538 150 l-30 110" transform="translate(-20 -20)" fill="none" stroke={FOAM} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-        </>
-      );
-    case "construction":
-      return (
-        <>
-          <rect x="30" y="338" width="580" height="8" rx="4" fill={WHITE} fillOpacity="0.3" />
-          {[0, 1, 2].map((f) => [0, 1, 2, 3].map((c) => <rect key={`${f}${c}`} x={120 + c * 76} y={268 - f * 70} width="76" height="70" fill={f === 2 ? "none" : WHITE} fillOpacity="0.07" stroke={AQUA} strokeOpacity={f === 2 ? 0.45 : 0.9} strokeWidth="3" strokeDasharray={f === 2 ? "7 6" : undefined} />))}
-          <rect x="108" y="256" width="12" height="82" fill={AQUA} fillOpacity="0.6" />
-          <path d="M480 338 V54 M480 54 H300 M480 54 H560" stroke={WHITE} strokeOpacity="0.85" strokeWidth="7" strokeLinecap="round" />
-          <path d="M480 54 L420 24 L540 24 Z" fill="none" stroke={WHITE} strokeOpacity="0.5" strokeWidth="3" strokeLinejoin="round" />
-          <path d="M340 54 V150" stroke={FOAM} strokeWidth="3" />
-          <rect x="316" y="150" width="48" height="26" rx="4" fill={SPARK} />
-          <rect x="462" y="338" width="36" height="8" fill={SPARK} />
-          <circle cx="560" cy="300" r="22" fill={SPARK} fillOpacity="0.9" />
-          <path d="M546 300 q14 -20 28 0 z" fill={FOAM} />
         </>
       );
     case "banking":
