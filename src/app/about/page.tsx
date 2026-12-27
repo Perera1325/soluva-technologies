@@ -23,6 +23,13 @@ export default function About() {
   return (
     <>
       <PageHero title="Technology that makes work clearer" intro="Soluva Technologies is an emerging enterprise technology and business solutions company focused on real business problems." />
+      <section className="pt-16">
+        <div className="wrap max-w-3xl">
+          <h2 className="text-2xl">Soluva Technologies at a glance</h2>
+          <p className="mt-4">Soluva Technologies is an emerging AI, automation and software company based in Sri Lanka. It was founded by Vinod Ravindu Perera, with Siyath Sathnidu as co-founder. We help organisations and individuals use AI and automation well, through practical solutions, mentoring and consultations, and we are working toward making Sri Lanka's digital public services simpler and more secure.</p>
+          <p className="mt-4">Soluva Technologies (soluvatechnologies.com) is a separate company from similarly named businesses in other countries.</p>
+        </div>
+      </section>
       <section className="py-20">
         <div className="wrap grid gap-6 md:grid-cols-2">
           <Reveal className="rounded-lg bg-mist p-8 sm:p-10">

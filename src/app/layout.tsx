@@ -29,6 +29,7 @@ const jsonLd = {
       description: site.description,
       slogan: site.tagline,
       areaServed: "Worldwide",
+      knowsAbout: ["Artificial intelligence", "Agentic AI", "Business automation", "Software development", "Cyber security", "Digital public services"],
       address: { "@type": "PostalAddress", addressCountry: "LK" },
       sameAs: [contact.linkedin, contact.facebook, "https://www.youtube.com/@StackAndState"].filter(Boolean),
       founder: { "@id": `${site.url}/#vinod-perera` },
