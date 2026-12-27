@@ -17,7 +17,7 @@ import { site } from "@/lib/site";
 
 export const metadata = {
   ...pageMeta("Home", site.description, "/", "home"),
-  title: { absolute: `${site.name} | ${site.tagline}` },
+  title: { absolute: `${site.name} | AI, Automation and Software Company in Sri Lanka` },
 };
 
 export default function Home() {

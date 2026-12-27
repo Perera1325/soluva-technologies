@@ -10,7 +10,7 @@ import { contact, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | ${site.tagline}`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | AI, Automation and Software Company in Sri Lanka`, template: `%s | ${site.name}` },
   description: site.description,
   applicationName: site.name,
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
@@ -30,7 +30,7 @@ const jsonLd = {
       slogan: site.tagline,
       areaServed: "Worldwide",
       address: { "@type": "PostalAddress", addressCountry: "LK" },
-      sameAs: [contact.linkedin, contact.facebook].filter(Boolean),
+      sameAs: [contact.linkedin, contact.facebook, "https://www.youtube.com/@StackAndState"].filter(Boolean),
       founder: { "@id": `${site.url}/#vinod-perera` },
     },
     {
@@ -46,6 +46,7 @@ const jsonLd = {
         "https://www.linkedin.com/in/vinod-perera-a2136131a",
         "https://github.com/Perera1325",
         "https://medium.com/@bamunuge2002",
+        "https://www.youtube.com/@StackAndState",
         "https://www.researchgate.net/profile/Vinod-Perera",
       ],
     },
