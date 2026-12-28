@@ -12,8 +12,8 @@ export const site = {
 
 /** Replace each `null` with the official value once it exists. */
 export const contact: { email: string | null; phone: string | null; linkedin: string | null; facebook: string | null } = {
-  email: null,
-  phone: null,
+  email: "bamunuge2002@gmail.com",
+  phone: "+94 704856979",
   linkedin: "https://www.linkedin.com/company/soluva-technologies",
   facebook: null,
 };
