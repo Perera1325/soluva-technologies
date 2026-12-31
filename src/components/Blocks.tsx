@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { GraduationCap, Phone } from "lucide-react";
 import { Github, Linkedin } from "./Icons";
-import { coFounderCount, founder, team, type Person } from "@/lib/site";
+import { coFounder, coFounderCount, founder, team, type Person } from "@/lib/site";
 import { Reveal } from "./Motion";
 import { DotField } from "./DotField";
 
@@ -65,10 +65,10 @@ export function FounderProfile({ full = false, person = founder }: { full?: bool
   );
 }
 
-export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "partners" }) {
-  const list = group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
+export function TeamGrid({ full = false, group = "all" }: { full?: boolean; group?: "all" | "cofounders" | "more-cofounders" | "partners" }) {
+  const list = group === "more-cofounders" ? team.slice(2, coFounderCount) : group === "cofounders" ? team.slice(0, coFounderCount) : group === "partners" ? team.slice(coFounderCount) : team;
   const rows = full ? 7 : 6; // photo, area, name, role, slogan, [message], education
-  const width = "lg:grid-cols-2 xl:max-w-none xl:grid-cols-4";
+  const width = group === "more-cofounders" ? "lg:grid-cols-2 max-w-4xl" : "lg:grid-cols-2 xl:max-w-none xl:grid-cols-4";
   return (
     // Subgrid rows keep photo, name, slogan and education lined up across every card in a row.
     <ul className={`mx-auto grid gap-x-8 sm:grid-cols-2 ${width}`}>
@@ -100,11 +100,59 @@ export function TeamGrid({ full = false, group = "all" }: { full?: boolean; grou
   );
 }
 
+function FounderCard({ person, badge }: { person: Person; badge: string }) {
+  return (
+    <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-white/5">
+      <div className="relative">
+        {person.photo && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={person.photo} alt={`Portrait of ${person.name}`} width={640} height={800} loading="lazy" className="aspect-[4/3] w-full object-cover object-[50%_18%]" />
+        )}
+        <span className="absolute left-5 top-5 rounded-full bg-aqua px-4 py-1.5 text-sm font-semibold text-navy">{badge}</span>
+        <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-navy/80 to-transparent" />
+      </div>
+      <div className="flex flex-1 flex-col p-7 sm:p-9">
+        <h3 className="text-3xl">{person.name}</h3>
+        <p className="mt-3 font-display text-xl leading-snug text-aqua">“{person.slogan}”</p>
+        <p className="mt-5 opacity-85">{person.message}</p>
+        <ul className="mt-6 flex flex-wrap gap-2">
+          {person.interests.map((i) => <li key={i} className="rounded-md border border-white/20 px-3 py-1 text-sm">{i}</li>)}
+        </ul>
+        <div className="mt-6 flex gap-3 rounded-lg border border-white/15 bg-white/5 px-4 py-3">
+          <GraduationCap aria-hidden className="mt-0.5 shrink-0 text-aqua" size={22} />
+          <ul className="space-y-1 text-sm">
+            {person.credentials.map((c) => (
+              <li key={c.title}><span className="font-semibold">{c.title}</span>{c.school && <span className="block opacity-70">{c.school}</span>}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="mt-auto flex flex-wrap gap-3 pt-7">
+          {person.linkedin && <a className="btn btn-outline" href={person.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin /> LinkedIn</a>}
+          {person.github && <a className="btn btn-outline" href={person.github} target="_blank" rel="noopener noreferrer"><Github /> GitHub</a>}
+        </div>
+      </div>
+    </article>
+  );
+}
+
+export function FoundersSpotlight() {
+  return (
+    <div>
+      <SectionHead title="Our founders" intro="Soluva started as an idea between two friends. Today they lead it together." />
+      <div className="grid gap-8 lg:grid-cols-2">
+        <FounderCard person={founder} badge="Founder" />
+        <FounderCard person={coFounder} badge="Co-Founder" />
+      </div>
+    </div>
+  );
+}
+
 export function TeamSection({ full = false }: { full?: boolean }) {
   return (
     <>
-      <SectionHead title="Meet our team" intro="Four co-founders who lead Soluva together." />
-      <div><TeamGrid full={full} group="cofounders" /></div>
+      <FoundersSpotlight />
+      <div className="mt-20"><SectionHead title="Our co-founders" intro="Two more co-founders who lead Soluva with them, in their own regions." /></div>
+      <TeamGrid full={full} group="more-cofounders" />
       <div className="mt-20"><SectionHead title="Our partners" intro="Four partners who work with Soluva in their own fields." /></div>
       <TeamGrid full={full} group="partners" />
     </>
