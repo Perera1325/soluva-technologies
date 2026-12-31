@@ -1,0 +1,29 @@
+// Soluva Technologies website database (PostgreSQL).
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Every website form lands here: demo requests, enquiries, FLOW early access, volunteer forms.
+model Submission {
+  id            String   @id @default(cuid())
+  form          String // demo-request, business-inquiry, flow-early-access, ...
+  name          String?
+  email         String?
+  company       String?
+  country       String?
+  topic         String?
+  preferredDate String?
+  preferredTime String?
+  message       String?
+  payload       Json // the full form as sent
+  status        String   @default("NEW") // NEW, CONTACTED, DONE
+  createdAt     DateTime @default(now())
+
+  @@index([form, createdAt])
+  @@index([status])
+}
